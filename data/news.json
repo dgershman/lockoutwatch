@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-30",
+    "outlet": "Yahoo Sports (USA Today)",
+    "headline": "Bleak outlook as the clock ticks toward an MLB lockout",
+    "summary": "Players and the union meet MLB in Scottsdale on Monday with little hope of a deal, with the cap and floor still the sticking point and a lockout expected after Tuesday's expiration.",
+    "url": "https://sports.yahoo.com/mlb/articles/bleak-outlook-negotiations-clock-ticks-003024129.html"
+  },
+  {
     "date": "2026-11-25",
     "outlet": "Yahoo Sports",
     "headline": "Lockout talks show some signs of life despite cap fight",
@@ -47,12 +54,5 @@
     "headline": "Manfred says MLB will not compromise on a cap and floor",
     "summary": "A rundown of the commissioner's owners-meetings remarks, including his openness to bargaining through Thanksgiving.",
     "url": "https://www.mlbtraderumors.com/2026/11/manfred-mlb-will-not-compromise-on-push-for-cap-floor.html"
-  },
-  {
-    "date": "2026-11-18",
-    "outlet": "Boston Globe",
-    "headline": "Manfred ends owners meetings with a cap ultimatum",
-    "summary": "Owners will not move off a cap and floor, Manfred said, while leaving the lockout decision until the last moment and offering to bargain through Thanksgiving.",
-    "url": "https://www.bostonglobe.com/2026/11/18/sports/rob-manfred-mlb-lockout-salary-cap/"
   }
 ]

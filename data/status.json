@@ -1,17 +1,17 @@
 [
   {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "phase": "Negotiating",
     "phase_detail": "CBA still in force; owners expected to lock out players when it expires",
-    "headline": "Days before the CBA expires, MLB sued the union in federal court to head off a legal challenge to its expected lockout, while the sides stay far apart on a salary cap.",
+    "headline": "With the CBA set to expire Tuesday night, the union and MLB meet in Scottsdale on Monday with no optimism for a deal, and a lockout is expected right after.",
     "watch_level": 4,
     "watch_label": "Lockout very likely",
-    "days_until_expiry": 2,
+    "days_until_expiry": 1,
     "lockout_day": null,
     "cba_expires": "2026-12-01",
-    "latest_date": "2026-11-25",
-    "latest": "MLB and its 30 clubs sued the MLBPA and eight player leaders in Manhattan federal court, seeking a ruling that a lockout is legal; the union called the suit frivolous. MLB also dropped its escrow idea in favor of adjusting the cap in later years, which the union says takes the same money.",
-    "next_milestone": "Reported bargaining session in Phoenix (tentative)",
-    "next_milestone_date": "2026-11-29"
+    "latest_date": "2026-11-30",
+    "latest": "Player reps gathered in Scottsdale ahead of a Monday session with MLB, the fifth meeting in two weeks, and union sources expect nothing to change. MLB says it expects to lock players out when the deal expires Tuesday at 11:59 p.m. ET.",
+    "next_milestone": "Bargaining session in Scottsdale, Ariz.",
+    "next_milestone_date": "2026-11-30"
   }
 ]
