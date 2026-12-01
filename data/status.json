@@ -1,17 +1,17 @@
 [
   {
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-01",
     "phase": "Negotiating",
     "phase_detail": "CBA still in force; owners expected to lock out players when it expires",
-    "headline": "With the CBA set to expire Tuesday night, the union and MLB meet in Scottsdale on Monday with no optimism for a deal, and a lockout is expected right after.",
+    "headline": "After a three-hour Monday session produced no movement on the cap, the CBA expires tonight at 11:59 p.m. ET and owners are expected to lock players out.",
     "watch_level": 4,
     "watch_label": "Lockout very likely",
-    "days_until_expiry": 1,
+    "days_until_expiry": 0,
     "lockout_day": null,
     "cba_expires": "2026-12-01",
     "latest_date": "2026-11-30",
-    "latest": "Player reps gathered in Scottsdale ahead of a Monday session with MLB, the fifth meeting in two weeks, and union sources expect nothing to change. MLB says it expects to lock players out when the deal expires Tuesday at 11:59 p.m. ET.",
-    "next_milestone": "Bargaining session in Scottsdale, Ariz.",
-    "next_milestone_date": "2026-11-30"
+    "latest": "Negotiators met about three hours in Scottsdale for the 24th session of the year, trading proposals that skipped core economics. Big economic movement is not expected before spring training in mid-February.",
+    "next_milestone": "CBA expires at 11:59 p.m. ET; lockout expected",
+    "next_milestone_date": "2026-12-01"
   }
 ]
