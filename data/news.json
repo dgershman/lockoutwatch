@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-02",
+    "outlet": "AP (NBC News)",
+    "headline": "Union chief says players will not be pushed into a salary cap",
+    "summary": "Meyer, backed by more than 30 players, accused owners of chasing profits and said 35 offseason deals would have been blocked under MLB's plan. The sides have met 25 times and expect to resume talks this month.",
+    "url": "https://www.nbcnews.com/sports/mlb/mlb-lockout-mlbpa-players-union-salary-cap-rcna612418"
+  },
+  {
+    "date": "2026-12-02",
+    "outlet": "USA Today (Yahoo Sports)",
+    "headline": "Skenes speaks on owners and the product at union event",
+    "summary": "Pirates ace Paul Skenes, at the union's Scottsdale press conference, said he wants every owner to try to field a strong team, and said an extension with Pittsburgh has not come up.",
+    "url": "https://sports.yahoo.com/mlb/articles/cy-young-ace-sounds-off-184648918.html"
+  },
+  {
+    "date": "2026-12-02",
     "outlet": "Dodgers Nation",
     "headline": "Manfred and the union trade shots as the lockout begins",
     "summary": "Manfred says MLB will reach out to propose bargaining dates, while the union says owners planned the stoppage for years. Serious talks are expected closer to spring training.",
@@ -40,19 +54,5 @@
     "headline": "Without agreement on new CBA, MLB announces plans to commence lockout",
     "summary": "The league's own account of the lockout: Tuesday's session ended early, no talks are scheduled, and Manfred cites a $451 million spending gap between the top and bottom clubs as the reason for a cap.",
     "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
-  },
-  {
-    "date": "2026-12-01",
-    "outlet": "Front Office Sports (Yahoo Sports)",
-    "headline": "MLB lockout begins as owners escalate push for hard salary cap",
-    "summary": "The freeze halts an offseason with more than $3.1 billion in player commitments, and MLB pulled player images from its channels. The union called the stoppage needless.",
-    "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-begins-owners-escalate-005822043.html"
-  },
-  {
-    "date": "2026-12-01",
-    "outlet": "Yahoo Sports",
-    "headline": "MLB lockout official: Manfred announces lockout after no deal",
-    "summary": "The cap has been the core dispute since MLB's first proposal in May, and Manfred says he can't imagine owners ratifying a deal without one. The 2022 lockout ended March 10.",
-    "url": "https://sports.yahoo.com/mlb/breaking-news/article/mlb-lockout-official-rob-manfred-announces-lockout-after-league-fails-to-reach-new-cba-deal-with-mlbpa-before-deadline-000538954.html"
   }
 ]
