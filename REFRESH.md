@@ -34,7 +34,7 @@ Each file is a JSON array of row objects. Keep the exact field names and a 2-spa
 - `issues.json` rows `{issue, mlb, mlbpa, gap ("Wide"|"Moderate"|"Some overlap"|"Open"|"Agreed")}`: update positions only when a new proposal or report changes them.
 - `money.json` rows `{metric ("payroll" or "minimum", values in $ millions), label, side ("MLB"|"MLBPA"|"Current"), value}`: replace old proposal values when either side changes its numbers; no duplicates.
 - `news.json` rows `{date, outlet, headline, summary, url}`: keep the 6 to 8 most recent relevant articles, newest first.
-- `stoppages.json`: only if a stoppage has ENDED, add `{label: "2026-27", type: "Lockout", start: "2026-12-02", end: "<last day>"}`.
+- `stoppages.json`: only if a stoppage has ENDED, add `{label: "2026-27", type: "Lockout", start: "2026-12-02", end: "<last day>", games: <regular-season games canceled, 0 if none>}`. Keep the `games` and `games_note` fields on existing rows.
 
 Validate every file with `python3 -m json.tool` and check that none contains an em dash character.
 

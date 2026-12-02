@@ -25,7 +25,9 @@
     var max = rows.reduce(function (m, r) { return Math.max(m, r.value); }, 0) || 1;
     container.replaceChildren.apply(container, rows.map(function (r) {
       var row = el('div', 'bar-row');
-      row.appendChild(el('div', 'bar-lab', r.label));
+      var lab = el('div', 'bar-lab', r.label);
+      if (r.sub) lab.appendChild(el('span', 'bar-sub', r.sub));
+      row.appendChild(lab);
       var track = el('div', 'bar-track');
       var bar = el('div', 'bar');
       bar.style.width = 'calc(' + (r.value / max * 100).toFixed(2) + '% - 70px)';
@@ -138,7 +140,13 @@
   function renderStoppages(rows) {
     var data = rows.map(function (s) {
       var days = Math.round((Date.parse(s.end) - Date.parse(s.start)) / 86400000) + 1;
-      return { label: s.label + ' ' + String(s.type).toLowerCase(), type: s.type, value: days };
+      var sub = '';
+      if (s.games != null && s.games !== '') {
+        var g = +s.games;
+        sub = g === 0 ? 'No games missed' : g.toLocaleString('en-US') + ' games missed';
+        if (s.games_note) sub += ', ' + s.games_note;
+      }
+      return { label: s.label + ' ' + String(s.type).toLowerCase(), sub: sub, type: s.type, value: days };
     });
     bars($('stoppages'), data, function (v) { return v + (v === 1 ? ' day' : ' days'); }, function (r) { return r.type === 'Lockout' ? 'var(--mlb)' : 'var(--mlbpa)'; });
   }
