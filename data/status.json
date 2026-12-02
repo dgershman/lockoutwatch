@@ -1,17 +1,17 @@
 [
   {
     "as_of": "2026-12-01",
-    "phase": "Negotiating",
-    "phase_detail": "CBA still in force; owners expected to lock out players when it expires",
-    "headline": "After a three-hour Monday session produced no movement on the cap, the CBA expires tonight at 11:59 p.m. ET and owners are expected to lock players out.",
+    "phase": "Lockout announced",
+    "phase_detail": "Owners lock out players at 12:01 a.m. ET Wednesday, Dec. 2, when the CBA expires",
+    "headline": "Commissioner Rob Manfred confirmed in a letter to fans Tuesday evening that MLB will lock out players the moment the CBA expires, the sport's first work stoppage since the 99-day lockout of 2021-22.",
     "watch_level": 4,
-    "watch_label": "Lockout very likely",
+    "watch_label": "Lockout announced",
     "days_until_expiry": 0,
     "lockout_day": null,
     "cba_expires": "2026-12-01",
-    "latest_date": "2026-11-30",
-    "latest": "Negotiators met about three hours in Scottsdale for the 24th session of the year, trading proposals that skipped core economics. Big economic movement is not expected before spring training in mid-February.",
-    "next_milestone": "CBA expires at 11:59 p.m. ET; lockout expected",
-    "next_milestone_date": "2026-12-01"
+    "latest_date": "2026-12-01",
+    "latest": "Manfred announced in a letter to fans that the lockout takes effect at 12:01 a.m. ET Wednesday. Monday's Scottsdale session ended without movement on the cap and floor, and no further talks are scheduled.",
+    "next_milestone": "Lockout begins 12:01 a.m. ET; transactions freeze",
+    "next_milestone_date": "2026-12-02"
   }
 ]

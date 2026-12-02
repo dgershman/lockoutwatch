@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-01",
+    "outlet": "MLB Trade Rumors",
+    "headline": "Major League Baseball to implement lockout when CBA expires",
+    "summary": "Manfred announced in a letter to fans that the lockout begins at 12:01 a.m. ET Wednesday.",
+    "url": "https://www.mlbtraderumors.com/2026/12/major-league-baseball-to-implement-lockout-when-cba-expires.html"
+  },
+  {
+    "date": "2026-12-01",
+    "outlet": "Yahoo Sports",
+    "headline": "MLB lockout official: Manfred announces lockout after no deal",
+    "summary": "The cap has been the core dispute since MLB's first proposal in May, and Manfred says he can't imagine owners ratifying a deal without one. The 2022 lockout ended March 10.",
+    "url": "https://sports.yahoo.com/mlb/breaking-news/article/mlb-lockout-official-rob-manfred-announces-lockout-after-league-fails-to-reach-new-cba-deal-with-mlbpa-before-deadline-000538954.html"
+  },
+  {
+    "date": "2026-12-01",
+    "outlet": "Bloomberg Opinion",
+    "headline": "Owners are overplaying fans' salary cap support",
+    "summary": "A column arguing the league leans too hard on fan backing for a cap as the lockout arrives.",
+    "url": "https://www.bloomberg.com/opinion/articles/2026-12-01/mlb-lockout-owners-are-overplaying-fans-salary-cap-support"
+  },
+  {
     "date": "2026-11-30",
     "outlet": "AP (News4JAX)",
     "headline": "MLB heads toward second lockout in 5 years as teams rush to finish deals",
@@ -33,26 +54,5 @@
     "headline": "MLB sues players' union, asking court to declare lockout is legal",
     "summary": "Clubs sued the MLBPA and eight player leaders in Manhattan, citing fear of an antitrust fight; the CBA ends Dec. 1 and a lockout is expected right after.",
     "url": "https://www.thebanner.com/sports/orioles-mlb/mlb-sues-players-union-lockout-WQHZ2UWPW5G5VA67WHMRHBQSXA/"
-  },
-  {
-    "date": "2026-11-23",
-    "outlet": "Sports Illustrated",
-    "headline": "Media revenue sharing advances, but only alongside a cap",
-    "summary": "The union said it accepted equal pooling of local media revenue, while stressing that the league ties it to a salary cap it rejects.",
-    "url": "https://www.si.com/mlb/mlbpa-owners-reach-agreement-cba-negotiations-caveat-salary-cap"
-  },
-  {
-    "date": "2026-11-23",
-    "outlet": "Boston Globe (AP)",
-    "headline": "Union counters cap with equal sharing of all media revenue",
-    "summary": "The players proposed pooling media money across all 30 clubs without a cap, as MLB pressed its cap plan and offered a $1 million minimum salary a week before the CBA expires.",
-    "url": "https://www.bostonglobe.com/2026/11/23/sports/mlb-labor-negotiations/"
-  },
-  {
-    "date": "2026-11-19",
-    "outlet": "ClutchPoints",
-    "headline": "Union uses Manfred's own words against his cap pitch",
-    "summary": "The MLBPA contrasted Manfred's 2021 and 2026 claims about the players' share of revenue as the lockout nears.",
-    "url": "https://clutchpoints.com/mlb/mlb-stories/mlb-news-mlbpa-rob-manfred-lockout-inevitable"
   }
 ]
