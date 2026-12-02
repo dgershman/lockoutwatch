@@ -74,6 +74,9 @@ h3 { font-size: 15px; font-weight: 600; margin: 8px 0 0; }
 .bar-row { display: flex; flex-direction: column; gap: 4px; }
 .bar-lab { font-size: 13px; color: var(--muted); }
 .bar-sub { font-size: 12px; opacity: .85; }
+.bar.live { background-image: repeating-linear-gradient(135deg, rgba(255,255,255,.28) 0 6px, transparent 6px 12px) !important; background-size: 34px 34px !important; animation: barlive 1.6s linear infinite; min-width: 6px; }
+@keyframes barlive { from { background-position: 0 0; } to { background-position: 34px 0; } }
+@media (prefers-reduced-motion: reduce) { .bar.live { animation: none; } }
 .bar-sub::before { content: " \00b7  "; }
 .bar-track { display: flex; align-items: center; gap: 8px; }
 .bar { height: 14px; border-radius: 3px; min-width: 2px; }

@@ -29,7 +29,7 @@
       if (r.sub) lab.appendChild(el('span', 'bar-sub', r.sub));
       row.appendChild(lab);
       var track = el('div', 'bar-track');
-      var bar = el('div', 'bar');
+      var bar = el('div', r.cls ? 'bar ' + r.cls : 'bar');
       bar.style.width = 'calc(' + (r.value / max * 100).toFixed(2) + '% - 70px)';
       bar.style.background = colorFn(r);
       track.append(bar, el('span', 'bar-val', fmt(r.value)));
@@ -148,7 +148,31 @@
       }
       return { label: s.label + ' ' + String(s.type).toLowerCase(), sub: sub, type: s.type, value: days };
     });
+    var live = liveLockout(rows, data);
+    if (live) data.push(live);
     bars($('stoppages'), data, function (v) { return v + (v === 1 ? ' day' : ' days'); }, function (r) { return r.type === 'Lockout' ? 'var(--mlb)' : 'var(--mlbpa)'; });
+  }
+
+  // The current lockout, counted live in Eastern time until the refresh job records its end in stoppages.json.
+  function liveLockout(rows, past) {
+    if (rows.some(function (s) { return String(s.label).indexOf('2026') === 0; })) return null;
+    var t = parse(new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date()));
+    var s = parse(LOCKOUT_START);
+    if (!t || !s) return null;
+    var start = Date.UTC(s.y, s.m, s.d);
+    var days = Math.round((Date.UTC(t.y, t.m, t.d) - start) / 86400000) + 1;
+    if (days < 1) return null;
+    var sub = 'Day ' + days + ' and counting';
+    var next = past.filter(function (p) { return p.value >= 99 && p.value >= days; }).sort(function (x, y) { return x.value - y.value; })[0];
+    if (next) {
+      var d = new Date(start + next.value * 86400000);
+      var when = MONTHS[d.getUTCMonth()] + ' ' + d.getUTCDate() + ', ' + d.getUTCFullYear();
+      var longest = past.every(function (p) { return p.value <= next.value; });
+      sub += '. Passes the ' + next.label + ' (' + next.value + ' days)' + (longest ? ', the longest ever,' : '') + ' on ' + when;
+    } else {
+      sub += '. The longest work stoppage in baseball history';
+    }
+    return { label: '2026-27 lockout', sub: sub, type: 'Lockout', value: days, cls: 'live' };
   }
 
   function renderNews(rows) {
