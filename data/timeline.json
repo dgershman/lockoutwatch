@@ -1,6 +1,22 @@
 [
   {
     "date": "2026-12-01",
+    "side": "MLBPA",
+    "title": "Union says owners planned the lockout for years",
+    "detail": "In a statement, the MLBPA said owners chose a stoppage despite record revenues and rising franchise values, and that MLB's cap would sharply reduce player pay and weaken free agency. Bruce Meyer said fans should have no illusions about owners' motives.",
+    "source": "Front Office Sports via Yahoo Sports",
+    "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-begins-owners-escalate-005822043.html"
+  },
+  {
+    "date": "2026-12-01",
+    "side": "Both",
+    "title": "Last session before expiration breaks off early",
+    "detail": "A Tuesday bargaining session in Arizona ended in the early afternoon, about nine hours before the CBA expired, with little movement and no further meetings planned. Manfred later said a deal is still possible without losing games.",
+    "source": "MLB.com",
+    "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
+  },
+  {
+    "date": "2026-12-01",
     "side": "MLB",
     "title": "Manfred confirms lockout in a letter to fans",
     "detail": "With about five hours left on the CBA, Commissioner Rob Manfred told fans the league will lock out players at 12:01 a.m. ET Wednesday. Owners have said they will not sign a deal without a salary cap and floor.",

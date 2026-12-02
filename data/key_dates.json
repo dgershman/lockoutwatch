@@ -50,6 +50,14 @@
   {
     "date": "2026-12-01",
     "end": "",
+    "event": "Final pre-expiration bargaining session",
+    "note": "Broke off early in the afternoon with little movement; no further meetings planned",
+    "kind": "Labor",
+    "state": "done"
+  },
+  {
+    "date": "2026-12-01",
+    "end": "",
     "event": "CBA expires at 11:59 p.m. ET",
     "note": "The 2022-26 Basic Agreement ends",
     "kind": "Labor",
