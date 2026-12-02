@@ -1,17 +1,17 @@
 [
   {
-    "as_of": "2026-12-01",
-    "phase": "Lockout announced",
-    "phase_detail": "Owners lock out players at 12:01 a.m. ET Wednesday, Dec. 2, when the CBA expires",
-    "headline": "Owners will lock out players at 12:01 a.m. ET Wednesday after a last Tuesday session failed, setting up the sport's first work stoppage since the 99-day lockout of 2021-22.",
+    "as_of": "2026-12-02",
+    "phase": "Lockout",
+    "phase_detail": "Owners locked out players at 12:01 a.m. ET Dec. 2 after the CBA expired",
+    "headline": "MLB's 10th work stoppage is underway: owners locked out players at 12:01 a.m. ET, freezing all signings and trades, with no talks scheduled and the salary cap still the dividing line.",
     "watch_level": 4,
-    "watch_label": "Lockout announced",
+    "watch_label": "Lockout underway",
     "days_until_expiry": 0,
-    "lockout_day": null,
+    "lockout_day": 1,
     "cba_expires": "2026-12-01",
-    "latest_date": "2026-12-01",
-    "latest": "A final session in Arizona on Tuesday broke off in the early afternoon with no deal and no further meetings planned. The union said owners had planned the lockout for years, while Manfred said there is still time to reach a deal without losing games.",
-    "next_milestone": "Lockout begins 12:01 a.m. ET; transactions freeze",
-    "next_milestone_date": "2026-12-02"
+    "latest_date": "2026-12-02",
+    "latest": "The lockout took effect when the CBA expired at midnight, ending transactions and cutting players off from team facilities and staff. The union said owners are needlessly halting a thriving industry, and no bargaining sessions are scheduled.",
+    "next_milestone": "Winter meetings, expected to go ahead without player moves",
+    "next_milestone_date": "2026-12-07"
   }
 ]

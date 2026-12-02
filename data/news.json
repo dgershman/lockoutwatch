@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-02",
+    "outlet": "Bleacher Report",
+    "headline": "MLB lockout implemented after CBA expires; MLBPA responds",
+    "summary": "The union says owners are needlessly halting a thriving industry, and Bruce Meyer calls a cap the opposite of competition. The 2027 opener is set for March 24.",
+    "url": "https://bleacherreport.com/articles/25529329-mlb-lockout-implemented-after-cba-expires-owners-eye-salary-cap-mlbpa-responds"
+  },
+  {
+    "date": "2026-12-01",
+    "outlet": "CBS Sports",
+    "headline": "Inside the 10th work stoppage in league history",
+    "summary": "What the lockout freezes, where each side stands on the cap, and why 60 lost games would matter for TV deals.",
+    "url": "https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/"
+  },
+  {
     "date": "2026-12-01",
     "outlet": "MLB.com",
     "headline": "Without agreement on new CBA, MLB announces plans to commence lockout",
@@ -40,19 +54,5 @@
     "headline": "Owners are overplaying fans' salary cap support",
     "summary": "A column arguing the league leans too hard on fan backing for a cap as the lockout arrives.",
     "url": "https://www.bloomberg.com/opinion/articles/2026-12-01/mlb-lockout-owners-are-overplaying-fans-salary-cap-support"
-  },
-  {
-    "date": "2026-11-30",
-    "outlet": "AP (News4JAX)",
-    "headline": "MLB heads toward second lockout in 5 years as teams rush to finish deals",
-    "summary": "A three-hour Scottsdale session left the sides far apart on the cap. 41 of 183 free agents had signed for over $1.6 billion before the expected freeze.",
-    "url": "https://www.news4jax.com/sports/2026/12/01/mlb-heads-toward-second-lockout-in-5-years-as-players-and-teams-rush-to-complete-deals/"
-  },
-  {
-    "date": "2026-11-30",
-    "outlet": "Yahoo Sports (USA Today)",
-    "headline": "Bleak outlook as the clock ticks toward an MLB lockout",
-    "summary": "Players and the union meet MLB in Scottsdale on Monday with little hope of a deal, with the cap and floor still the sticking point and a lockout expected after Tuesday's expiration.",
-    "url": "https://sports.yahoo.com/mlb/articles/bleak-outlook-negotiations-clock-ticks-003024129.html"
   }
 ]

@@ -61,15 +61,15 @@
     "event": "CBA expires at 11:59 p.m. ET",
     "note": "The 2022-26 Basic Agreement ends",
     "kind": "Labor",
-    "state": "next"
+    "state": "done"
   },
   {
     "date": "2026-12-02",
     "end": "",
-    "event": "Lockout begins at 12:01 a.m. ET",
-    "note": "Confirmed in Manfred's Dec. 1 letter to fans. Transactions freeze and clubs cannot contact 40-man players",
+    "event": "Lockout began at 12:01 a.m. ET",
+    "note": "Transactions frozen; players cut off from team facilities, coaches and trainers",
     "kind": "Labor",
-    "state": "upcoming"
+    "state": "done"
   },
   {
     "date": "2026-12-07",
@@ -77,7 +77,7 @@
     "event": "Winter meetings",
     "note": "Expected to be wiped out by a lockout",
     "kind": "Offseason",
-    "state": "upcoming"
+    "state": "next"
   },
   {
     "date": "2027-02-09",
