@@ -48,7 +48,7 @@ Fields:
 - `summary`: two or three sentences on where the impasse stands and what kind of structure a deal likely needs.
 - `common_ground`: short strings for items both sides have proposed or reported progress on. Add or remove only on reported facts.
 - `middle_ground`: four to six objects `{title, how, owners_get, players_get, precedent}`. Each is a possible compromise built from the sides' reported positions plus a real precedent (other leagues' systems or past MLB deals). Revise when proposals change: drop ideas the sides have rejected outright or overtaken, and add ideas that bridge the newest gap. Never present an idea as an offer on the table unless reporting says it is.
-- `scenarios`: exactly three objects `{id ("A","B","C"), name, odds, end_window, end_date (YYYY-MM-DD, the midpoint guess the site plots), season_impact, how_it_ends, signals (two to four short strings)}`. Keep A the quickest outcome and C the longest. `odds` are whole numbers that must sum to 100.
+- `scenarios`: exactly three objects `{id ("A","B","C"), name, odds, end_window, end_date (YYYY-MM-DD, the midpoint guess), window_start and window_end (YYYY-MM-DD, the first and last day of `end_window`; the homepage draws them as that scenario's band on the road-to-Opening-Day chart, so keep them consistent with `end_window` and with each other, A earliest, C latest), season_impact, how_it_ends, signals (two to four short strings)}`. Keep A the quickest outcome and C the longest. Keep the part of each `name` before any comma to two or three words, since it labels the chart band. `odds` are whole numbers that must sum to 100.
 - `method`: leave as is unless the approach changes.
 
 How to move the odds:

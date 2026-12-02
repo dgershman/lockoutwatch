@@ -14,6 +14,7 @@
   <script type="text/javascript">(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A8070314-4a91-4a1f-8ec0-d27cc0d1df741.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e1a14">
   <title>Lockout Watch: MLB lockout tracker and CBA countdown</title>
   <meta name="description" content="Daily tracker for the 2026-27 baseball labor fight: countdown to the Dec. 1 CBA expiration, lockout status, salary cap proposals, key dates and the latest news.">
   <link rel="canonical" href="https://lockoutwatch.com/">
@@ -31,7 +32,10 @@
   <meta name="twitter:creator" content="@dannygnc">
   <meta name="twitter:image" content="https://lockoutwatch.com/og.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=202612011946">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/style.css?v=202612020945">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"WebSite","name":"Lockout Watch","url":"https://lockoutwatch.com/","description":"Daily tracker for the 2026-27 baseball labor talks and expected lockout."}
   </script>
@@ -45,9 +49,10 @@
       </a>
       <div class="topright">
         <nav class="nav" aria-label="Sections">
+          <a href="#ends">How it ends</a>
+          <a href="#gap">The gap</a>
+          <a href="#history">History</a>
           <a href="#issues">Issues</a>
-          <a href="#outlook">Outlook</a>
-          <a href="#calendar">Dates</a>
           <a href="#timeline">Timeline</a>
           <a href="/about.html">About</a>
         </nav>
@@ -57,69 +62,88 @@
   </header>
 
   <main class="wrap">
-    <section aria-label="Summary">
-      <p class="kicker">Baseball's 2027-31 labor deal</p>
-      <h1>Lockout Watch</h1>
-      <p class="lede skel" id="headline">Loading the latest status</p>
-      <p class="asof">Updated every morning from news reporting. Last update: <span id="asof"></span></p>
+    <section class="hero" aria-label="Where things stand">
+      <div class="card daycard">
+        <p class="kicker live-k" id="phase">Loading</p>
+        <div class="daynum" id="daynum-wrap">
+          <span class="daylabel" id="daylabel">Day</span>
+          <span class="daybig" id="daybig"></span>
+        </div>
+        <p class="lede skel" id="headline">Loading the latest status</p>
+        <div class="stats">
+          <div class="stat"><b id="stat1"></b><span id="stat1l"></span></div>
+          <div class="stat"><b id="stat2"></b><span id="stat2l"></span></div>
+          <div class="stat"><b id="stat3"></b><span id="stat3l"></span></div>
+        </div>
+        <p class="asof">Updated several times a day from news reporting. Last update: <span id="asof"></span></p>
+      </div>
+
+      <div class="card ends" id="ends">
+        <div class="ends-head">
+          <h2 class="display">How it ends</h2>
+          <span class="small">Our odds, updated <span id="ends-asof"></span></span>
+        </div>
+        <div class="oddsbar" id="oddsbar" aria-hidden="true"></div>
+        <div class="endrows" id="endrows"></div>
+        <a class="morelink" href="#outlook">The full outlook and five middle-ground ideas</a>
+      </div>
     </section>
 
-    <section class="tiles" aria-label="Current status">
-      <div class="card">
-        <p class="tile-label">Where things stand</p>
-        <p class="bigword" id="phase"></p>
-        <p class="small" id="phase_detail"></p>
-      </div>
-      <div class="card" id="tile-pre">
-        <p class="tile-label">Countdown</p>
-        <p class="big" id="days"></p>
-        <p class="small">days until the current deal expires at 11:59 p.m. ET on Dec. 1, 2026</p>
-      </div>
-      <div class="card" id="tile-post" hidden>
-        <p class="tile-label">Lockout clock</p>
-        <p class="big" id="lockday"></p>
-        <p class="small">days since the lockout began. The 2021-22 lockout lasted 99 days.</p>
-      </div>
-      <div class="card">
-        <p class="tile-label">Watch level</p>
-        <p class="bigword"><span id="level"></span> <span class="small">of 5</span></p>
-        <div class="meter" id="meter" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-        <p class="small" id="watch_label"></p>
-      </div>
-      <div class="card">
-        <p class="tile-label">Next milestone</p>
-        <p class="bigword" id="next_date"></p>
-        <p class="small" id="next_event"></p>
-      </div>
+    <section class="card" id="road" aria-label="Where the lockout could end">
+      <h2 class="display">Where the lockout could end</h2>
+      <p class="note">Each band is a scenario's likely end window, on the road to Opening Day.</p>
+      <div class="road" id="road-track"></div>
     </section>
 
     <div class="signup" id="signup" hidden>
-      <p><b>Get the lockout update in your inbox.</b> One short email when something changes.</p>
-      <a class="btn" id="signup-link" href="#" target="_blank" rel="noopener" data-cta="subscribe_bar">Subscribe free</a>
+      <p><b>Know the minute it ends.</b> One short email when something real happens.</p>
+      <a class="btn" id="signup-link" href="#" target="_blank" rel="noopener" data-cta="subscribe_bar">Get email updates</a>
     </div>
 
-    <section class="grid">
+    <section class="grid" id="gap" aria-label="The money gap">
       <div class="card">
-        <h2>Latest development</h2>
-        <p class="small" id="latest_date"></p>
-        <p class="latest" id="latest"></p>
-      </div>
-      <div class="card" id="money">
-        <h2>The money gap</h2>
-        <p class="note">Payroll lines each side has proposed, in millions. MLB's cap would start in 2028. MLB's cap and floor include player benefits, roughly $23M per team.</p>
+        <h2 class="display">The payroll gap</h2>
+        <p class="note">Team payroll lines each side has proposed, in millions. MLB's cap would start in 2028 and includes player benefits, roughly $23M per team.</p>
+        <div class="dotplot" id="payroll"></div>
         <ul class="legend">
           <li><i class="sw" style="background:var(--mlb)"></i>MLB (owners)</li>
           <li><i class="sw" style="background:var(--mlbpa)"></i>MLBPA (players)</li>
-          <li><i class="sw" style="background:var(--neutral)"></i>Current deal</li>
+          <li><i class="sw ring"></i>Current deal</li>
         </ul>
-        <div class="bars" id="payroll"></div>
-        <h3>Minimum salary</h3>
-        <div class="bars" id="minimum"></div>
+      </div>
+      <div class="card">
+        <h2 class="display">Minimum salary</h2>
+        <p class="note">Per player, per season.</p>
+        <div class="hbars" id="minimum"></div>
+      </div>
+    </section>
+
+    <section class="card" id="history">
+      <h2 class="display">Every work stoppage, in days</h2>
+      <p class="note">The 2026-27 lockout is the 10th since 1972. Its striped bar grows each day until it ends.</p>
+      <ul class="legend">
+        <li><i class="sw" style="background:var(--mlb)"></i>Lockout (owners)</li>
+        <li><i class="sw" style="background:var(--mlbpa)"></i>Strike (players)</li>
+      </ul>
+      <div class="bars" id="stoppages"></div>
+    </section>
+
+    <section class="grid top">
+      <div class="card">
+        <h2 class="display">Latest development</h2>
+        <p class="small" id="latest_date"></p>
+        <p class="latest" id="latest"></p>
+        <p class="small">Next: <b id="next_date"></b> <span id="next_event"></span></p>
+      </div>
+      <div class="card" id="coverage">
+        <h2 class="display">Latest coverage</h2>
+        <p class="note">Recent reporting, summarized. Follow the link for the full story.</p>
+        <ol class="list" id="news"></ol>
       </div>
     </section>
 
     <section class="card" id="issues">
-      <h2>Issue by issue</h2>
+      <h2 class="display">Issue by issue</h2>
       <p class="note">Each side's latest public position. Nearly every MLB offer is conditioned on the union accepting a salary cap.</p>
       <div class="tablewrap">
         <table>
@@ -132,52 +156,51 @@
     <section class="outlook" id="outlook" aria-label="Outlook">
       <div class="card">
         <p class="kicker">Outlook</p>
-        <h2>How it ends: three scenarios</h2>
+        <h2 class="display">The three scenarios in detail</h2>
         <p class="note" id="outlook-summary"></p>
-        <div class="track" id="outlook-track" aria-hidden="true"></div>
-        <div class="scenarios" id="scenarios"></div>
+                <div class="scenarios" id="scenarios"></div>
         <p class="note" id="outlook-method"></p>
       </div>
       <div class="grid">
         <div class="card">
-          <h2>Where they already agree</h2>
+          <h2 class="display">Where they already agree</h2>
           <p class="note">Ground both sides have proposed or reported progress on.</p>
           <ul class="checks" id="common"></ul>
         </div>
         <div class="card">
-          <h2>Our latest read</h2>
+          <h2 class="display">Our latest read</h2>
           <p class="note">What changed in our read, and why.</p>
           <p class="latest" id="outlook-reason"></p>
           <p class="small">Outlook updated <span id="outlook-asof"></span></p>
         </div>
       </div>
       <div class="card">
-        <h2>Finding a middle ground</h2>
+        <h2 class="display">Finding a middle ground</h2>
         <p class="note">Possible compromises on the cap fight, built from each side's proposals and how other leagues settled theirs. These are our ideas, not offers on the table.</p>
         <div class="middle" id="middle"></div>
       </div>
     </section>
 
     <section aria-label="While you wait" id="offers-wrap" hidden>
-      <h2 style="margin-bottom:10px">While you wait</h2>
+      <h2 class="display" style="margin-bottom:10px">While you wait</h2>
       <div class="offers" id="offers"></div>
       <p class="disclose" style="margin-top:10px">Some links are affiliate links. If you buy through them, Lockout Watch may earn a commission at no extra cost to you. As an Amazon Associate, Lockout Watch earns from qualifying purchases. <a href="/about.html#disclosure">Learn more</a>.</p>
     </section>
 
     <section class="card" id="insiders">
-      <h2>What insiders are saying</h2>
+      <h2 class="display">What insiders are saying</h2>
       <p class="note">Notable posts from reporters and voices on both sides of the cap fight.</p>
       <div class="scroll xposts" id="xposts"></div>
     </section>
 
     <section class="grid" id="calendar">
       <div class="card">
-        <h2>Road to Opening Day</h2>
+        <h2 class="display">Road to Opening Day</h2>
         <p class="note">Dates that matter for free agency, the deadline and the 2027 season.</p>
         <ol class="list" id="dates"></ol>
       </div>
       <div class="card" id="timeline">
-        <h2>Bargaining timeline</h2>
+        <h2 class="display">Bargaining timeline</h2>
         <p class="note">Proposals and public moves since talks opened in May, newest first.</p>
         <div class="filters" role="group" aria-label="Filter by side">
           <button type="button" data-side="All" aria-pressed="true">All</button>
@@ -190,32 +213,16 @@
       </div>
     </section>
 
-    <section class="grid">
-      <div class="card">
-        <h2>Every baseball work stoppage</h2>
-        <p class="note">Length in days, first day to last. The 2026-27 lockout is the 10th since 1972, and its striped bar grows each day until it ends.</p>
-        <ul class="legend">
-          <li><i class="sw" style="background:var(--mlb)"></i>Lockout (owners)</li>
-          <li><i class="sw" style="background:var(--mlbpa)"></i>Strike (players)</li>
-        </ul>
-        <div class="bars" id="stoppages"></div>
-      </div>
-      <div class="card" id="coverage">
-        <h2>Latest coverage</h2>
-        <p class="note">Recent reporting, summarized. Follow the link for the full story.</p>
-        <ol class="list" id="news"></ol>
-      </div>
-    </section>
   </main>
 
   <footer>
     <div class="wrap">
       <div class="links"><a href="/about.html">About</a><a href="/about.html#contact">Contact</a><a href="/about.html#disclosure">Affiliate disclosure</a><a href="/about.html#privacy">Privacy</a><a href="https://x.com/dannygnc" target="_blank" rel="noopener">Follow @dannygnc on X</a></div>
-      Compiled daily from public reporting, with summaries in our own words and links to every source. The watch level is an editorial read of that reporting on a 1 to 5 scale, not a probability. Lockout Watch is an independent fan site and is not affiliated with Major League Baseball, its clubs or the MLB Players Association.
+      Compiled daily from public reporting, with summaries in our own words and links to every source. Scenario odds are an editorial read of that reporting, not a forecast model or betting line. Lockout Watch is an independent fan site and is not affiliated with Major League Baseball, its clubs or the MLB Players Association.
     </div>
   </footer>
 
-  <script src="/assets/app.js?v=202612011946"></script>
+  <script src="/assets/app.js?v=202612020945"></script>
   <script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-cta]');if(a&&typeof gtag==='function')gtag('event','newsletter_click',{location:a.getAttribute('data-cta')});});</script>
 </body>
 </html>

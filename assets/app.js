@@ -38,39 +38,82 @@
     }));
   }
 
+  function todayET() { return parse(new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date())); }
+  function shortDate(t) { var d = new Date(t); return MONTHS[d.getUTCMonth()] + ' ' + d.getUTCDate(); }
+  function setStat(n, big, label) { setText('stat' + n, big); setText('stat' + n + 'l', label); }
+
   function renderStatus(rows) {
     var s = rows[0] || {};
+    var t = todayET();
+    var today = t ? Date.UTC(t.y, t.m, t.d) : Date.now();
+    var start = utc(LOCKOUT_START);
+    var day = Math.round((today - start) / 86400000) + 1;
+    var locked = s.lockout_day != null && s.lockout_day !== '' && day >= 1;
     setText('headline', s.headline);
     setText('asof', fmtDate(s.as_of));
-    setText('phase', s.phase);
-    setText('phase_detail', s.phase_detail);
-    var locked = s.lockout_day != null && s.lockout_day !== '';
-    $('tile-pre').hidden = locked;
-    $('tile-post').hidden = !locked;
-    if (locked) setText('lockday', s.lockout_day);
-    else {
-      var today = parse(new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date()));
-      var days = today ? Math.max(0, Math.round((EXPIRY_DAY - Date.UTC(today.y, today.m, today.d)) / 86400000)) : s.days_until_expiry;
-      setText('days', days);
+    setText('phase', locked ? 'Lockout in effect' : (s.watch_label || s.phase));
+    $('phase').classList.toggle('is-live', locked);
+    if (locked) {
+      $('daylabel').hidden = false;
+      setText('daybig', day);
+      $('daybig').classList.remove('word');
+    } else {
+      $('daylabel').hidden = true;
+      setText('daybig', s.phase);
+      $('daybig').classList.add('word');
     }
-    var lvl = +s.watch_level || 0;
-    setText('level', lvl || '');
-    var cls = lvl >= 4 ? 'on-bad' : lvl === 3 ? 'on-warn' : 'on-ok';
-    Array.prototype.forEach.call($('meter').children, function (sp, i) { sp.className = i < lvl ? cls : ''; });
-    setText('watch_label', s.watch_label);
-    setText('next_date', fmtDate(s.next_milestone_date));
-    setText('next_event', s.next_milestone);
+    var od = Math.round((utc('2027-03-24') - today) / 86400000);
+    if (od > 0) setStat(1, od, od === 1 ? 'day to Opening Day' : 'days to Opening Day'); else setStat(1, 'Mar 24', 'scheduled Opening Day');
+    if (s.next_milestone_date) setStat(2, shortDate(utc(s.next_milestone_date)), s.next_milestone); else setStat(2, '', '');
+    if (locked && day <= 99) setStat(3, shortDate(start + 99 * 86400000), "passes 2022's 99 days");
+    else if (locked && day <= 232) setStat(3, shortDate(start + 232 * 86400000), 'passes the 232-day record');
+    else if (locked) setStat(3, day, 'days, the longest ever');
+    else setStat(3, '99', 'days the 2021-22 lockout lasted');
     setText('latest_date', fmtDate(s.latest_date));
     setText('latest', s.latest);
-    if (s.headline) document.title = 'Lockout Watch: ' + (s.phase || 'MLB lockout tracker') + ' (' + fmtDate(s.as_of) + ')';
+    setText('next_date', fmtDate(s.next_milestone_date));
+    setText('next_event', s.next_milestone);
+    document.title = 'Lockout Watch: ' + (locked ? 'MLB lockout day ' + day : (s.phase || 'MLB lockout tracker'));
   }
 
   function renderMoney(rows) {
-    var money = function (v) { return '$' + (Math.round(v * 10) / 10) + 'M'; };
-    var minFmt = function (v) { return v < 1 ? '$' + Math.round(v * 1000) + 'K' : '$' + (Math.round(v * 100) / 100) + 'M'; };
-    var color = function (r) { return sideColor(r.side); };
-    bars($('payroll'), rows.filter(function (r) { return r.metric === 'payroll'; }).map(function (r) { return { label: r.label, side: r.side, value: +r.value }; }), money, color);
-    bars($('minimum'), rows.filter(function (r) { return r.metric === 'minimum'; }).map(function (r) { return { label: r.label, side: r.side, value: +r.value }; }), minFmt, color);
+    var pay = rows.filter(function (r) { return r.metric === 'payroll'; }).map(function (r) { return { label: r.label, side: r.side, value: +r.value }; })
+      .sort(function (x, y) { return x.value - y.value; });
+    var box = $('payroll');
+    if (pay.length) {
+      var lo = Math.floor((pay[0].value - 25) / 10) * 10, hi = Math.ceil((pay[pay.length - 1].value + 20) / 10) * 10;
+      var pos = function (v) { return (v - lo) / (hi - lo) * 100; };
+      var kids = [el('div', 'dp-line')];
+      var mlb = pay.filter(function (r) { return r.side === 'MLB'; });
+      if (mlb.length > 1) {
+        var band = el('div', 'dp-band'); band.style.left = pos(mlb[0].value) + '%'; band.style.width = (pos(mlb[mlb.length - 1].value) - pos(mlb[0].value)) + '%'; kids.push(band);
+      }
+      pay.forEach(function (r, i) {
+        var dot = el('span', 'dp-dot' + (r.side === 'MLB' ? ' is-mlb' : r.side === 'MLBPA' ? ' is-pa' : ' is-cur'));
+        dot.style.left = pos(r.value) + '%'; dot.title = r.label + ': $' + r.value + 'M'; kids.push(dot);
+        var lab = el('span', 'dp-lab ' + (r.side === 'MLB' ? 'above' : 'below') + (r.side === 'MLB' ? ' is-mlb' : r.side === 'MLBPA' ? ' is-pa' : ''));
+        lab.append(el('b', null, '$' + (Math.round(r.value * 10) / 10)), el('span', null, r.label));
+        var p = pos(r.value);
+        lab.style.left = p + '%';
+        if (p < 15) lab.classList.add('al'); else if (p > 85) lab.classList.add('ar');
+        kids.push(lab);
+      });
+      var ax = el('div', 'dp-axis'); ax.append(el('span', null, '$' + lo + 'M'), el('span', null, '$' + hi + 'M')); kids.push(ax);
+      box.replaceChildren.apply(box, kids);
+    }
+    var mins = rows.filter(function (r) { return r.metric === 'minimum'; }).map(function (r) { return { label: r.label, side: r.side, value: +r.value }; });
+    var max = mins.reduce(function (m, r) { return Math.max(m, r.value); }, 0) || 1;
+    var mb = $('minimum');
+    mb.replaceChildren.apply(mb, mins.map(function (r) {
+      var row = el('div', 'hb-row');
+      var fill = el('div', 'hb-fill');
+      fill.style.width = Math.max(8, r.value / max * 100) + '%';
+      fill.style.background = sideColor(r.side);
+      fill.appendChild(el('span', null, r.value < 1 ? '$' + Math.round(r.value * 1000) + 'K' : '$' + (Math.round(r.value * 100) / 100) + 'M'));
+      var tr = el('div', 'hb-track'); tr.appendChild(fill);
+      row.append(el('span', 'hb-lab', r.label), tr);
+      return row;
+    }));
   }
 
   function gapClass(g) {
@@ -150,6 +193,7 @@
     });
     var live = liveLockout(rows, data);
     if (live) data.push(live);
+    data.reverse();
     bars($('stoppages'), data, function (v) { return v + (v === 1 ? ' day' : ' days'); }, function (r) { return r.type === 'Lockout' ? 'var(--mlb)' : 'var(--mlbpa)'; });
   }
 
@@ -232,7 +276,7 @@
       var bq = el('blockquote', 'twitter-tweet');
       bq.setAttribute('data-dnt', 'true');
       bq.setAttribute('data-conversation', 'none');
-      if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) bq.setAttribute('data-theme', 'dark');
+      bq.setAttribute('data-theme', 'dark');
       var p = el('p', null, r.label + ' (' + r.who + ', ' + fmtDate(r.date) + ')');
       var a = el('a', null, 'View on X'); a.href = safeUrl(r.url.replace('https://x.com/', 'https://twitter.com/'));
       bq.append(p, a);
@@ -247,25 +291,60 @@
   var LOCKOUT_START = '2026-12-02';
   var SCEN_COLORS = { A: 'var(--ok)', B: 'var(--warn)', C: 'var(--bad)' };
 
-  function renderTrack(box, scenarios) {
+  function shortName(s) { return String(s.name || s.id).split(',')[0]; }
+
+  function renderEnds(o, scen) {
+    setText('ends-asof', fmtDate(o.as_of));
+    var bar = $('oddsbar');
+    bar.replaceChildren.apply(bar, scen.map(function (s) {
+      var seg = el('div', 'odds-seg', (+s.odds || 0) >= 15 ? (+s.odds || 0) + '%' : String(+s.odds || 0));
+      seg.style.flex = String(Math.max(1, +s.odds || 0)); seg.style.background = SCEN_COLORS[s.id] || 'var(--neutral)';
+      return seg;
+    }));
+    var sorted = scen.slice().sort(function (x, y) { return (+y.odds || 0) - (+x.odds || 0); });
+    var rowsBox = $('endrows');
+    rowsBox.replaceChildren.apply(rowsBox, sorted.map(function (s, i) {
+      var r = el('div', 'endrow');
+      var pct = el('div', 'end-pct', (+s.odds || 0) + '%'); pct.style.color = SCEN_COLORS[s.id] || 'var(--neutral)';
+      var body = el('div');
+      var name = el('div', 'end-name', s.name);
+      if (i === 0) { var b = el('span', 'end-badge', 'Most likely'); b.style.background = SCEN_COLORS[s.id] || 'var(--neutral)'; name.appendChild(b); }
+      body.append(name, el('div', 'small', [s.end_window, s.season_impact].filter(Boolean).join('. ') + '.'));
+      r.append(pct, body);
+      return r;
+    }));
+  }
+
+  function renderRoad(scenarios) {
+    var box = $('road-track');
     var t0 = utc(LOCKOUT_START), t1 = utc('2027-07-01');
-    var pos = function (s) { return Math.max(0, Math.min(100, (utc(s) - t0) / (t1 - t0) * 100)); };
-    var line = el('div', 'track-line');
-    var kids = [line];
-    [['2026-12-02', 'Dec'], ['2027-01-01', 'Jan'], ['2027-02-01', 'Feb'], ['2027-03-01', 'Mar'], ['2027-04-01', 'Apr'], ['2027-05-01', 'May'], ['2027-06-01', 'Jun'], ['2027-07-01', 'Jul']].forEach(function (m) {
-      var tk = el('span', 'track-month', m[1]); tk.style.left = pos(m[0]) + '%'; kids.push(tk);
-    });
-    [['2027-02-09', 'Spring training'], ['2027-03-24', 'Opening Day'], ['2027-05-31', '60-game mark']].forEach(function (r) {
-      var ref = el('span', 'track-ref'); ref.style.left = pos(r[0]) + '%';
-      ref.appendChild(el('span', 'track-ref-label', r[1])); kids.push(ref);
-    });
+    var pos = function (t) { return Math.max(0, Math.min(100, (t - t0) / (t1 - t0) * 100)); };
+    var kids = [];
     scenarios.forEach(function (s) {
-      var mk = el('span', 'track-mark', s.id);
-      mk.style.left = pos(s.end_date) + '%';
-      mk.style.background = SCEN_COLORS[s.id] || 'var(--neutral)';
-      mk.title = s.name + ': ends ' + s.end_window;
-      kids.push(mk);
+      var a = utc(s.window_start), b = utc(s.window_end), e = utc(s.end_date);
+      if (isNaN(a)) a = e - 14 * 86400000;
+      if (isNaN(b)) b = e + 14 * 86400000;
+      if (isNaN(a) || isNaN(b)) return;
+      var band = el('div', 'road-band');
+      band.append(el('span', 'rb-name', shortName(s) + ' '), el('span', null, (+s.odds || 0) + '%'));
+      band.style.left = pos(a) + '%'; band.style.width = Math.max(4, pos(b) - pos(a)) + '%';
+      band.style.setProperty('--c', SCEN_COLORS[s.id] || 'var(--neutral)');
+      band.title = s.name + ': ' + s.end_window;
+      kids.push(band);
     });
+    kids.push(el('div', 'road-line'));
+    var t = todayET();
+    if (t) {
+      var now = el('div', 'road-now'); now.style.left = pos(Date.UTC(t.y, t.m, t.d)) + '%';
+      now.appendChild(el('span', null, 'Today')); kids.push(now);
+    }
+    [['2027-02-09', 'Camps open', ''], ['2027-03-24', 'Opening Day', ' strong'], ['2027-05-31', '60-game mark', '']].forEach(function (r) {
+      var ref = el('div', 'road-ref' + r[2]); ref.style.left = pos(utc(r[0])) + '%';
+      ref.appendChild(el('span', null, r[1])); kids.push(ref);
+    });
+    var months = el('div', 'road-months');
+    ['Dec', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul'].forEach(function (m) { months.appendChild(el('span', null, m)); });
+    kids.push(months);
     box.replaceChildren.apply(box, kids);
   }
 
@@ -275,7 +354,8 @@
     setText('outlook-method', o.method);
     setText('outlook-reason', o.updated_reason);
     setText('outlook-asof', fmtDate(o.as_of));
-    renderTrack($('outlook-track'), scen);
+    renderEnds(o, scen);
+    renderRoad(scen);
     var top = scen.reduce(function (m, s) { return (+s.odds || 0) > (+m.odds || 0) ? s : m; }, scen[0] || {});
     var box = $('scenarios');
     box.replaceChildren.apply(box, scen.map(function (s) {
@@ -320,7 +400,7 @@
   load('status').then(renderStatus).catch(function () { fail('headline'); });
   load('money').then(renderMoney).catch(function () { fail('payroll'); });
   load('issues').then(renderIssues).catch(function () {});
-  load('outlook').then(renderOutlook).catch(function () { $('outlook').hidden = true; });
+  load('outlook').then(renderOutlook).catch(function () { $('outlook').hidden = true; $('ends').hidden = true; $('road').hidden = true; });
   load('key_dates').then(renderDates).catch(function () { fail('dates'); });
   load('timeline').then(function (r) { timelineRows = r; renderTimeline(); }).catch(function () { fail('timeline-list'); });
   load('stoppages').then(renderStoppages).catch(function () { fail('stoppages'); });
