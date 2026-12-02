@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-02",
+    "outlet": "Dodgers Nation",
+    "headline": "Manfred and the union trade shots as the lockout begins",
+    "summary": "Manfred says MLB will reach out to propose bargaining dates, while the union says owners planned the stoppage for years. Serious talks are expected closer to spring training.",
+    "url": "https://dodgersnation.com/rob-manfred-mlb-players-union-trade-blows-as-lockout-officially-begins/2026/12/02/"
+  },
+  {
+    "date": "2026-12-02",
     "outlet": "Bleacher Report",
     "headline": "MLB lockout implemented after CBA expires; MLBPA responds",
     "summary": "The union says owners are needlessly halting a thriving industry, and Bruce Meyer calls a cap the opposite of competition. The 2027 opener is set for March 24.",
@@ -12,6 +19,13 @@
     "headline": "Ire for billionaire team owners as MLB locks out players",
     "summary": "Labor groups rally behind the players: the AFL-CIO says ballpark and local service workers will bear the cost, and notes 28 of 30 clubs are owned by billionaires.",
     "url": "https://www.commondreams.org/news/mlb-owners-lockout"
+  },
+  {
+    "date": "2026-12-01",
+    "outlet": "Forbes (Yahoo Sports)",
+    "headline": "MLB officially announces lockout in push for a salary cap",
+    "summary": "Details the lockout rules, the postponed winter meetings and canceled fanfests, and the league memo ordering player images scrubbed from club sites.",
+    "url": "https://sports.yahoo.com/mlb/articles/mlb-officially-announces-lockout-effort-020805531.html"
   },
   {
     "date": "2026-12-01",
@@ -33,20 +47,6 @@
     "headline": "MLB lockout begins as owners escalate push for hard salary cap",
     "summary": "The freeze halts an offseason with more than $3.1 billion in player commitments, and MLB pulled player images from its channels. The union called the stoppage needless.",
     "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-begins-owners-escalate-005822043.html"
-  },
-  {
-    "date": "2026-12-01",
-    "outlet": "CBS News",
-    "headline": "MLB heads toward lockout at midnight as owners push salary cap",
-    "summary": "An explainer on the 10th work stoppage since 1972: what a lockout freezes, where the cap fight stands, and the union's response.",
-    "url": "https://www.cbsnews.com/news/mlb-lockout-owners-push-salary-cap/"
-  },
-  {
-    "date": "2026-12-01",
-    "outlet": "MLB Trade Rumors",
-    "headline": "Major League Baseball to implement lockout when CBA expires",
-    "summary": "Manfred announced in a letter to fans that the lockout begins at 12:01 a.m. ET Wednesday.",
-    "url": "https://www.mlbtraderumors.com/2026/12/major-league-baseball-to-implement-lockout-when-cba-expires.html"
   },
   {
     "date": "2026-12-01",
