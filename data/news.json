@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-02",
+    "outlet": "Yahoo Sports",
+    "headline": "Union chief brushes off MLB's lawsuit as lockout starts",
+    "summary": "Bruce Meyer labeled the league's preemptive suit against the union frivolous and said owners are not acting for fans. No talks or new proposals are scheduled.",
+    "url": "https://uk.sports.yahoo.com/news/mlbpa-responds-to-mlb-lockout-calls-leagues-lawsuit-against-union-ridiculous-and-frivolous-163225772.html"
+  },
+  {
+    "date": "2026-12-02",
+    "outlet": "Forbes (Yahoo Sports)",
+    "headline": "Lockout strands hundreds of unsigned free agents",
+    "summary": "With transactions frozen, hundreds of the roughly 248 free agents FanGraphs tracked remain unsigned, including three of its top 20, such as Randy Arozarena and Walker Buehler.",
+    "url": "https://sports.yahoo.com/mlb/articles/mlb-locked-players-hundreds-free-180609513.html"
+  },
+  {
+    "date": "2026-12-02",
     "outlet": "AP (NBC News)",
     "headline": "Union chief says players will not be pushed into a salary cap",
     "summary": "Meyer, backed by more than 30 players, accused owners of chasing profits and said 35 offseason deals would have been blocked under MLB's plan. The sides have met 25 times and expect to resume talks this month.",
@@ -40,19 +54,5 @@
     "headline": "MLB officially announces lockout in push for a salary cap",
     "summary": "Details the lockout rules, the postponed winter meetings and canceled fanfests, and the league memo ordering player images scrubbed from club sites.",
     "url": "https://sports.yahoo.com/mlb/articles/mlb-officially-announces-lockout-effort-020805531.html"
-  },
-  {
-    "date": "2026-12-01",
-    "outlet": "CBS Sports",
-    "headline": "Inside the 10th work stoppage in league history",
-    "summary": "What the lockout freezes, where each side stands on the cap, and why 60 lost games would matter for TV deals.",
-    "url": "https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/"
-  },
-  {
-    "date": "2026-12-01",
-    "outlet": "MLB.com",
-    "headline": "Without agreement on new CBA, MLB announces plans to commence lockout",
-    "summary": "The league's own account of the lockout: Tuesday's session ended early, no talks are scheduled, and Manfred cites a $451 million spending gap between the top and bottom clubs as the reason for a cap.",
-    "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
   }
 ]
