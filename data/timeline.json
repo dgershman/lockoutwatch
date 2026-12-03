@@ -1,6 +1,22 @@
 [
   {
     "date": "2026-12-02",
+    "side": "Other",
+    "title": "Ballpark workers and businesses brace for lost games",
+    "detail": "Near Oracle Park in San Francisco, a restaurant manager and the leader of a local representing about 800 stadium workers warned of hardship if games are canceled and urged a deal. The Giants declined to comment.",
+    "source": "KGO via Yahoo Sports",
+    "url": "https://sports.yahoo.com/mlb/articles/oracle-park-workers-businesses-worry-070811999.html"
+  },
+  {
+    "date": "2026-12-02",
+    "side": "MLBPA",
+    "title": "Players say the league is misleading them on the cap",
+    "detail": "Mets infielder Marcus Semien, a member of the union's executive subcommittee and a defendant in MLB's lawsuit, said players keep hearing false claims that a cap would help them. Free agent Chris Bassitt rejected the league's 50-50 revenue framing.",
+    "source": "Sports Illustrated",
+    "url": "https://www.si.com/fannation/mlb/fastball/news/mlb-lockout-erupts-into-war-of-words-as-players-accuse-league-of-lying-alyssa3"
+  },
+  {
+    "date": "2026-12-02",
     "side": "MLBPA",
     "title": "Meyer dismisses MLB's lawsuit against the union",
     "detail": "Asked about the league's federal suit, filed before the lockout to head off a possible decertification, Meyer called it ridiculous and frivolous and said MLB's pressure tactics will not work. No bargaining sessions have been set.",

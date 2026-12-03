@@ -1,16 +1,16 @@
 [
   {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "phase": "Lockout",
     "phase_detail": "Owners locked out players at 12:01 a.m. ET Dec. 2 after the CBA expired",
-    "headline": "Day 1 of MLB's 10th work stoppage: signings and trades are frozen, the union vowed it will not accept a salary cap, and no bargaining sessions are scheduled.",
+    "headline": "Day 2 of the lockout: transactions stay frozen, players accuse the league of misleading them on the cap, and no bargaining sessions are scheduled.",
     "watch_level": 4,
     "watch_label": "Lockout underway",
     "days_until_expiry": 0,
-    "lockout_day": 1,
+    "lockout_day": 2,
     "cba_expires": "2026-12-01",
     "latest_date": "2026-12-02",
-    "latest": "Bruce Meyer, flanked by more than 30 players in Scottsdale, said owners are trying to break the union and called MLB's preemptive lawsuit against the union frivolous. The sides have met 25 times since May and expect talks to resume this month, though no dates are set.",
+    "latest": "Union subcommittee member Marcus Semien said players are being fed false claims to sell them on a cap, and free agent Chris Bassitt disputed MLB's 50-50 revenue claim. No further talks are scheduled.",
     "next_milestone": "Winter meetings, MLB portion postponed by the lockout",
     "next_milestone_date": "2026-12-07"
   }

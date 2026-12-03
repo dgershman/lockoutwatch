@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-03",
+    "outlet": "KGO (Yahoo Sports)",
+    "headline": "San Francisco ballpark workers worry as the lockout begins",
+    "summary": "Businesses near Oracle Park and the union for about 800 stadium workers fear lost income if games are canceled and are urging owners to settle.",
+    "url": "https://sports.yahoo.com/mlb/articles/oracle-park-workers-businesses-worry-070811999.html"
+  },
+  {
+    "date": "2026-12-02",
+    "outlet": "Sports Illustrated",
+    "headline": "Players accuse MLB of feeding them false cap claims",
+    "summary": "Marcus Semien and Chris Bassitt pushed back on the league's case for a cap, with Semien saying at least 10 clubs already treat the tax threshold as a hard limit.",
+    "url": "https://www.si.com/fannation/mlb/fastball/news/mlb-lockout-erupts-into-war-of-words-as-players-accuse-league-of-lying-alyssa3"
+  },
+  {
+    "date": "2026-12-02",
+    "outlet": "Boston Globe",
+    "headline": "Union lays out its complaints against owners",
+    "summary": "Bruce Meyer said owners have misrepresented how a cap would affect pay and dismissed the league's lawsuit, while 34 players stood with him in Scottsdale. No talks are scheduled.",
+    "url": "https://www.bostonglobe.com/2026/12/02/sports/mlb-mlbpa-lockout/"
+  },
+  {
     "date": "2026-12-02",
     "outlet": "Yahoo Sports",
     "headline": "Union chief brushes off MLB's lawsuit as lockout starts",
@@ -33,26 +54,5 @@
     "headline": "Manfred and the union trade shots as the lockout begins",
     "summary": "Manfred says MLB will reach out to propose bargaining dates, while the union says owners planned the stoppage for years. Serious talks are expected closer to spring training.",
     "url": "https://dodgersnation.com/rob-manfred-mlb-players-union-trade-blows-as-lockout-officially-begins/2026/12/02/"
-  },
-  {
-    "date": "2026-12-02",
-    "outlet": "CBS News",
-    "headline": "What the lockout means as owners press for a salary cap",
-    "summary": "An explainer notes six clubs spent above MLB's proposed cap in 2026 and 15 fell below its floor, and that Manfred points to a $451 million spending gap between the top and bottom payrolls.",
-    "url": "https://www.cbsnews.com/news/mlb-lockout-owners-push-salary-cap/"
-  },
-  {
-    "date": "2026-12-02",
-    "outlet": "Bleacher Report",
-    "headline": "MLB lockout implemented after CBA expires; MLBPA responds",
-    "summary": "The union says owners are needlessly halting a thriving industry, and Bruce Meyer calls a cap the opposite of competition. The 2027 opener is set for March 24.",
-    "url": "https://bleacherreport.com/articles/25529329-mlb-lockout-implemented-after-cba-expires-owners-eye-salary-cap-mlbpa-responds"
-  },
-  {
-    "date": "2026-12-02",
-    "outlet": "Common Dreams",
-    "headline": "Ire for billionaire team owners as MLB locks out players",
-    "summary": "Labor groups rally behind the players: the AFL-CIO says ballpark and local service workers will bear the cost, and notes 28 of 30 clubs are owned by billionaires.",
-    "url": "https://www.commondreams.org/news/mlb-owners-lockout"
   }
 ]
