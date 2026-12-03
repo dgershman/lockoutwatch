@@ -36,6 +36,13 @@
   },
   {
     "date": "2026-12-02",
+    "outlet": "CBS News",
+    "headline": "What the lockout means as owners press for a salary cap",
+    "summary": "An explainer notes six clubs spent above MLB's proposed cap in 2026 and 15 fell below its floor, and that Manfred points to a $451 million spending gap between the top and bottom payrolls.",
+    "url": "https://www.cbsnews.com/news/mlb-lockout-owners-push-salary-cap/"
+  },
+  {
+    "date": "2026-12-02",
     "outlet": "Bleacher Report",
     "headline": "MLB lockout implemented after CBA expires; MLBPA responds",
     "summary": "The union says owners are needlessly halting a thriving industry, and Bruce Meyer calls a cap the opposite of competition. The 2027 opener is set for March 24.",
@@ -47,12 +54,5 @@
     "headline": "Ire for billionaire team owners as MLB locks out players",
     "summary": "Labor groups rally behind the players: the AFL-CIO says ballpark and local service workers will bear the cost, and notes 28 of 30 clubs are owned by billionaires.",
     "url": "https://www.commondreams.org/news/mlb-owners-lockout"
-  },
-  {
-    "date": "2026-12-01",
-    "outlet": "Forbes (Yahoo Sports)",
-    "headline": "MLB officially announces lockout in push for a salary cap",
-    "summary": "Details the lockout rules, the postponed winter meetings and canceled fanfests, and the league memo ordering player images scrubbed from club sites.",
-    "url": "https://sports.yahoo.com/mlb/articles/mlb-officially-announces-lockout-effort-020805531.html"
   }
 ]
