@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-03",
+    "outlet": "ESPN (Yahoo Sports)",
+    "headline": "Passan: the cap fight is only starting, and owners risk lasting harm",
+    "summary": "Jeff Passan notes the sides met about 20 times over six months without progress on a cap, compares the standoff to the 1994-95 strike, and argues a prolonged fight could squander baseball's recent gains in popularity.",
+    "url": "https://sports.yahoo.com/mlb/articles/more-damage-jeff-passan-reveals-131000090.html"
+  },
+  {
+    "date": "2026-12-03",
     "outlet": "KGO (Yahoo Sports)",
     "headline": "San Francisco ballpark workers worry as the lockout begins",
     "summary": "Businesses near Oracle Park and the union for about 800 stadium workers fear lost income if games are canceled and are urging owners to settle.",
@@ -47,12 +54,5 @@
     "headline": "Skenes speaks on owners and the product at union event",
     "summary": "Pirates ace Paul Skenes, at the union's Scottsdale press conference, said he wants every owner to try to field a strong team, and said an extension with Pittsburgh has not come up.",
     "url": "https://sports.yahoo.com/mlb/articles/cy-young-ace-sounds-off-184648918.html"
-  },
-  {
-    "date": "2026-12-02",
-    "outlet": "Dodgers Nation",
-    "headline": "Manfred and the union trade shots as the lockout begins",
-    "summary": "Manfred says MLB will reach out to propose bargaining dates, while the union says owners planned the stoppage for years. Serious talks are expected closer to spring training.",
-    "url": "https://dodgersnation.com/rob-manfred-mlb-players-union-trade-blows-as-lockout-officially-begins/2026/12/02/"
   }
 ]
