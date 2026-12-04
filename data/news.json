@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-03",
+    "outlet": "CBS Sports",
+    "headline": "MLB removes player likenesses from league sites on day 2",
+    "summary": "CBS Sports' bargaining timeline notes the league replaced player headshots with a placeholder icon, redirected team sites and took down video, saying limits stay until a new CBA.",
+    "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/"
+  },
+  {
+    "date": "2026-12-03",
     "outlet": "ESPN (Yahoo Sports)",
     "headline": "Passan: the cap fight is only starting, and owners risk lasting harm",
     "summary": "Jeff Passan notes the sides met about 20 times over six months without progress on a cap, compares the standoff to the 1994-95 strike, and argues a prolonged fight could squander baseball's recent gains in popularity.",
@@ -47,12 +54,5 @@
     "headline": "Union chief says players will not be pushed into a salary cap",
     "summary": "Meyer, backed by more than 30 players, accused owners of chasing profits and said 35 offseason deals would have been blocked under MLB's plan. The sides have met 25 times and expect to resume talks this month.",
     "url": "https://www.nbcnews.com/sports/mlb/mlb-lockout-mlbpa-players-union-salary-cap-rcna612418"
-  },
-  {
-    "date": "2026-12-02",
-    "outlet": "USA Today (Yahoo Sports)",
-    "headline": "Skenes speaks on owners and the product at union event",
-    "summary": "Pirates ace Paul Skenes, at the union's Scottsdale press conference, said he wants every owner to try to field a strong team, and said an extension with Pittsburgh has not come up.",
-    "url": "https://sports.yahoo.com/mlb/articles/cy-young-ace-sounds-off-184648918.html"
   }
 ]
