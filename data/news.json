@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-04",
+    "outlet": "Front Office Sports",
+    "headline": "Lockout wipes out the Cubs Convention and other fanfests",
+    "summary": "The Cubs canceled their winter convention, MLB's portion of the San Diego winter meetings is off, and the major league Rule 5 draft is on hold indefinitely.",
+    "url": "https://frontofficesports.com/article/mlb-lockout-wipes-out-fanfests-major-league-winter-meetings/"
+  },
+  {
+    "date": "2026-12-04",
+    "outlet": "SB Nation (Yahoo Sports)",
+    "headline": "Players are set up for a longer lockout than many expect",
+    "summary": "James Dator breaks down the union stipend, $15,000 a month through March and $30,000 a month in season, and argues serious talks may not start until spring training nears. No next session is set.",
+    "url": "https://sports.yahoo.com/mlb/articles/mlb-players-prepared-keep-lockout-174601112.html"
+  },
+  {
+    "date": "2026-12-04",
     "outlet": "The Independent (Yahoo Sports)",
     "headline": "Trump: let the sides fight, for now",
     "summary": "The president said he would intervene in the lockout only when it would help, and noted that baseball is pursuing a cap that other leagues already have.",
@@ -40,19 +54,5 @@
     "headline": "Passan: the cap fight is only starting, and owners risk lasting harm",
     "summary": "Jeff Passan notes the sides met about 20 times over six months without progress on a cap, compares the standoff to the 1994-95 strike, and argues a prolonged fight could squander baseball's recent gains in popularity.",
     "url": "https://sports.yahoo.com/mlb/articles/more-damage-jeff-passan-reveals-131000090.html"
-  },
-  {
-    "date": "2026-12-03",
-    "outlet": "KGO (Yahoo Sports)",
-    "headline": "San Francisco ballpark workers worry as the lockout begins",
-    "summary": "Businesses near Oracle Park and the union for about 800 stadium workers fear lost income if games are canceled and are urging owners to settle.",
-    "url": "https://sports.yahoo.com/mlb/articles/oracle-park-workers-businesses-worry-070811999.html"
-  },
-  {
-    "date": "2026-12-02",
-    "outlet": "Sports Illustrated",
-    "headline": "Players accuse MLB of feeding them false cap claims",
-    "summary": "Marcus Semien and Chris Bassitt pushed back on the league's case for a cap, with Semien saying at least 10 clubs already treat the tax threshold as a hard limit.",
-    "url": "https://www.si.com/fannation/mlb/fastball/news/mlb-lockout-erupts-into-war-of-words-as-players-accuse-league-of-lying-alyssa3"
   }
 ]
