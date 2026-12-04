@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-03",
+    "outlet": "NY Post (Yahoo Sports)",
+    "headline": "Manfred: 60-game TV trigger will not change owners' cap stance",
+    "summary": "The commissioner said owners will keep pushing for a cap even if lost games push back MLB's next national TV deals to 2029. No talks are scheduled.",
+    "url": "https://sports.yahoo.com/general/articles/rob-manfred-warns-terrible-miscalculation-015213540.html"
+  },
+  {
+    "date": "2026-12-03",
     "outlet": "CBS Sports",
     "headline": "MLB removes player likenesses from league sites on day 2",
     "summary": "CBS Sports' bargaining timeline notes the league replaced player headshots with a placeholder icon, redirected team sites and took down video, saying limits stay until a new CBA.",
@@ -47,12 +54,5 @@
     "headline": "Lockout strands hundreds of unsigned free agents",
     "summary": "With transactions frozen, hundreds of the roughly 248 free agents FanGraphs tracked remain unsigned, including three of its top 20, such as Randy Arozarena and Walker Buehler.",
     "url": "https://sports.yahoo.com/mlb/articles/mlb-locked-players-hundreds-free-180609513.html"
-  },
-  {
-    "date": "2026-12-02",
-    "outlet": "AP (NBC News)",
-    "headline": "Union chief says players will not be pushed into a salary cap",
-    "summary": "Meyer, backed by more than 30 players, accused owners of chasing profits and said 35 offseason deals would have been blocked under MLB's plan. The sides have met 25 times and expect to resume talks this month.",
-    "url": "https://www.nbcnews.com/sports/mlb/mlb-lockout-mlbpa-players-union-salary-cap-rcna612418"
   }
 ]
