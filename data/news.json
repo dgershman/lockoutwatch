@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-04",
+    "outlet": "The Independent (Yahoo Sports)",
+    "headline": "Trump: let the sides fight, for now",
+    "summary": "The president said he would intervene in the lockout only when it would help, and noted that baseball is pursuing a cap that other leagues already have.",
+    "url": "https://sports.yahoo.com/mlb/articles/trump-reveals-stance-mlb-lockout-184408823.html"
+  },
+  {
+    "date": "2026-12-04",
+    "outlet": "USA Today (Yahoo Sports)",
+    "headline": "Lockout becomes a partisan issue in Washington",
+    "summary": "Gabe Lacques looks at how incoming Democratic members of Congress have backed the players and targeted MLB's antitrust exemption, while Trump has favored a cap.",
+    "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-opens-front-washington-181540117.html"
+  },
+  {
+    "date": "2026-12-04",
+    "outlet": "UPI (Yahoo Sports)",
+    "headline": "Union will pay locked-out players up to $225,000",
+    "summary": "The MLBPA stipend runs from January through September for 40-man roster players who opt in, drawn from a reserve the union says could last through 2028.",
+    "url": "https://sports.yahoo.com/mlb/articles/mlbpa-sets-player-pay-225k-161448584.html"
+  },
+  {
     "date": "2026-12-03",
     "outlet": "NY Post (Yahoo Sports)",
     "headline": "Manfred: 60-game TV trigger will not change owners' cap stance",
@@ -33,26 +54,5 @@
     "headline": "Players accuse MLB of feeding them false cap claims",
     "summary": "Marcus Semien and Chris Bassitt pushed back on the league's case for a cap, with Semien saying at least 10 clubs already treat the tax threshold as a hard limit.",
     "url": "https://www.si.com/fannation/mlb/fastball/news/mlb-lockout-erupts-into-war-of-words-as-players-accuse-league-of-lying-alyssa3"
-  },
-  {
-    "date": "2026-12-02",
-    "outlet": "Boston Globe",
-    "headline": "Union lays out its complaints against owners",
-    "summary": "Bruce Meyer said owners have misrepresented how a cap would affect pay and dismissed the league's lawsuit, while 34 players stood with him in Scottsdale. No talks are scheduled.",
-    "url": "https://www.bostonglobe.com/2026/12/02/sports/mlb-mlbpa-lockout/"
-  },
-  {
-    "date": "2026-12-02",
-    "outlet": "Yahoo Sports",
-    "headline": "Union chief brushes off MLB's lawsuit as lockout starts",
-    "summary": "Bruce Meyer labeled the league's preemptive suit against the union frivolous and said owners are not acting for fans. No talks or new proposals are scheduled.",
-    "url": "https://uk.sports.yahoo.com/news/mlbpa-responds-to-mlb-lockout-calls-leagues-lawsuit-against-union-ridiculous-and-frivolous-163225772.html"
-  },
-  {
-    "date": "2026-12-02",
-    "outlet": "Forbes (Yahoo Sports)",
-    "headline": "Lockout strands hundreds of unsigned free agents",
-    "summary": "With transactions frozen, hundreds of the roughly 248 free agents FanGraphs tracked remain unsigned, including three of its top 20, such as Randy Arozarena and Walker Buehler.",
-    "url": "https://sports.yahoo.com/mlb/articles/mlb-locked-players-hundreds-free-180609513.html"
   }
 ]
