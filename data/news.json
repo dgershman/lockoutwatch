@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-04",
+    "outlet": "The New York Times (via Archyde)",
+    "headline": "Bargaining teams eye a first post-lockout meeting next week",
+    "summary": "Unlike the 2021-22 lockout, when the sides waited weeks to talk, negotiators are reportedly coordinating schedules for a session as early as next week, though progress on the salary cap remains doubtful.",
+    "url": "https://www.archyde.com/mlb-owners-players-eye-quick-talks-after-lockout-unlike-2021-22-stoppage/"
+  },
+  {
+    "date": "2026-12-04",
     "outlet": "Front Office Sports",
     "headline": "Lockout wipes out the Cubs Convention and other fanfests",
     "summary": "The Cubs canceled their winter convention, MLB's portion of the San Diego winter meetings is off, and the major league Rule 5 draft is on hold indefinitely.",
@@ -47,12 +54,5 @@
     "headline": "MLB removes player likenesses from league sites on day 2",
     "summary": "CBS Sports' bargaining timeline notes the league replaced player headshots with a placeholder icon, redirected team sites and took down video, saying limits stay until a new CBA.",
     "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/"
-  },
-  {
-    "date": "2026-12-03",
-    "outlet": "ESPN (Yahoo Sports)",
-    "headline": "Passan: the cap fight is only starting, and owners risk lasting harm",
-    "summary": "Jeff Passan notes the sides met about 20 times over six months without progress on a cap, compares the standoff to the 1994-95 strike, and argues a prolonged fight could squander baseball's recent gains in popularity.",
-    "url": "https://sports.yahoo.com/mlb/articles/more-damage-jeff-passan-reveals-131000090.html"
   }
 ]
