@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-05",
+    "outlet": "SB Nation (Yahoo Sports)",
+    "headline": "Lockout notes: talks may restart soon, international signings on hold",
+    "summary": "A roundup notes bargaining could resume as soon as next week, the union's stipend reserve should last through at least 2028, and the Jan. 15 international signing date will slip until a new CBA is done.",
+    "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-notes-cba-negotiations-130300477.html"
+  },
+  {
+    "date": "2026-12-04",
+    "outlet": "Associated Press (Boston.com)",
+    "headline": "Owners and players compete for fans' support",
+    "summary": "AP says no new meetings are planned and talks may not resume until the new year, as MLB pushes its cap case online and the union promotes its Locked In campaign.",
+    "url": "https://www.boston.com/sports/boston-red-sox/2026/12/04/mlb-owners-players-fans-lockout/"
+  },
+  {
     "date": "2026-12-04",
     "outlet": "The New York Times (via Archyde)",
     "headline": "Bargaining teams eye a first post-lockout meeting next week",
@@ -40,19 +54,5 @@
     "headline": "Union will pay locked-out players up to $225,000",
     "summary": "The MLBPA stipend runs from January through September for 40-man roster players who opt in, drawn from a reserve the union says could last through 2028.",
     "url": "https://sports.yahoo.com/mlb/articles/mlbpa-sets-player-pay-225k-161448584.html"
-  },
-  {
-    "date": "2026-12-03",
-    "outlet": "NY Post (Yahoo Sports)",
-    "headline": "Manfred: 60-game TV trigger will not change owners' cap stance",
-    "summary": "The commissioner said owners will keep pushing for a cap even if lost games push back MLB's next national TV deals to 2029. No talks are scheduled.",
-    "url": "https://sports.yahoo.com/general/articles/rob-manfred-warns-terrible-miscalculation-015213540.html"
-  },
-  {
-    "date": "2026-12-03",
-    "outlet": "CBS Sports",
-    "headline": "MLB removes player likenesses from league sites on day 2",
-    "summary": "CBS Sports' bargaining timeline notes the league replaced player headshots with a placeholder icon, redirected team sites and took down video, saying limits stay until a new CBA.",
-    "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/"
   }
 ]
