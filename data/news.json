@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-06",
+    "outlet": "Fortune",
+    "headline": "Owners' war chest dwarfs the union's lockout fund",
+    "summary": "Fortune estimates clubs' combined $2.25 billion lockout reserve is about 4.3 times the MLBPA's reported $519.3 million in assets, after owners committed nearly $2.45 billion to free agents before the freeze.",
+    "url": "https://fortune.com/2026/12/06/mlb-team-owners-2-45-billion-contracts-13-3-billion-never-again/"
+  },
+  {
     "date": "2026-12-05",
     "outlet": "SB Nation (Yahoo Sports)",
     "headline": "Lockout notes: talks may restart soon, international signings on hold",
@@ -47,12 +54,5 @@
     "headline": "Lockout becomes a partisan issue in Washington",
     "summary": "Gabe Lacques looks at how incoming Democratic members of Congress have backed the players and targeted MLB's antitrust exemption, while Trump has favored a cap.",
     "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-opens-front-washington-181540117.html"
-  },
-  {
-    "date": "2026-12-04",
-    "outlet": "UPI (Yahoo Sports)",
-    "headline": "Union will pay locked-out players up to $225,000",
-    "summary": "The MLBPA stipend runs from January through September for 40-man roster players who opt in, drawn from a reserve the union says could last through 2028.",
-    "url": "https://sports.yahoo.com/mlb/articles/mlbpa-sets-player-pay-225k-161448584.html"
   }
 ]
