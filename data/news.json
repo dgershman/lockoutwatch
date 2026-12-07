@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-07",
+    "outlet": "FOX 9",
+    "headline": "Twins call off TwinsFest and Winter Caravan",
+    "summary": "Minnesota becomes the latest club to drop its winter fan events because players cannot take part during the lockout, with no talks scheduled.",
+    "url": "https://fox9.com/sports/minnesota-twins-cancel-twinsfest-winter-caravan-due-mlb-lockout"
+  },
+  {
     "date": "2026-12-06",
     "outlet": "Fortune",
     "headline": "Owners' war chest dwarfs the union's lockout fund",
@@ -47,12 +54,5 @@
     "headline": "Trump: let the sides fight, for now",
     "summary": "The president said he would intervene in the lockout only when it would help, and noted that baseball is pursuing a cap that other leagues already have.",
     "url": "https://sports.yahoo.com/mlb/articles/trump-reveals-stance-mlb-lockout-184408823.html"
-  },
-  {
-    "date": "2026-12-04",
-    "outlet": "USA Today (Yahoo Sports)",
-    "headline": "Lockout becomes a partisan issue in Washington",
-    "summary": "Gabe Lacques looks at how incoming Democratic members of Congress have backed the players and targeted MLB's antitrust exemption, while Trump has favored a cap.",
-    "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-opens-front-washington-181540117.html"
   }
 ]
