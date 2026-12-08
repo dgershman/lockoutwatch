@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-07",
+    "outlet": "SB Nation (Yahoo Sports)",
+    "headline": "A week in, still no bargaining",
+    "summary": "Neither side has gone back to the table since the lockout started, with no sessions announced, fan conventions being scrapped and the major league Rule 5 draft on hold.",
+    "url": "https://sports.yahoo.com/mlb/articles/no-additional-cba-progress-one-235915938.html"
+  },
+  {
+    "date": "2026-12-07",
     "outlet": "FOX 9",
     "headline": "Twins call off TwinsFest and Winter Caravan",
     "summary": "Minnesota becomes the latest club to drop its winter fan events because players cannot take part during the lockout, with no talks scheduled.",
@@ -47,12 +54,5 @@
     "headline": "Players are set up for a longer lockout than many expect",
     "summary": "James Dator breaks down the union stipend, $15,000 a month through March and $30,000 a month in season, and argues serious talks may not start until spring training nears. No next session is set.",
     "url": "https://sports.yahoo.com/mlb/articles/mlb-players-prepared-keep-lockout-174601112.html"
-  },
-  {
-    "date": "2026-12-04",
-    "outlet": "The Independent (Yahoo Sports)",
-    "headline": "Trump: let the sides fight, for now",
-    "summary": "The president said he would intervene in the lockout only when it would help, and noted that baseball is pursuing a cap that other leagues already have.",
-    "url": "https://sports.yahoo.com/mlb/articles/trump-reveals-stance-mlb-lockout-184408823.html"
   }
 ]
