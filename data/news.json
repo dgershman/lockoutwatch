@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-12-08",
+    "outlet": "Associated Press (ClickOnDetroit)",
+    "headline": "Bargaining to restart Thursday for the first time since the lockout",
+    "summary": "MLB and the union will meet Dec. 10 at the commissioner's office and again Dec. 17. In the last lockout the sides went six weeks without a session.",
+    "url": "https://www.clickondetroit.com/sports/2026/12/08/major-league-baseball-and-union-to-resume-labor-talks-on-thursday-for-first-time-since-lockout/"
+  },
+  {
+    "date": "2026-12-08",
+    "outlet": "USA Today (Yahoo Sports)",
+    "headline": "Talks return sooner than in the last lockout",
+    "summary": "Citing two people with knowledge of the talks, USA Today reported two pre-holiday sessions in New York, calling it modest progress despite the standoff over a cap.",
+    "url": "https://sports.yahoo.com/mlb/articles/good-news-mlb-lockout-negotiations-194558581.html"
+  },
+  {
+    "date": "2026-12-08",
+    "outlet": "Tampa Bay Times",
+    "headline": "Lockout will not stretch the Rays' Tropicana Field deal",
+    "summary": "A St. Petersburg official said a lost season would not push the Rays' stadium agreement beyond 2029, so the city would simply lose a year of games.",
+    "url": "https://www.tampabay.com/news/2026/12/08/mlb-lockout-rays-trop-tampa-stadium/"
+  },
+  {
+    "date": "2026-12-08",
     "outlet": "Front Office Sports",
     "headline": "Drug testing and discipline stall during the lockout",
     "summary": "Testing, including sample collection, is suspended until a new deal because the expired CBA set up the program. MLB is expected to hold off on discipline for Emmanuel Clase and Luis Ortiz until their federal sentencing.",
@@ -33,26 +54,5 @@
     "headline": "Owners' war chest dwarfs the union's lockout fund",
     "summary": "Fortune estimates clubs' combined $2.25 billion lockout reserve is about 4.3 times the MLBPA's reported $519.3 million in assets, after owners committed nearly $2.45 billion to free agents before the freeze.",
     "url": "https://fortune.com/2026/12/06/mlb-team-owners-2-45-billion-contracts-13-3-billion-never-again/"
-  },
-  {
-    "date": "2026-12-05",
-    "outlet": "SB Nation (Yahoo Sports)",
-    "headline": "Lockout notes: talks may restart soon, international signings on hold",
-    "summary": "A roundup notes bargaining could resume as soon as next week, the union's stipend reserve should last through at least 2028, and the Jan. 15 international signing date will slip until a new CBA is done.",
-    "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-notes-cba-negotiations-130300477.html"
-  },
-  {
-    "date": "2026-12-04",
-    "outlet": "Associated Press (Boston.com)",
-    "headline": "Owners and players compete for fans' support",
-    "summary": "AP says no new meetings are planned and talks may not resume until the new year, as MLB pushes its cap case online and the union promotes its Locked In campaign.",
-    "url": "https://www.boston.com/sports/boston-red-sox/2026/12/04/mlb-owners-players-fans-lockout/"
-  },
-  {
-    "date": "2026-12-04",
-    "outlet": "The New York Times (via Archyde)",
-    "headline": "Bargaining teams eye a first post-lockout meeting next week",
-    "summary": "Unlike the 2021-22 lockout, when the sides waited weeks to talk, negotiators are reportedly coordinating schedules for a session as early as next week, though progress on the salary cap remains doubtful.",
-    "url": "https://www.archyde.com/mlb-owners-players-eye-quick-talks-after-lockout-unlike-2021-22-stoppage/"
   }
 ]

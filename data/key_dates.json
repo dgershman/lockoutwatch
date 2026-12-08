@@ -88,6 +88,22 @@
     "state": "upcoming"
   },
   {
+    "date": "2026-12-10",
+    "end": "",
+    "event": "First bargaining session since the lockout",
+    "note": "Scheduled at the commissioner's office in New York",
+    "kind": "Labor",
+    "state": "upcoming"
+  },
+  {
+    "date": "2026-12-17",
+    "end": "",
+    "event": "Second post-lockout bargaining session",
+    "note": "Set before the holidays, per AP and USA Today",
+    "kind": "Labor",
+    "state": "upcoming"
+  },
+  {
     "date": "2027-02-09",
     "end": "",
     "event": "Spring training workouts begin",
