@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-08",
+    "outlet": "Front Office Sports",
+    "headline": "Drug testing and discipline stall during the lockout",
+    "summary": "Testing, including sample collection, is suspended until a new deal because the expired CBA set up the program. MLB is expected to hold off on discipline for Emmanuel Clase and Luis Ortiz until their federal sentencing.",
+    "url": "https://frontofficesports.com/article/mlb-lockout-clase-ortiz-suspensions/"
+  },
+  {
+    "date": "2026-12-08",
+    "outlet": "ClutchPoints (Yahoo Sports)",
+    "headline": "Lockout chatter online, led by Joey Votto",
+    "summary": "A roundup of social media reaction a week into the stoppage, including former Reds star Joey Votto pushing back on fans' takes. The piece notes no talks are scheduled and the cap remains the central dispute.",
+    "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-updates-joey-votto-175541984.html"
+  },
+  {
     "date": "2026-12-07",
     "outlet": "SB Nation (Yahoo Sports)",
     "headline": "A week in, still no bargaining",
@@ -40,19 +54,5 @@
     "headline": "Bargaining teams eye a first post-lockout meeting next week",
     "summary": "Unlike the 2021-22 lockout, when the sides waited weeks to talk, negotiators are reportedly coordinating schedules for a session as early as next week, though progress on the salary cap remains doubtful.",
     "url": "https://www.archyde.com/mlb-owners-players-eye-quick-talks-after-lockout-unlike-2021-22-stoppage/"
-  },
-  {
-    "date": "2026-12-04",
-    "outlet": "Front Office Sports",
-    "headline": "Lockout wipes out the Cubs Convention and other fanfests",
-    "summary": "The Cubs canceled their winter convention, MLB's portion of the San Diego winter meetings is off, and the major league Rule 5 draft is on hold indefinitely.",
-    "url": "https://frontofficesports.com/article/mlb-lockout-wipes-out-fanfests-major-league-winter-meetings/"
-  },
-  {
-    "date": "2026-12-04",
-    "outlet": "SB Nation (Yahoo Sports)",
-    "headline": "Players are set up for a longer lockout than many expect",
-    "summary": "James Dator breaks down the union stipend, $15,000 a month through March and $30,000 a month in season, and argues serious talks may not start until spring training nears. No next session is set.",
-    "url": "https://sports.yahoo.com/mlb/articles/mlb-players-prepared-keep-lockout-174601112.html"
   }
 ]
