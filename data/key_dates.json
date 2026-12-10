@@ -91,17 +91,17 @@
     "date": "2026-12-10",
     "end": "",
     "event": "First bargaining session since the lockout",
-    "note": "Scheduled at the commissioner's office in New York",
+    "note": "Union rejected MLB's 154-game plan; no movement on the cap, some progress on smaller issues",
     "kind": "Labor",
-    "state": "next"
+    "state": "done"
   },
   {
     "date": "2026-12-17",
     "end": "",
     "event": "Second post-lockout bargaining session",
-    "note": "Set before the holidays, per AP and USA Today",
+    "note": "At MLBPA headquarters in New York; last scheduled session before the holidays",
     "kind": "Labor",
-    "state": "upcoming"
+    "state": "next"
   },
   {
     "date": "2027-02-09",

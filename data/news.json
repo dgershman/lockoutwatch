@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-10",
+    "outlet": "USA Today (Yahoo Sports)",
+    "headline": "Players turn down a shorter season as talks resume",
+    "summary": "Bob Nightengale reports the first post-lockout session produced no progress on core economics, with the union rejecting a 154-game schedule tied to a cap. Smaller items like grievances and discipline moved forward, and the next meeting is Dec. 17 at the union's offices.",
+    "url": "https://sports.yahoo.com/mlb/articles/mlb-players-reject-proposal-shorten-182811589.html"
+  },
+  {
+    "date": "2026-12-10",
+    "outlet": "The Big Lead (Yahoo Sports)",
+    "headline": "No breakthrough in the first meeting since the lockout",
+    "summary": "Citing ESPN's Jesse Rogers, the piece details MLB's proposed 154-game season, best-of-seven Division Series and added off day, all linked to a cap the players oppose. Neither side shows signs of moving on the cap.",
+    "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-goes-bad-worse-183604719.html"
+  },
+  {
+    "date": "2026-12-10",
     "outlet": "Dallas Sports Journal",
     "headline": "Low expectations for the first post-lockout session",
     "summary": "Citing ESPN's Jesse Rogers, the report says Thursday's meeting in Manhattan is likely to stick to smaller issues with no movement expected on a cap, ahead of another session on Dec. 17.",
@@ -40,19 +54,5 @@
     "headline": "Lockout will not stretch the Rays' Tropicana Field deal",
     "summary": "A St. Petersburg official said a lost season would not push the Rays' stadium agreement beyond 2029, so the city would simply lose a year of games.",
     "url": "https://www.tampabay.com/news/2026/12/08/mlb-lockout-rays-trop-tampa-stadium/"
-  },
-  {
-    "date": "2026-12-08",
-    "outlet": "Front Office Sports",
-    "headline": "Drug testing and discipline stall during the lockout",
-    "summary": "Testing, including sample collection, is suspended until a new deal because the expired CBA set up the program. MLB is expected to hold off on discipline for Emmanuel Clase and Luis Ortiz until their federal sentencing.",
-    "url": "https://frontofficesports.com/article/mlb-lockout-clase-ortiz-suspensions/"
-  },
-  {
-    "date": "2026-12-08",
-    "outlet": "ClutchPoints (Yahoo Sports)",
-    "headline": "Lockout chatter online, led by Joey Votto",
-    "summary": "A roundup of social media reaction a week into the stoppage, including former Reds star Joey Votto pushing back on fans' takes. The piece notes no talks are scheduled and the cap remains the central dispute.",
-    "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-updates-joey-votto-175541984.html"
   }
 ]
