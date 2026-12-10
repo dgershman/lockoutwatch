@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-10",
+    "outlet": "Dallas Sports Journal",
+    "headline": "Low expectations for the first post-lockout session",
+    "summary": "Citing ESPN's Jesse Rogers, the report says Thursday's meeting in Manhattan is likely to stick to smaller issues with no movement expected on a cap, ahead of another session on Dec. 17.",
+    "url": "https://dallassportsjournal.com/mlb-lockout-first-bargaining-session-december/"
+  },
+  {
     "date": "2026-12-09",
     "outlet": "Front Office Sports (Yahoo Sports)",
     "headline": "Mookie Betts expects a 2027 season despite the lockout",
@@ -47,12 +54,5 @@
     "headline": "Lockout chatter online, led by Joey Votto",
     "summary": "A roundup of social media reaction a week into the stoppage, including former Reds star Joey Votto pushing back on fans' takes. The piece notes no talks are scheduled and the cap remains the central dispute.",
     "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-updates-joey-votto-175541984.html"
-  },
-  {
-    "date": "2026-12-07",
-    "outlet": "SB Nation (Yahoo Sports)",
-    "headline": "A week in, still no bargaining",
-    "summary": "Neither side has gone back to the table since the lockout started, with no sessions announced, fan conventions being scrapped and the major league Rule 5 draft on hold.",
-    "url": "https://sports.yahoo.com/mlb/articles/no-additional-cba-progress-one-235915938.html"
   }
 ]
