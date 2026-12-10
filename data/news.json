@@ -2,6 +2,20 @@
   {
     "date": "2026-12-10",
     "outlet": "USA Today (Yahoo Sports)",
+    "headline": "House Democrats press Manfred on the lockout and team finances",
+    "summary": "A dozen Democrats led by Rep. Dave Min asked the commissioner nine questions about the lockout and requested a decade of league revenue and profit data, with answers due Dec. 23.",
+    "url": "https://sports.yahoo.com/sports-business/articles/house-democrats-demand-mlb-lockout-222538883.html"
+  },
+  {
+    "date": "2026-12-10",
+    "outlet": "Associated Press (Yahoo Sports)",
+    "headline": "Arizona leaders warn MLB about the cost of a lost spring",
+    "summary": "The Cactus League, Gov. Katie Hobbs and host-city mayors told Manfred a disrupted 2027 spring training would damage the state's tourism economy.",
+    "url": "https://sports.yahoo.com/mlb/articles/cactus-league-sends-letter-mlb-225402911.html"
+  },
+  {
+    "date": "2026-12-10",
+    "outlet": "USA Today (Yahoo Sports)",
     "headline": "Players turn down a shorter season as talks resume",
     "summary": "Bob Nightengale reports the first post-lockout session produced no progress on core economics, with the union rejecting a 154-game schedule tied to a cap. Smaller items like grievances and discipline moved forward, and the next meeting is Dec. 17 at the union's offices.",
     "url": "https://sports.yahoo.com/mlb/articles/mlb-players-reject-proposal-shorten-182811589.html"
@@ -40,19 +54,5 @@
     "headline": "Bargaining to restart Thursday for the first time since the lockout",
     "summary": "MLB and the union will meet Dec. 10 at the commissioner's office and again Dec. 17. In the last lockout the sides went six weeks without a session.",
     "url": "https://www.clickondetroit.com/sports/2026/12/08/major-league-baseball-and-union-to-resume-labor-talks-on-thursday-for-first-time-since-lockout/"
-  },
-  {
-    "date": "2026-12-08",
-    "outlet": "USA Today (Yahoo Sports)",
-    "headline": "Talks return sooner than in the last lockout",
-    "summary": "Citing two people with knowledge of the talks, USA Today reported two pre-holiday sessions in New York, calling it modest progress despite the standoff over a cap.",
-    "url": "https://sports.yahoo.com/mlb/articles/good-news-mlb-lockout-negotiations-194558581.html"
-  },
-  {
-    "date": "2026-12-08",
-    "outlet": "Tampa Bay Times",
-    "headline": "Lockout will not stretch the Rays' Tropicana Field deal",
-    "summary": "A St. Petersburg official said a lost season would not push the Rays' stadium agreement beyond 2029, so the city would simply lose a year of games.",
-    "url": "https://www.tampabay.com/news/2026/12/08/mlb-lockout-rays-trop-tampa-stadium/"
   }
 ]
