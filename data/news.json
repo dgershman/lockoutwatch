@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-10",
+    "outlet": "New York Post (Yahoo Sports)",
+    "headline": "Cap impasse holds after the first lockout meeting",
+    "summary": "Both sides said meeting in person did no harm, but owners still insist on a cap and the union still refuses one. Some common ground emerged on grievances, investigations and discipline, with the next session set for Dec. 17.",
+    "url": "https://sports.yahoo.com/mlb/articles/mlb-players-union-remain-salary-000259547.html"
+  },
+  {
+    "date": "2026-12-10",
     "outlet": "USA Today (Yahoo Sports)",
     "headline": "House Democrats press Manfred on the lockout and team finances",
     "summary": "A dozen Democrats led by Rep. Dave Min asked the commissioner nine questions about the lockout and requested a decade of league revenue and profit data, with answers due Dec. 23.",
@@ -47,12 +54,5 @@
     "headline": "Agenda unclear as bargaining resumes in New York",
     "summary": "Ahead of Thursday's session at league headquarters, it is not settled whether core economics will be on the table. Bruce Meyer pushed back on MLB's planned NLRB complaint, and FOS notes owners dropped their bid to bar teenagers from the draft.",
     "url": "https://sports.yahoo.com/mlb/articles/mlb-owners-players-meet-good-153612472.html"
-  },
-  {
-    "date": "2026-12-08",
-    "outlet": "Associated Press (ClickOnDetroit)",
-    "headline": "Bargaining to restart Thursday for the first time since the lockout",
-    "summary": "MLB and the union will meet Dec. 10 at the commissioner's office and again Dec. 17. In the last lockout the sides went six weeks without a session.",
-    "url": "https://www.clickondetroit.com/sports/2026/12/08/major-league-baseball-and-union-to-resume-labor-talks-on-thursday-for-first-time-since-lockout/"
   }
 ]
