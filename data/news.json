@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-14",
+    "outlet": "MLB Trade Rumors",
+    "headline": "Union backs reseeding the playoffs by record",
+    "summary": "Citing The Athletic, MLBTR says the players would have the top seed face the lowest-ranked team left in the Division Series. The idea is the union's answer to MLB's pick-your-opponent format, which came packaged with a shorter season and a cap.",
+    "url": "https://www.mlbtraderumors.com/2026/12/mlbpa-in-favor-of-playoff-reseeding.html"
+  },
+  {
+    "date": "2026-12-13",
+    "outlet": "New York Daily News (Yahoo Sports)",
+    "headline": "Column: players should start bargaining over a cap",
+    "summary": "Bill Madden argues the union should accept a cap in principle and fight over its terms rather than reject every cap-linked offer. He lays out the owners' concessions, including a $1 million minimum and earlier free agency, and questions the claim that most fans want a cap.",
+    "url": "https://sports.yahoo.com/mlb/articles/bill-madden-mlb-players-alter-103000495.html"
+  },
+  {
     "date": "2026-12-13",
     "outlet": "Dodgers Nation (Yahoo Sports)",
     "headline": "Betts unsure a 2027 season will happen",
@@ -40,19 +54,5 @@
     "headline": "House Democrats press Manfred on the lockout and team finances",
     "summary": "A dozen Democrats led by Rep. Dave Min asked the commissioner nine questions about the lockout and requested a decade of league revenue and profit data, with answers due Dec. 23.",
     "url": "https://sports.yahoo.com/sports-business/articles/house-democrats-demand-mlb-lockout-222538883.html"
-  },
-  {
-    "date": "2026-12-10",
-    "outlet": "Associated Press (Yahoo Sports)",
-    "headline": "Arizona leaders warn MLB about the cost of a lost spring",
-    "summary": "The Cactus League, Gov. Katie Hobbs and host-city mayors told Manfred a disrupted 2027 spring training would damage the state's tourism economy.",
-    "url": "https://sports.yahoo.com/mlb/articles/cactus-league-sends-letter-mlb-225402911.html"
-  },
-  {
-    "date": "2026-12-10",
-    "outlet": "USA Today (Yahoo Sports)",
-    "headline": "Players turn down a shorter season as talks resume",
-    "summary": "Bob Nightengale reports the first post-lockout session produced no progress on core economics, with the union rejecting a 154-game schedule tied to a cap. Smaller items like grievances and discipline moved forward, and the next meeting is Dec. 17 at the union's offices.",
-    "url": "https://sports.yahoo.com/mlb/articles/mlb-players-reject-proposal-shorten-182811589.html"
   }
 ]
