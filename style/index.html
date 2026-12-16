@@ -228,7 +228,9 @@ No MLB or team logos. No links or URLs other than lockoutwatch.com in the image.
         </table>
       </div>
 
-      <p class="warnline"><code>og.png</code> and <code>apple-touch-icon.png</code> still use an older light theme (cream #f6f5f1, dark green #0f3d2e, serif wordmark). They are link preview and icon assets only. Do not take colors or type from them for social graphics.</p>
+      <h3>Link preview</h3>
+      <p class="small" style="margin-bottom:10px"><code>/og.png</code> (1200×630) is the approved link preview image: #0e1a14 background, mint #9fd4bd accent, Oswald wordmark. <code>/apple-touch-icon.png</code> is the baseball icon alone on #0e1a14. Both follow this guide.</p>
+      <img src="/og.png" width="1200" height="630" alt="og.png link preview: Lockout Watch wordmark on dark green" style="display:block;width:100%;max-width:600px;height:auto;border:1px solid var(--line);border-radius:6px">
     </section>
 
     <!-- 3. Typography -->
@@ -479,7 +481,6 @@ No MLB or team logos. No links or URLs other than lockoutwatch.com in the image.
             <li>Don't put links, handles, or any URL other than lockoutwatch.com in the image. Links go in the post's first reply.</li>
             <li>Don't drop the day number or the URL.</li>
             <li>Don't use seam red #b42318 for text.</li>
-            <li>Don't use colors or the serif wordmark from og.png.</li>
             <li>Don't stretch, recolor, or add effects to the wordmark.</li>
             <li>Don't link this page from the nav, footer, or sitemap.</li>
           </ul>
@@ -562,10 +563,10 @@ No MLB or team logos. No links or URLs other than lockoutwatch.com in the image.
     "favicon": { "file": "/favicon.svg", "fill": "#ffffff", "outline": "#1d1c1a", "seams": "#b42318", "note": "On dark graphics use the header version (no fill, currentColor outline)." },
     "donts": ["Recolor the seams", "Stretch or rotate", "Add outlines or shadows", "Set the text in another font or in title case", "Pair it with any MLB or team logo"]
   },
-  "legacyAssets": {
-    "files": ["/og.png", "/apple-touch-icon.png"],
-    "theme": { "cream": "#f6f5f1", "darkGreen": "#0f3d2e", "wordmark": "serif" },
-    "note": "Link preview and icon assets only. Do not take colors or type from them for social graphics."
+  "linkPreview": {
+    "og": { "file": "/og.png", "width": 1200, "height": 630 },
+    "touchIcon": { "file": "/apple-touch-icon.png", "width": 180, "height": 180 },
+    "note": "Approved. Both use the brand palette in this guide."
   },
   "dayCard": {
     "shared": {
@@ -637,7 +638,6 @@ No MLB or team logos. No links or URLs other than lockoutwatch.com in the image.
       "Don't put links, handles, or any URL other than lockoutwatch.com in the image. Links go in the post's first reply.",
       "Don't drop the day number or the URL.",
       "Don't use seam red #b42318 for text.",
-      "Don't use colors or the serif wordmark from og.png.",
       "Don't stretch, recolor, or add effects to the wordmark.",
       "Don't link this page from the nav, footer, or sitemap."
     ]
