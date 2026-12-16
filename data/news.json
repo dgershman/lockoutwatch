@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-15",
+    "outlet": "Yahoo Sports",
+    "headline": "Analysis: little progress likely before mid-February",
+    "summary": "Jake Mintz expects Thursday's New York session to stick to less contentious topics and sees no real movement on core economics until mid-February. He notes talks started sooner than in 2021-22, and flags the All-Star Game and a 60-game threshold in TV deals as later pressure points.",
+    "url": "https://sports.yahoo.com/mlb/article/mlb-lockout-dont-expect-any-progress-in-cba-negotiations-anytime-soon-202134227.html"
+  },
+  {
+    "date": "2026-12-15",
     "outlet": "The Big Lead (Yahoo Sports)",
     "headline": "Olney: owners appear ready to lose games over a cap",
     "summary": "Citing ESPN's Buster Olney, the piece says ownership seems prepared to sacrifice regular-season games to win a salary cap, and questions how long union solidarity holds given players' differing finances.",
@@ -47,12 +54,5 @@
     "headline": "Little movement expected before spring training, union source says",
     "summary": "NBC reports the Dec. 10 session focused mostly on non-economic topics such as international play, betting policy, grievances and discipline. A source close to the players expects little progress until mid-February, and Manfred said the 60-game TV extension clause will not drive MLB's position.",
     "url": "https://www.nbcnews.com/sports/mlb/mlb-mlbpa-hold-first-meeting-lockout-rcna613595"
-  },
-  {
-    "date": "2026-12-10",
-    "outlet": "New York Post (Yahoo Sports)",
-    "headline": "Cap impasse holds after the first lockout meeting",
-    "summary": "Both sides said meeting in person did no harm, but owners still insist on a cap and the union still refuses one. Some common ground emerged on grievances, investigations and discipline, with the next session set for Dec. 17.",
-    "url": "https://sports.yahoo.com/mlb/articles/mlb-players-union-remain-salary-000259547.html"
   }
 ]
