@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-T5SCXRT3MH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-T5SCXRT3MH');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0e1a14">
+  <title>Lockout Watch style guide (internal)</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/style.css">
+  <style>
+    /* Page chrome (style guide only; production tokens come from /assets/style.css) */
+    main { padding: 28px 0 64px; }
+    .sg { padding: 40px 0 8px; border-top: 1px solid var(--line); margin-top: 40px; scroll-margin-top: 16px; }
+    .sg:first-child { border-top: 0; margin-top: 0; padding-top: 12px; }
+    .sg > h2.display { margin-bottom: 6px; }
+    .sg > .sub { color: var(--muted); margin: 0 0 20px; max-width: 52rem; }
+    .sg h3 { font-family: var(--display); font-weight: 600; text-transform: uppercase; letter-spacing: .03em; font-size: 17px; margin: 28px 0 10px; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .88em; color: var(--accent); }
+    pre { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; overflow-x: auto; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; line-height: 1.6; color: var(--fg); white-space: pre-wrap; word-break: break-word; }
+    pre.json { white-space: pre; word-break: normal; max-height: 40rem; }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 0; padding: 0; list-style: none; }
+    .toc a { display: inline-block; text-decoration: none; border: 1px solid var(--line); background: var(--panel); border-radius: 999px; padding: 6px 14px; font-size: 13px; font-weight: 500; color: var(--muted); }
+    .toc a:hover { color: var(--accent); border-color: var(--accent); }
+    .warnline { margin: 14px 0 0; padding: 10px 14px; border-left: 3px solid var(--warn); background: var(--panel); border-radius: 0 8px 8px 0; font-size: 14px; color: var(--fg); max-width: 52rem; }
+    .copyrow { display: flex; justify-content: flex-end; margin: 0 0 8px; }
+
+    /* Tables */
+    .tbl { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .tbl th, .tbl td { text-align: left; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .tbl th { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 600; }
+    .tbl td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .tblwrap { overflow-x: auto; }
+    .dot { display: inline-block; width: 14px; height: 14px; border-radius: 4px; vertical-align: -2px; margin-right: 8px; border: 1px solid rgba(255,255,255,.12); }
+
+    /* Swatches */
+    .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 14px; }
+    .sw { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
+    .sw .chipc { height: 84px; border-bottom: 1px solid var(--line); }
+    .sw .meta { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 4px; }
+    .sw .name { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+    .sw .name code { color: var(--fg); font-size: 13px; }
+    .sw .hex { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; color: var(--muted); }
+    .sw .role { font-size: 13px; color: var(--muted); margin: 0; line-height: 1.45; }
+    .sw .use { font-size: 13px; margin: 0; line-height: 1.45; }
+    .sw .use b { color: var(--accent); font-weight: 600; }
+
+    /* Type specimens */
+    .specs { display: flex; flex-direction: column; }
+    .spec { padding: 18px 0; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+    .spec .smeta { font-size: 12px; color: var(--dim); text-transform: none; letter-spacing: 0; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .spec .smeta b { color: var(--accent); font-weight: 600; }
+
+    /* Wordmark */
+    .wm-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 14px; }
+    .wm-tile { border: 1px solid var(--line); border-radius: var(--radius); padding: 32px 24px; display: flex; flex-direction: column; gap: 18px; align-items: flex-start; justify-content: space-between; min-height: 180px; }
+    .wm-tile.on-bg { background: var(--bg); }
+    .wm-tile.on-panel { background: var(--panel); }
+    .wm-tile .note { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; color: var(--dim); }
+    .lockup { display: inline-flex; align-items: center; gap: var(--gap, 10px); font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: .04em; font-size: var(--ts, 20px); line-height: 1; color: var(--fg); white-space: nowrap; }
+    .lockup svg { width: var(--is, 26px); height: var(--is, 26px); flex: none; }
+    .clear { position: relative; display: inline-block; padding: var(--cs); outline: 1px dashed var(--accent); outline-offset: -1px; background: repeating-linear-gradient(45deg, rgba(159,212,189,.07) 0 6px, transparent 6px 12px); }
+    .clear > .lockup { background: var(--bg); }
+    .favs { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+    .favs figure { margin: 0; display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+    .favs figcaption { font-size: 12px; color: var(--muted); }
+    .favs img, .favs svg { width: 48px; height: 48px; display: block; color: var(--fg); }
+
+    /* Card mockups: true pixel size, scaled to fit */
+    .mockups { display: grid; grid-template-columns: 1fr; gap: 28px; }
+    @media (min-width: 900px) { .mockups { grid-template-columns: 1fr 1fr; } .mockups .wide { grid-column: 1 / -1; } }
+    .mock { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+    .mock .label { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .mock .label b { font-family: var(--display); font-weight: 600; text-transform: uppercase; letter-spacing: .03em; font-size: 16px; }
+    .mock .label span { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; color: var(--dim); }
+    .frame { position: relative; width: 100%; container-type: inline-size; overflow: hidden; border: 1px solid var(--line); border-radius: 6px; background: #0e1a14; }
+    .frame.x  { aspect-ratio: 1600 / 900; }
+    .frame.fb { aspect-ratio: 1080 / 1080; }
+    .frame.ig { aspect-ratio: 1080 / 1350; }
+    .mockups .ig-cell { max-width: 520px; }
+
+    .lwcard {
+      position: absolute; top: 0; left: 0;
+      width: var(--w); height: var(--h);
+      box-sizing: border-box;
+      background: #0e1a14;
+      border-top: 12px solid #9fd4bd;
+      padding: var(--pt) var(--px) var(--pb);
+      display: flex; flex-direction: column;
+      overflow: hidden;
+      transform-origin: top left;
+      transform: scale(var(--s, .25));
+      color: #f1efe6;
+    }
+    @supports (transform: scale(calc(1px / 1px))) {
+      .lwcard { transform: scale(calc(100cqw / var(--w))); }
+    }
+    .lwcard .c-head { margin: 0; font-family: Oswald, "Arial Narrow", Impact, sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: var(--hs); line-height: 1.1; color: #f1efe6; }
+    .lwcard .c-headline { margin: var(--g1) 0 0; max-width: var(--hmax); font-family: Oswald, "Arial Narrow", Impact, sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: .01em; line-height: 1.02; font-size: var(--hls); color: #9fd4bd; text-align: left; }
+    .lwcard .c-spacer { flex: 1 1 auto; }
+    .lwcard .c-source { margin: 0; font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-weight: 500; font-size: var(--ss); line-height: 1.3; color: #b3c4ba; }
+    .lwcard .c-rule { margin-top: var(--g2); height: 0; border-top: 2px solid #22372c; width: 100%; }
+    .lwcard .c-foot { margin-top: var(--g3); display: flex; justify-content: space-between; align-items: center; }
+    .lwcard .c-foot .lockup { color: #f1efe6; }
+    .lwcard .c-url { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-weight: 600; font-size: var(--us); line-height: 1; color: #9fd4bd; text-transform: lowercase; }
+
+    .lwcard.x  { --w: 1600px; --h: 900px;  --px: 80px; --pt: 72px; --pb: 64px; --hs: 56px; --g1: 40px; --hls: 104px; --hmax: 1440px; --ss: 30px; --g2: 24px; --g3: 24px; --is: 44px; --ts: 34px; --gap: 14px; --us: 32px; }
+    .lwcard.fb { --w: 1080px; --h: 1080px; --px: 72px; --pt: 72px; --pb: 64px; --hs: 48px; --g1: 48px; --hls: 96px;  --hmax: 936px;  --ss: 28px; --g2: 24px; --g3: 24px; --is: 40px; --ts: 30px; --gap: 12px; --us: 30px; }
+    .lwcard.ig { --w: 1080px; --h: 1350px; --px: 72px; --pt: 96px; --pb: 96px; --hs: 48px; --g1: 56px; --hls: 104px; --hmax: 936px;  --ss: 28px; --g2: 28px; --g3: 28px; --is: 40px; --ts: 30px; --gap: 12px; --us: 30px; }
+
+    .fontstate { font-size: 13px; color: var(--muted); margin: 0 0 16px; }
+    .fontstate.ok::before { content: "\2713  "; color: var(--ok); font-weight: 700; }
+
+    /* Do / Don't */
+    .rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 16px; }
+    .rules .card { gap: 10px; }
+    .rules h3 { margin: 0; }
+    .rules .do h3 { color: var(--ok); }
+    .rules .dont h3 { color: var(--bad); }
+    .rules ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 15px; }
+    .rules li { position: relative; padding-left: 26px; line-height: 1.45; }
+    .rules .do li::before { content: "\2713"; position: absolute; left: 2px; color: var(--ok); font-weight: 700; }
+    .rules .dont li::before { content: "\2715"; position: absolute; left: 2px; color: var(--bad); font-weight: 700; }
+
+    .sgfoot { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--dim); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 5.5c3 3 4.5 6.5 4.5 10.5S12 23.5 9 26.5M23 5.5c-3 3-4.5 6.5-4.5 10.5s1.5 7.5 4.5 10.5" fill="none" stroke="#b42318" stroke-width="1.8" stroke-dasharray="2 1.6"/></svg>
+        Lockout Watch
+      </a>
+      <span class="kicker">Style guide · internal</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <!-- Intro -->
+    <section class="sg" id="top">
+      <p class="kicker">Brand reference</p>
+      <h1>Lockout Watch style guide</h1>
+      <p class="lede">Internal brand reference for LockoutWatch social graphics. This URL is unlisted: noindex, not in the nav, not in the sitemap.</p>
+      <p class="warnline">The current social cards (navy background, orange headline) are off brand. This page replaces them as the reference for every LockoutWatch post graphic, especially the daily day count card.</p>
+      <ul class="toc" aria-label="Contents">
+        <li><a href="#top">Intro</a></li>
+        <li><a href="#models">For models</a></li>
+        <li><a href="#color">Color</a></li>
+        <li><a href="#type">Typography</a></li>
+        <li><a href="#wordmark">Wordmark</a></li>
+        <li><a href="#cards">Day count cards</a></li>
+        <li><a href="#rules">Do's and don'ts</a></li>
+        <li><a href="#tokens">JSON tokens</a></li>
+      </ul>
+    </section>
+
+    <!-- 1. For models -->
+    <section class="sg" id="models">
+      <h2 class="display">For models</h2>
+      <p class="sub">Paste this block into the prompt of any model that builds a LockoutWatch graphic. It is the short version of everything below.</p>
+      <div class="copyrow"><button type="button" class="btn ghost" data-copy="models-prompt">Copy prompt</button></div>
+<pre id="models-prompt">You are designing a LockoutWatch social graphic for lockoutwatch.com.
+The brand is dark forest green, not navy. Background is #0e1a14. There is no navy anywhere in the palette.
+Accent is mint #9fd4bd. Orange #f0864a is a data color for the players' union (MLBPA) on the site's charts, not the brand accent. Do not use it for headlines.
+Text is warm off white #f1efe6. Secondary text is #b3c4ba. Muted detail is #8ea398. Panels are #15251d with 1px #22372c borders, radius 14px.
+Display type is Oswald, uppercase, weights 600 and 700. Body and source lines are Inter, weights 400 to 600.
+Wordmark is an outlined baseball icon (seams #b42318) followed by "LOCKOUT WATCH" in Oswald 700, uppercase, letter spacing .04em.
+Day count card: background #0e1a14, header "MLB LOCKOUT • DAY N" in #f1efe6, headline in #9fd4bd, source line in #b3c4ba, footer "lockoutwatch.com" in #9fd4bd. Always include the day number and lockoutwatch.com.
+No MLB or team logos. No links or URLs other than lockoutwatch.com in the image. No em dashes or hyphens used as dashes in card copy.</pre>
+    </section>
+
+    <!-- 2. Color -->
+    <section class="sg" id="color">
+      <h2 class="display">Color</h2>
+      <p class="sub">Values from <code>:root</code> in <code>/assets/style.css</code>. The brand is dark forest green with a mint accent. Data colors (MLB blue, MLBPA orange) and status colors are for meaning, never decoration.</p>
+
+      <div class="swatches">
+        <div class="sw"><div class="chipc" style="background:#0e1a14"></div><div class="meta"><div class="name"><code>--bg</code><span class="hex">#0e1a14</span></div><p class="role">Page background (also <code>theme-color</code>)</p><p class="use"><b>Social:</b> Card background. Always.</p></div></div>
+        <div class="sw"><div class="chipc" style="background:#15251d"></div><div class="meta"><div class="name"><code>--panel</code><span class="hex">#15251d</span></div><p class="role">Card and surface background</p><p class="use"><b>Social:</b> Optional inset panels or boxes on a graphic</p></div></div>
+        <div class="sw"><div class="chipc" style="background:#f1efe6"></div><div class="meta"><div class="name"><code>--fg</code><span class="hex">#f1efe6</span></div><p class="role">Primary text</p><p class="use"><b>Social:</b> Header "MLB LOCKOUT • DAY N", main text</p></div></div>
+        <div class="sw"><div class="chipc" style="background:#b3c4ba"></div><div class="meta"><div class="name"><code>--muted</code><span class="hex">#b3c4ba</span></div><p class="role">Secondary text, labels, notes</p><p class="use"><b>Social:</b> Source line</p></div></div>
+        <div class="sw"><div class="chipc" style="background:#8ea398"></div><div class="meta"><div class="name"><code>--dim</code><span class="hex">#8ea398</span></div><p class="role">Lowest emphasis text ("as of" lines)</p><p class="use"><b>Social:</b> Small timestamps only</p></div></div>
+        <div class="sw"><div class="chipc" style="background:#22372c"></div><div class="meta"><div class="name"><code>--line</code><span class="hex">#22372c</span></div><p class="role">Borders and dividers</p><p class="use"><b>Social:</b> Hairline rules, panel borders</p></div></div>
+        <div class="sw"><div class="chipc" style="background:#9fd4bd"></div><div class="meta"><div class="name"><code>--accent</code><span class="hex">#9fd4bd</span></div><p class="role">Brand accent: buttons, "more" links, active filters</p><p class="use"><b>Social:</b> Headline and footer URL</p></div></div>
+        <div class="sw"><div class="chipc" style="background:#d6dfd9"></div><div class="meta"><div class="name"><code>lede (hardcoded)</code><span class="hex">#d6dfd9</span></div><p class="role">Day card lede text</p><p class="use"><b>Social:</b> Optional secondary copy</p></div></div>
+        <div class="sw"><div class="chipc" style="background:#6ea0e6"></div><div class="meta"><div class="name"><code>--mlb</code><span class="hex">#6ea0e6</span></div><p class="role">Data: MLB (owners) in charts</p><p class="use"><b>Social:</b> Only when a graphic shows owners vs players data</p></div></div>
+        <div class="sw"><div class="chipc" style="background:#f0864a"></div><div class="meta"><div class="name"><code>--mlbpa</code><span class="hex">#f0864a</span></div><p class="role">Data: MLBPA (players) in charts</p><p class="use"><b>Social:</b> Only when a graphic shows owners vs players data. Not the brand accent.</p></div></div>
+        <div class="sw"><div class="chipc" style="background:#7d8e85"></div><div class="meta"><div class="name"><code>--neutral</code><span class="hex">#7d8e85</span></div><p class="role">Data: neutral</p><p class="use"><b>Social:</b> Data graphics only</p></div></div>
+        <div class="sw"><div class="chipc" style="background:#5fbf85"></div><div class="meta"><div class="name"><code>--ok</code><span class="hex">#5fbf85</span></div><p class="role">Status: good, agreed, overlap</p><p class="use"><b>Social:</b> Status only</p></div></div>
+        <div class="sw"><div class="chipc" style="background:#e0a84a"></div><div class="meta"><div class="name"><code>--warn</code><span class="hex">#e0a84a</span></div><p class="role">Status: moderate, warning</p><p class="use"><b>Social:</b> Status only</p></div></div>
+        <div class="sw"><div class="chipc" style="background:#f07067"></div><div class="meta"><div class="name"><code>--bad</code><span class="hex">#f07067</span></div><p class="role">Status: wide gap; "Lockout in effect" kicker</p><p class="use"><b>Social:</b> Status, or a "live" label</p></div></div>
+        <div class="sw"><div class="chipc" style="background:#b42318"></div><div class="meta"><div class="name"><code>seam red</code><span class="hex">#b42318</span></div><p class="role">Baseball stitching in the wordmark icon and favicon</p><p class="use"><b>Social:</b> Wordmark icon seams only. Never for text (contrast on #0e1a14 is only 2.7:1).</p></div></div>
+      </div>
+
+      <h3>Contrast on #0e1a14</h3>
+      <p class="small" style="margin-bottom:10px">WCAG 2 contrast ratios against the card background. Rule: card text must be at least 4.5:1 against its background.</p>
+      <div class="tblwrap">
+        <table class="tbl">
+          <thead><tr><th>Color</th><th>Sample</th><th>Ratio</th><th>Text OK</th></tr></thead>
+          <tbody>
+            <tr><td><span class="dot" style="background:#f1efe6"></span>#f1efe6</td><td style="color:#f1efe6">MLB LOCKOUT • DAY 15</td><td class="num">15.5:1</td><td>Yes</td></tr>
+            <tr><td><span class="dot" style="background:#d6dfd9"></span>#d6dfd9</td><td style="color:#d6dfd9">Optional secondary copy</td><td class="num">13.1:1</td><td>Yes</td></tr>
+            <tr><td><span class="dot" style="background:#9fd4bd"></span>#9fd4bd</td><td style="color:#9fd4bd">Headline and lockoutwatch.com</td><td class="num">10.7:1</td><td>Yes</td></tr>
+            <tr><td><span class="dot" style="background:#b3c4ba"></span>#b3c4ba</td><td style="color:#b3c4ba">Source: AP</td><td class="num">9.8:1</td><td>Yes</td></tr>
+            <tr><td><span class="dot" style="background:#e0a84a"></span>#e0a84a</td><td style="color:#e0a84a">Status: moderate</td><td class="num">8.4:1</td><td>Yes</td></tr>
+            <tr><td><span class="dot" style="background:#5fbf85"></span>#5fbf85</td><td style="color:#5fbf85">Status: agreed</td><td class="num">7.9:1</td><td>Yes</td></tr>
+            <tr><td><span class="dot" style="background:#f0864a"></span>#f0864a</td><td style="color:#f0864a">MLBPA data</td><td class="num">7.0:1</td><td>Data only</td></tr>
+            <tr><td><span class="dot" style="background:#8ea398"></span>#8ea398</td><td style="color:#8ea398">As of Dec. 16</td><td class="num">6.7:1</td><td>Yes</td></tr>
+            <tr><td><span class="dot" style="background:#6ea0e6"></span>#6ea0e6</td><td style="color:#6ea0e6">MLB data</td><td class="num">6.7:1</td><td>Data only</td></tr>
+            <tr><td><span class="dot" style="background:#f07067"></span>#f07067</td><td style="color:#f07067">Lockout in effect</td><td class="num">6.1:1</td><td>Yes</td></tr>
+            <tr><td><span class="dot" style="background:#7d8e85"></span>#7d8e85</td><td style="color:#7d8e85">Neutral data</td><td class="num">5.2:1</td><td>Data only</td></tr>
+            <tr><td><span class="dot" style="background:#b42318"></span>#b42318</td><td style="color:#b42318">Seam red</td><td class="num">2.7:1</td><td>Never</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="warnline"><code>og.png</code> and <code>apple-touch-icon.png</code> still use an older light theme (cream #f6f5f1, dark green #0f3d2e, serif wordmark). They are link preview and icon assets only. Do not take colors or type from them for social graphics.</p>
+    </section>
+
+    <!-- 3. Typography -->
+    <section class="sg" id="type">
+      <h2 class="display">Typography</h2>
+      <p class="sub">Two families, both from Google Fonts on every page. Graphics must wait for fonts to load before export (<code>document.fonts.ready</code>).</p>
+      <pre>https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap</pre>
+      <div class="tblwrap" style="margin-top:14px">
+        <table class="tbl">
+          <thead><tr><th>Role</th><th>Token</th><th>Stack</th><th>Weights loaded</th></tr></thead>
+          <tbody>
+            <tr><td>Display</td><td><code>--display</code></td><td style="font-family:var(--display)">Oswald, "Arial Narrow", Impact, sans-serif</td><td class="num">500, 600, 700</td></tr>
+            <tr><td>Body</td><td><code>--sans</code></td><td>Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif</td><td class="num">400, 500, 600, 700</td></tr>
+            <tr><td>Serif (alias)</td><td><code>--serif</code></td><td>Alias of <code>--display</code>. There is no serif font on the current site.</td><td class="num">n/a</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Specimens</h3>
+      <p class="small" style="margin-bottom:6px">Each specimen uses the site's real class from <code>/assets/style.css</code>.</p>
+      <div class="specs">
+        <div class="spec">
+          <div class="smeta"><b>Day number</b> · <code>.daybig</code> · Oswald 700 · clamp(110px, 18vw, 168px) · line height .9 · tabular numerals</div>
+          <div class="daybig">15</div>
+        </div>
+        <div class="spec">
+          <div class="smeta"><b>H1</b> · Oswald 600 · uppercase · letter spacing .01em · clamp(34px, 6vw, 52px) · line height 1.05</div>
+          <h1 style="margin:0">Second bargaining session set</h1>
+        </div>
+        <div class="spec">
+          <div class="smeta"><b>Section heading</b> · <code>h2.display</code> · Oswald 600 · uppercase · letter spacing .03em · 22px · line height 1.15</div>
+          <h2 class="display">Where talks stand</h2>
+        </div>
+        <div class="spec">
+          <div class="smeta"><b>Live kicker</b> · <code>.kicker.live-k</code> · Oswald · 15px · uppercase · letter spacing .14em · <code>--muted</code>, turns <code>--bad</code> when live</div>
+          <p class="kicker live-k">Lockout day</p>
+          <p class="kicker live-k is-live">Lockout in effect</p>
+        </div>
+        <div class="spec">
+          <div class="smeta"><b>Kicker</b> · <code>.kicker</code> · Inter · 12px · uppercase · letter spacing .1em · <code>--muted</code></div>
+          <p class="kicker">Next session</p>
+        </div>
+        <div class="spec">
+          <div class="smeta"><b>Stat number</b> · <code>.stat b</code> · Oswald 600 · 32px</div>
+          <div class="stat" style="border-top:0;padding-top:0"><b>2</b><span>Bargaining sessions since the lockout began</span></div>
+        </div>
+        <div class="spec">
+          <div class="smeta"><b>Wordmark</b> · <code>.brand</code> · Oswald 700 · 20px · uppercase · letter spacing .04em</div>
+          <span class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 5.5c3 3 4.5 6.5 4.5 10.5S12 23.5 9 26.5M23 5.5c-3 3-4.5 6.5-4.5 10.5s1.5 7.5 4.5 10.5" fill="none" stroke="#b42318" stroke-width="1.8" stroke-dasharray="2 1.6"/></svg>Lockout Watch</span>
+        </div>
+        <div class="spec">
+          <div class="smeta"><b>Body</b> · Inter 400 · 16px · line height 1.5</div>
+          <p style="margin:0;max-width:46rem">Owners and the players' union meet Thursday for their second bargaining session since the lockout began. The salary cap remains the main sticking point.</p>
+        </div>
+        <div class="spec">
+          <div class="smeta"><b>Lede</b> · <code>.lede</code> · Inter 400 · clamp(17px, 2.2vw, 20px)</div>
+          <p class="lede" style="margin:0">Where baseball's labor fight stands, updated every morning.</p>
+        </div>
+        <div class="spec">
+          <div class="smeta"><b>Small / note</b> · <code>.small</code>, <code>.note</code> · Inter 400 · 13px · <code>--muted</code></div>
+          <p class="small">Source: AP. As of Dec. 16, 6:20 a.m. ET.</p>
+        </div>
+        <div class="spec">
+          <div class="smeta"><b>Button</b> · <code>.btn</code> · Inter 600 · 14px · background <code>--accent</code> · text <code>--bg</code> · radius 6px</div>
+          <div><span class="btn">Get the daily update</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Wordmark -->
+    <section class="sg" id="wordmark">
+      <h2 class="display">Wordmark</h2>
+      <p class="sub">There is no separate logo file. The wordmark is inline HTML on the site: an SVG baseball icon plus the text "Lockout Watch", set uppercase in Oswald 700 with letter spacing .04em in <code>currentColor</code> (#f1efe6 on the dark background). On the site the icon is 26px and the text 20px, with a 10px gap.</p>
+
+      <div class="wm-grid">
+        <div class="wm-tile on-bg">
+          <span class="lockup" style="--is:22px;--ts:17px;--gap:8px"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 5.5c3 3 4.5 6.5 4.5 10.5S12 23.5 9 26.5M23 5.5c-3 3-4.5 6.5-4.5 10.5s1.5 7.5 4.5 10.5" fill="none" stroke="#b42318" stroke-width="1.8" stroke-dasharray="2 1.6"/></svg>Lockout Watch</span>
+          <span class="note">Minimum · icon 22px (site mobile size)</span>
+        </div>
+        <div class="wm-tile on-bg">
+          <span class="lockup" style="--is:26px;--ts:20px;--gap:10px"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 5.5c3 3 4.5 6.5 4.5 10.5S12 23.5 9 26.5M23 5.5c-3 3-4.5 6.5-4.5 10.5s1.5 7.5 4.5 10.5" fill="none" stroke="#b42318" stroke-width="1.8" stroke-dasharray="2 1.6"/></svg>Lockout Watch</span>
+          <span class="note">Site header · icon 26px · text 20px · gap 10px</span>
+        </div>
+        <div class="wm-tile on-bg">
+          <span class="lockup" style="--is:44px;--ts:34px;--gap:14px"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 5.5c3 3 4.5 6.5 4.5 10.5S12 23.5 9 26.5M23 5.5c-3 3-4.5 6.5-4.5 10.5s1.5 7.5 4.5 10.5" fill="none" stroke="#b42318" stroke-width="1.8" stroke-dasharray="2 1.6"/></svg>Lockout Watch</span>
+          <span class="note">Card footer (X) · icon 44px · text 34px · gap 14px</span>
+        </div>
+        <div class="wm-tile on-panel">
+          <span class="lockup" style="--is:26px;--ts:20px;--gap:10px"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 5.5c3 3 4.5 6.5 4.5 10.5S12 23.5 9 26.5M23 5.5c-3 3-4.5 6.5-4.5 10.5s1.5 7.5 4.5 10.5" fill="none" stroke="#b42318" stroke-width="1.8" stroke-dasharray="2 1.6"/></svg>Lockout Watch</span>
+          <span class="note">On <code>--panel</code> #15251d</span>
+        </div>
+      </div>
+
+      <h3>Clear space and minimum size</h3>
+      <div class="wm-grid">
+        <div class="wm-tile on-bg">
+          <span class="clear" style="--cs:22px"><span class="lockup" style="--is:44px;--ts:34px;--gap:14px"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 5.5c3 3 4.5 6.5 4.5 10.5S12 23.5 9 26.5M23 5.5c-3 3-4.5 6.5-4.5 10.5s1.5 7.5 4.5 10.5" fill="none" stroke="#b42318" stroke-width="1.8" stroke-dasharray="2 1.6"/></svg>Lockout Watch</span></span>
+          <span class="note">Clear space: at least half the icon's diameter on every side (44px icon, 22px clear)</span>
+        </div>
+        <div class="wm-tile on-bg">
+          <ul class="small" style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px">
+            <li>Minimum size: icon 22px. Below that, use the icon alone.</li>
+            <li>Icon alone: <code>favicon.svg</code> is the same baseball on white (#ffffff fill, #1d1c1a outline, #b42318 seams).</li>
+            <li>On dark graphics use the header version: no fill, <code>currentColor</code> outline.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>Icon alone</h3>
+      <div class="favs">
+        <figure><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 5.5c3 3 4.5 6.5 4.5 10.5S12 23.5 9 26.5M23 5.5c-3 3-4.5 6.5-4.5 10.5s1.5 7.5 4.5 10.5" fill="none" stroke="#b42318" stroke-width="1.8" stroke-dasharray="2 1.6"/></svg><figcaption>Header version (use on dark)</figcaption></figure>
+        <figure><img src="/favicon.svg" alt="favicon.svg: baseball on white"><figcaption>favicon.svg (browser tab only)</figcaption></figure>
+      </div>
+
+      <h3>Icon SVG</h3>
+<pre>&lt;svg viewBox="0 0 32 32" aria-hidden="true"&gt;&lt;circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/&gt;&lt;path d="M9 5.5c3 3 4.5 6.5 4.5 10.5S12 23.5 9 26.5M23 5.5c-3 3-4.5 6.5-4.5 10.5s1.5 7.5 4.5 10.5" fill="none" stroke="#b42318" stroke-width="1.8" stroke-dasharray="2 1.6"/&gt;&lt;/svg&gt;</pre>
+
+      <h3>Don'ts</h3>
+      <ul class="small" style="padding-left:18px;display:flex;flex-direction:column;gap:4px">
+        <li>Don't recolor the seams.</li>
+        <li>Don't stretch or rotate.</li>
+        <li>Don't add outlines or shadows.</li>
+        <li>Don't set the text in another font or in title case.</li>
+        <li>Don't pair it with any MLB or team logo.</li>
+      </ul>
+    </section>
+
+    <!-- 5. Day count card templates -->
+    <section class="sg" id="cards">
+      <h2 class="display">Day count card templates</h2>
+      <p class="sub">Live HTML and CSS at true pixel size, scaled down to fit this page. Each inner <code>.lwcard</code> element is the full size canvas (check <code>offsetWidth</code> and <code>offsetHeight</code> in dev tools).</p>
+      <p class="fontstate" id="fontstate">Fonts: loading Oswald and Inter…</p>
+
+      <div class="mockups">
+        <div class="mock wide">
+          <div class="label"><b>A. X</b><span>1600 × 900 px · 16:9</span></div>
+          <div class="frame x">
+            <div class="lwcard x" id="card-x" data-w="1600" data-h="900">
+              <p class="c-head">MLB LOCKOUT • DAY 15</p>
+              <p class="c-headline">Second bargaining session set for Thursday</p>
+              <div class="c-spacer"></div>
+              <p class="c-source">Source: AP</p>
+              <div class="c-rule"></div>
+              <div class="c-foot">
+                <span class="lockup"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 5.5c3 3 4.5 6.5 4.5 10.5S12 23.5 9 26.5M23 5.5c-3 3-4.5 6.5-4.5 10.5s1.5 7.5 4.5 10.5" fill="none" stroke="#b42318" stroke-width="1.8" stroke-dasharray="2 1.6"/></svg>Lockout Watch</span>
+                <span class="c-url">lockoutwatch.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mock">
+          <div class="label"><b>B. Facebook</b><span>1080 × 1080 px · 1:1</span></div>
+          <div class="frame fb">
+            <div class="lwcard fb" id="card-fb" data-w="1080" data-h="1080">
+              <p class="c-head">MLB LOCKOUT • DAY 15</p>
+              <p class="c-headline">Second bargaining session set for Thursday</p>
+              <div class="c-spacer"></div>
+              <p class="c-source">Source: AP</p>
+              <div class="c-rule"></div>
+              <div class="c-foot">
+                <span class="lockup"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 5.5c3 3 4.5 6.5 4.5 10.5S12 23.5 9 26.5M23 5.5c-3 3-4.5 6.5-4.5 10.5s1.5 7.5 4.5 10.5" fill="none" stroke="#b42318" stroke-width="1.8" stroke-dasharray="2 1.6"/></svg>Lockout Watch</span>
+                <span class="c-url">lockoutwatch.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mock ig-cell">
+          <div class="label"><b>C. Instagram portrait</b><span>1080 × 1350 px · 4:5</span></div>
+          <div class="frame ig">
+            <div class="lwcard ig" id="card-ig" data-w="1080" data-h="1350">
+              <p class="c-head">MLB LOCKOUT • DAY 15</p>
+              <p class="c-headline">Second bargaining session set for Thursday</p>
+              <div class="c-spacer"></div>
+              <p class="c-source">Source: AP</p>
+              <div class="c-rule"></div>
+              <div class="c-foot">
+                <span class="lockup"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 5.5c3 3 4.5 6.5 4.5 10.5S12 23.5 9 26.5M23 5.5c-3 3-4.5 6.5-4.5 10.5s1.5 7.5 4.5 10.5" fill="none" stroke="#b42318" stroke-width="1.8" stroke-dasharray="2 1.6"/></svg>Lockout Watch</span>
+                <span class="c-url">lockoutwatch.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3>Shared rules</h3>
+      <ul class="small" style="padding-left:18px;display:flex;flex-direction:column;gap:4px">
+        <li>Background #0e1a14. No gradients, no photos, no navy.</li>
+        <li>A 12px solid #9fd4bd bar across the full top edge.</li>
+        <li>Vertical flex column: header, headline, flexible spacer, then the bottom block (source line, hairline, footer row).</li>
+        <li>Header "MLB LOCKOUT • DAY N": Oswald 700, uppercase, letter spacing .08em, #f1efe6. The separator is a bullet "•" (U+2022) with a space on each side. Never a hyphen or dash.</li>
+        <li>Headline: Oswald 600, uppercase, line height 1.02, letter spacing .01em, #9fd4bd, left aligned, about 8 words max, 2 to 3 lines.</li>
+        <li>Source line "Source: AP": Inter 500, #b3c4ba. Hairline: 2px solid #22372c, full content width.</li>
+        <li>Footer row: wordmark lockup on the left in #f1efe6 with #b42318 seams; "lockoutwatch.com" on the right in Inter 600, #9fd4bd, lowercase.</li>
+        <li>No other URLs, handles, or links inside the image.</li>
+      </ul>
+
+      <h3>Spec table</h3>
+      <div class="tblwrap">
+        <table class="tbl">
+          <thead><tr><th>Element</th><th>A. X 1600 × 900</th><th>B. Facebook 1080 × 1080</th><th>C. Instagram 1080 × 1350</th></tr></thead>
+          <tbody>
+            <tr><td>Canvas</td><td class="num">1600 × 900 px</td><td class="num">1080 × 1080 px</td><td class="num">1080 × 1350 px</td></tr>
+            <tr><td>Top accent bar</td><td>12px, #9fd4bd</td><td>12px, #9fd4bd</td><td>12px, #9fd4bd</td></tr>
+            <tr><td>Padding (left and right / top below bar / bottom)</td><td class="num">80 / 72 / 64 px</td><td class="num">72 / 72 / 64 px</td><td class="num">72 / 96 / 96 px</td></tr>
+            <tr><td>Header</td><td>Oswald 700, 56px, #f1efe6</td><td>Oswald 700, 48px, #f1efe6</td><td>Oswald 700, 48px, #f1efe6</td></tr>
+            <tr><td>Gap header to headline</td><td class="num">40px</td><td class="num">48px</td><td class="num">56px</td></tr>
+            <tr><td>Headline</td><td>Oswald 600, 104px, lh 1.02, #9fd4bd, max width 1440px</td><td>Oswald 600, 96px, lh 1.02, #9fd4bd, max width 936px</td><td>Oswald 600, 104px, lh 1.02, #9fd4bd, max width 936px</td></tr>
+            <tr><td>Source line</td><td>Inter 500, 30px, #b3c4ba</td><td>Inter 500, 28px, #b3c4ba</td><td>Inter 500, 28px, #b3c4ba</td></tr>
+            <tr><td>Gap source to hairline</td><td class="num">24px</td><td class="num">24px</td><td class="num">28px</td></tr>
+            <tr><td>Hairline</td><td>2px #22372c</td><td>2px #22372c</td><td>2px #22372c</td></tr>
+            <tr><td>Gap hairline to footer</td><td class="num">24px</td><td class="num">24px</td><td class="num">28px</td></tr>
+            <tr><td>Footer lockup</td><td>icon 44px, Oswald 700 34px, gap 14px</td><td>icon 40px, Oswald 700 30px, gap 12px</td><td>icon 40px, Oswald 700 30px, gap 12px</td></tr>
+            <tr><td>Footer URL</td><td>Inter 600, 32px, #9fd4bd</td><td>Inter 600, 30px, #9fd4bd</td><td>Inter 600, 30px, #9fd4bd</td></tr>
+            <tr><td>Safe area</td><td>Keep text inside the padding</td><td>Keep text inside the padding</td><td>Keep all text inside the padding. Instagram may crop the outer edges in grid previews (the profile grid shows a 3:4 crop).</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="warnline">Current cards use a navy background and an orange headline. Both are off brand. Use #0e1a14 and #9fd4bd.</p>
+    </section>
+
+    <!-- 6. Do's and don'ts -->
+    <section class="sg" id="rules">
+      <h2 class="display">Do's and don'ts</h2>
+      <div class="rules">
+        <div class="card do">
+          <h3>Do</h3>
+          <ul>
+            <li>Use #0e1a14 as the background on every card.</li>
+            <li>Use #9fd4bd for the headline and the lockoutwatch.com footer.</li>
+            <li>Use Oswald uppercase for headers and headlines, Inter for source lines and the URL.</li>
+            <li>Always include the day number in the header ("MLB LOCKOUT • DAY N") and "lockoutwatch.com" at the bottom.</li>
+            <li>Keep headlines to about 8 words.</li>
+            <li>Keep text contrast at 4.5:1 or higher against the background.</li>
+            <li>Credit the source outlet on the source line.</li>
+            <li>Wait for Oswald and Inter to load before exporting.</li>
+            <li>Use the bullet "•", a comma, a colon, or a period to separate parts of card copy.</li>
+          </ul>
+        </div>
+        <div class="card dont">
+          <h3>Don't</h3>
+          <ul>
+            <li>Don't use a navy background or an orange headline. That is the old card style and it does not match the site.</li>
+            <li>Don't use orange #f0864a or blue #6ea0e6 as decoration. They mean MLBPA and MLB in data graphics only.</li>
+            <li>Don't use em dashes or hyphens as dashes in card copy.</li>
+            <li>Don't use MLB, MLBPA, or team logos, wordmarks, or uniform imagery. They are trademarks, and Lockout Watch is an independent fan site.</li>
+            <li>Don't put links, handles, or any URL other than lockoutwatch.com in the image. Links go in the post's first reply.</li>
+            <li>Don't drop the day number or the URL.</li>
+            <li>Don't use seam red #b42318 for text.</li>
+            <li>Don't use colors or the serif wordmark from og.png.</li>
+            <li>Don't stretch, recolor, or add effects to the wordmark.</li>
+            <li>Don't link this page from the nav, footer, or sitemap.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. JSON tokens -->
+    <section class="sg" id="tokens">
+      <h2 class="display">JSON tokens</h2>
+      <p class="sub">Machine readable copy of this page, in <code>&lt;script type="application/json" id="lockoutwatch-style"&gt;</code>. Read it with <code>JSON.parse(document.getElementById('lockoutwatch-style').textContent)</code>.</p>
+      <div class="copyrow"><button type="button" class="btn ghost" data-copy="tokens-pre">Copy JSON</button></div>
+      <pre class="json" id="tokens-pre">Loading tokens…</pre>
+    </section>
+
+  </main>
+
+  <div class="sgfoot"><div class="wrap">Lockout Watch style guide. Internal and unlisted.</div></div>
+
+  <script type="application/json" id="lockoutwatch-style">
+{
+  "name": "Lockout Watch",
+  "version": "2026-12-16",
+  "url": "/style",
+  "visibility": { "nav": false, "footer": false, "sitemap": false, "robots": "noindex, nofollow" },
+  "colors": {
+    "bg":       { "var": "--bg",      "hex": "#0e1a14", "role": "Page background (also theme-color)", "social": "Card background. Always." },
+    "panel":    { "var": "--panel",   "hex": "#15251d", "role": "Card and surface background", "social": "Optional inset panels or boxes on a graphic" },
+    "fg":       { "var": "--fg",      "hex": "#f1efe6", "role": "Primary text", "social": "Header \"MLB LOCKOUT • DAY N\", main text" },
+    "muted":    { "var": "--muted",   "hex": "#b3c4ba", "role": "Secondary text, labels, notes", "social": "Source line" },
+    "dim":      { "var": "--dim",     "hex": "#8ea398", "role": "Lowest emphasis text (\"as of\" lines)", "social": "Small timestamps only" },
+    "line":     { "var": "--line",    "hex": "#22372c", "role": "Borders and dividers", "social": "Hairline rules, panel borders" },
+    "accent":   { "var": "--accent",  "hex": "#9fd4bd", "role": "Brand accent: buttons, \"more\" links, active filters", "social": "Headline and footer URL" },
+    "lede":     { "var": null,        "hex": "#d6dfd9", "role": "Day card lede text (hardcoded)", "social": "Optional secondary copy" },
+    "mlb":      { "var": "--mlb",     "hex": "#6ea0e6", "role": "Data: MLB (owners) in charts", "social": "Only when a graphic shows owners vs players data" },
+    "mlbpa":    { "var": "--mlbpa",   "hex": "#f0864a", "role": "Data: MLBPA (players) in charts", "social": "Only when a graphic shows owners vs players data. Not the brand accent." },
+    "neutral":  { "var": "--neutral", "hex": "#7d8e85", "role": "Data: neutral", "social": "Data graphics only" },
+    "ok":       { "var": "--ok",      "hex": "#5fbf85", "role": "Status: good, agreed, overlap", "social": "Status only" },
+    "warn":     { "var": "--warn",    "hex": "#e0a84a", "role": "Status: moderate, warning", "social": "Status only" },
+    "bad":      { "var": "--bad",     "hex": "#f07067", "role": "Status: wide gap; \"Lockout in effect\" kicker", "social": "Status, or a \"live\" label" },
+    "seamRed":  { "var": null,        "hex": "#b42318", "role": "Baseball stitching in the wordmark icon and favicon", "social": "Wordmark icon seams only. Never for text (contrast on #0e1a14 is only 2.7:1)." }
+  },
+  "contrastOnBg": {
+    "background": "#0e1a14",
+    "minimumForText": 4.5,
+    "ratios": { "#f1efe6": 15.5, "#d6dfd9": 13.1, "#9fd4bd": 10.7, "#b3c4ba": 9.8, "#e0a84a": 8.4, "#5fbf85": 7.9, "#f0864a": 7.0, "#8ea398": 6.7, "#6ea0e6": 6.7, "#f07067": 6.1, "#7d8e85": 5.2, "#b42318": 2.7 }
+  },
+  "radius": "14px",
+  "panel": { "background": "#15251d", "border": "1px solid #22372c", "radius": "14px" },
+  "fonts": {
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap",
+    "preconnect": ["https://fonts.googleapis.com", "https://fonts.gstatic.com"],
+    "waitBeforeExport": "document.fonts.ready",
+    "display": { "var": "--display", "family": "Oswald", "stack": "Oswald, \"Arial Narrow\", Impact, sans-serif", "weights": [500, 600, 700] },
+    "body":    { "var": "--sans", "family": "Inter", "stack": "Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif", "weights": [400, 500, 600, 700] },
+    "serif":   { "var": "--serif", "aliasOf": "--display", "note": "There is no serif font on the current site." }
+  },
+  "typeScale": {
+    "dayNumber":      { "class": ".daybig", "family": "Oswald", "weight": 700, "size": "clamp(110px, 18vw, 168px)", "lineHeight": 0.9, "numerals": "tabular" },
+    "h1":             { "family": "Oswald", "weight": 600, "case": "uppercase", "letterSpacing": ".01em", "size": "clamp(34px, 6vw, 52px)", "lineHeight": 1.05 },
+    "sectionHeading": { "class": "h2.display", "family": "Oswald", "weight": 600, "case": "uppercase", "letterSpacing": ".03em", "size": "22px", "lineHeight": 1.15 },
+    "liveKicker":     { "class": ".kicker.live-k", "family": "Oswald", "size": "15px", "case": "uppercase", "letterSpacing": ".14em", "color": "--muted", "liveColor": "--bad" },
+    "kicker":         { "class": ".kicker", "family": "Inter", "size": "12px", "case": "uppercase", "letterSpacing": ".1em", "color": "--muted" },
+    "statNumber":     { "class": ".stat b", "family": "Oswald", "weight": 600, "size": "32px" },
+    "wordmark":       { "class": ".brand", "family": "Oswald", "weight": 700, "size": "20px", "case": "uppercase", "letterSpacing": ".04em" },
+    "body":           { "family": "Inter", "weight": 400, "size": "16px", "lineHeight": 1.5 },
+    "lede":           { "class": ".lede", "family": "Inter", "weight": 400, "size": "clamp(17px, 2.2vw, 20px)" },
+    "small":          { "class": ".small, .note", "family": "Inter", "weight": 400, "size": "13px", "color": "--muted" },
+    "button":         { "class": ".btn", "family": "Inter", "weight": 600, "size": "14px", "background": "--accent", "color": "--bg", "radius": "6px" }
+  },
+  "wordmark": {
+    "text": "Lockout Watch",
+    "font": { "family": "Oswald", "weight": 700, "case": "uppercase", "letterSpacing": ".04em", "color": "currentColor", "colorOnDark": "#f1efe6" },
+    "iconSvg": "<svg viewBox=\"0 0 32 32\" aria-hidden=\"true\"><circle cx=\"16\" cy=\"16\" r=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M9 5.5c3 3 4.5 6.5 4.5 10.5S12 23.5 9 26.5M23 5.5c-3 3-4.5 6.5-4.5 10.5s1.5 7.5 4.5 10.5\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"1.8\" stroke-dasharray=\"2 1.6\"/></svg>",
+    "seamColor": "#b42318",
+    "site": { "iconPx": 26, "textPx": 20, "gapPx": 10 },
+    "minimumIconPx": 22,
+    "belowMinimum": "Use the icon alone",
+    "clearSpace": "At least half the icon's diameter on every side",
+    "favicon": { "file": "/favicon.svg", "fill": "#ffffff", "outline": "#1d1c1a", "seams": "#b42318", "note": "On dark graphics use the header version (no fill, currentColor outline)." },
+    "donts": ["Recolor the seams", "Stretch or rotate", "Add outlines or shadows", "Set the text in another font or in title case", "Pair it with any MLB or team logo"]
+  },
+  "legacyAssets": {
+    "files": ["/og.png", "/apple-touch-icon.png"],
+    "theme": { "cream": "#f6f5f1", "darkGreen": "#0f3d2e", "wordmark": "serif" },
+    "note": "Link preview and icon assets only. Do not take colors or type from them for social graphics."
+  },
+  "dayCard": {
+    "shared": {
+      "background": "#0e1a14",
+      "gradients": false,
+      "photos": false,
+      "topBar": { "height": "12px", "color": "#9fd4bd", "span": "full width" },
+      "layout": ["header", "headline", "flexible spacer", "source line", "hairline", "footer row"],
+      "header": { "template": "MLB LOCKOUT • DAY {N}", "separator": " • ", "separatorCodepoint": "U+2022", "family": "Oswald", "weight": 700, "case": "uppercase", "letterSpacing": ".08em", "color": "#f1efe6" },
+      "headline": { "family": "Oswald", "weight": 600, "case": "uppercase", "lineHeight": 1.02, "letterSpacing": ".01em", "color": "#9fd4bd", "align": "left", "maxWords": 8, "lines": "2 to 3" },
+      "source": { "template": "Source: {Outlet}", "family": "Inter", "weight": 500, "color": "#b3c4ba" },
+      "hairline": { "width": "2px", "style": "solid", "color": "#22372c", "span": "full content width" },
+      "footer": {
+        "left": { "element": "wordmark lockup", "color": "#f1efe6", "seams": "#b42318" },
+        "right": { "text": "lockoutwatch.com", "family": "Inter", "weight": 600, "color": "#9fd4bd", "case": "lowercase" }
+      },
+      "noOtherUrls": true,
+      "sample": { "dayNumber": 15, "header": "MLB LOCKOUT • DAY 15", "headline": "SECOND BARGAINING SESSION SET FOR THURSDAY", "source": "Source: AP" }
+    },
+    "templates": {
+      "x": {
+        "platform": "X", "width": 1600, "height": 900, "aspect": "16:9",
+        "topBar": 12, "padding": { "left": 80, "right": 80, "top": 72, "bottom": 64 },
+        "header": { "size": 56 }, "gapHeaderToHeadline": 40,
+        "headline": { "size": 104, "lineHeight": 1.02, "maxWidth": 1440 },
+        "source": { "size": 30 }, "gapSourceToHairline": 24, "hairline": 2, "gapHairlineToFooter": 24,
+        "footerLockup": { "iconPx": 44, "textPx": 34, "gapPx": 14 },
+        "footerUrl": { "size": 32 }
+      },
+      "facebook": {
+        "platform": "Facebook", "width": 1080, "height": 1080, "aspect": "1:1",
+        "topBar": 12, "padding": { "left": 72, "right": 72, "top": 72, "bottom": 64 },
+        "header": { "size": 48 }, "gapHeaderToHeadline": 48,
+        "headline": { "size": 96, "lineHeight": 1.02, "maxWidth": 936 },
+        "source": { "size": 28 }, "gapSourceToHairline": 24, "hairline": 2, "gapHairlineToFooter": 24,
+        "footerLockup": { "iconPx": 40, "textPx": 30, "gapPx": 12 },
+        "footerUrl": { "size": 30 }
+      },
+      "instagram": {
+        "platform": "Instagram portrait", "width": 1080, "height": 1350, "aspect": "4:5",
+        "topBar": 12, "padding": { "left": 72, "right": 72, "top": 96, "bottom": 96 },
+        "header": { "size": 48 }, "gapHeaderToHeadline": 56,
+        "headline": { "size": 104, "lineHeight": 1.02, "maxWidth": 936 },
+        "source": { "size": 28 }, "gapSourceToHairline": 28, "hairline": 2, "gapHairlineToFooter": 28,
+        "footerLockup": { "iconPx": 40, "textPx": 30, "gapPx": 12 },
+        "footerUrl": { "size": 30 },
+        "safeArea": "Keep all text inside the padding. Instagram may crop the outer edges in grid previews (the profile grid shows a 3:4 crop)."
+      }
+    },
+    "units": "px; padding is measured below the top bar"
+  },
+  "rules": {
+    "do": [
+      "Use #0e1a14 as the background on every card.",
+      "Use #9fd4bd for the headline and the lockoutwatch.com footer.",
+      "Use Oswald uppercase for headers and headlines, Inter for source lines and the URL.",
+      "Always include the day number in the header (\"MLB LOCKOUT • DAY N\") and \"lockoutwatch.com\" at the bottom.",
+      "Keep headlines to about 8 words.",
+      "Keep text contrast at 4.5:1 or higher against the background.",
+      "Credit the source outlet on the source line.",
+      "Wait for Oswald and Inter to load before exporting.",
+      "Use the bullet \"•\", a comma, a colon, or a period to separate parts of card copy."
+    ],
+    "dont": [
+      "Don't use a navy background or an orange headline. That is the old card style and it does not match the site.",
+      "Don't use orange #f0864a or blue #6ea0e6 as decoration. They mean MLBPA and MLB in data graphics only.",
+      "Don't use em dashes or hyphens as dashes in card copy.",
+      "Don't use MLB, MLBPA, or team logos, wordmarks, or uniform imagery. They are trademarks, and Lockout Watch is an independent fan site.",
+      "Don't put links, handles, or any URL other than lockoutwatch.com in the image. Links go in the post's first reply.",
+      "Don't drop the day number or the URL.",
+      "Don't use seam red #b42318 for text.",
+      "Don't use colors or the serif wordmark from og.png.",
+      "Don't stretch, recolor, or add effects to the wordmark.",
+      "Don't link this page from the nav, footer, or sitemap."
+    ]
+  }
+}
+  </script>
+  <script>
+    (function () {
+      // Pretty print the token block.
+      var out = document.getElementById('tokens-pre');
+      try {
+        var data = JSON.parse(document.getElementById('lockoutwatch-style').textContent);
+        out.textContent = JSON.stringify(data, null, 2);
+      } catch (e) {
+        out.textContent = 'Token JSON failed to parse: ' + e.message;
+      }
+
+      // Scale fallback for browsers without typed calc() division in transforms.
+      var cards = document.querySelectorAll('.lwcard');
+      function fit() {
+        cards.forEach(function (c) {
+          var w = +c.getAttribute('data-w');
+          c.style.setProperty('--s', (c.parentNode.clientWidth / w).toFixed(5));
+        });
+      }
+      fit();
+      if ('ResizeObserver' in window) {
+        var ro = new ResizeObserver(fit);
+        cards.forEach(function (c) { ro.observe(c.parentNode); });
+      } else {
+        window.addEventListener('resize', fit);
+      }
+
+      // Font load status.
+      var fs = document.getElementById('fontstate');
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(function () {
+          var ok = document.fonts.check('700 20px Oswald') && document.fonts.check('500 20px Inter');
+          fs.textContent = ok ? 'Fonts: Oswald and Inter loaded. Safe to export.' : 'Fonts: Oswald or Inter did not load. Do not export.';
+          if (ok) fs.classList.add('ok');
+        });
+      }
+
+      // Copy buttons.
+      document.querySelectorAll('[data-copy]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var t = document.getElementById(b.getAttribute('data-copy')).textContent;
+          if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () {
+            var l = b.textContent; b.textContent = 'Copied'; setTimeout(function () { b.textContent = l; }, 1500);
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
