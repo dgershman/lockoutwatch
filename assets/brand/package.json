@@ -1,0 +1,12 @@
+{
+  "name": "lockoutwatch-brand",
+  "private": true,
+  "description": "Renders og.png and apple-touch-icon.png from the HTML sources in this folder.",
+  "type": "module",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.55.0"
+  }
+}
