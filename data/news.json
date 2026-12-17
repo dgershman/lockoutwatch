@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-17",
+    "outlet": "CBS Sports",
+    "headline": "Sides meet again, still no cap discussion",
+    "summary": "Mike Axisa writes that the second post-lockout session stuck to secondary items like transactions and sports betting, per The Athletic. The sides are expected to pause for the holidays and open cap and floor talks after New Year's.",
+    "url": "https://www.cbssports.com/mlb/news/mlb-mlbpa-cba-negotiations-salary-cap-transactions-sports-betting/"
+  },
+  {
+    "date": "2026-12-17",
+    "outlet": "Yahoo Sports",
+    "headline": "Final 2026 session ends with no deal",
+    "summary": "Citing MLB.com's Mark Feinsand, Yahoo reports Thursday's meeting dealt with betting and transactions while economics went untouched. Talks pick back up in January, and the piece notes the 2022 deal did not come until March 10.",
+    "url": "https://sports.yahoo.com/mlb/breaking-news/article/mlb-lockout-league-and-mlbpa-meet-one-final-time-before-2027-do-not-reach-deal-on-new-cba-185511704.html"
+  },
+  {
     "date": "2026-12-16",
     "outlet": "New York Post (Yahoo Sports)",
     "headline": "Boone feels the early effects of the lockout",
@@ -40,19 +54,5 @@
     "headline": "Column: players should start bargaining over a cap",
     "summary": "Bill Madden argues the union should accept a cap in principle and fight over its terms rather than reject every cap-linked offer. He lays out the owners' concessions, including a $1 million minimum and earlier free agency, and questions the claim that most fans want a cap.",
     "url": "https://sports.yahoo.com/mlb/articles/bill-madden-mlb-players-alter-103000495.html"
-  },
-  {
-    "date": "2026-12-13",
-    "outlet": "Dodgers Nation (Yahoo Sports)",
-    "headline": "Betts unsure a 2027 season will happen",
-    "summary": "Mookie Betts said he is hoping and praying for a 2027 season as the sides remain far apart on a cap. The piece notes the Dec. 10 session lasted under an hour and the next meeting is set for Dec. 17.",
-    "url": "https://sports.yahoo.com/mlb/articles/mookie-betts-praying-2027-season-184954289.html"
-  },
-  {
-    "date": "2026-12-12",
-    "outlet": "SB Nation (Yahoo Sports)",
-    "headline": "Column: MLB's fan-focused lockout pitch misses the point",
-    "summary": "Jeremy Nielsen argues the league's 'Level the Playing Field' messaging and Manfred's open letter aim at fans rather than the union, which is the party that must agree to any deal. He notes no substantive talks have happened since the lockout began and that MLB plans to answer the House Democrats' letter by Dec. 23.",
-    "url": "https://sports.yahoo.com/mlb/articles/mlb-misguided-lockout-strategy-not-180000322.html"
   }
 ]

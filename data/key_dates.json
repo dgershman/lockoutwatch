@@ -99,9 +99,9 @@
     "date": "2026-12-17",
     "end": "",
     "event": "Second post-lockout bargaining session",
-    "note": "At MLBPA headquarters in New York; expected to cover less contentious issues, per Yahoo Sports. Last scheduled session before the holidays",
+    "note": "Held in New York; covered sports betting and transactions, no economic issues. Talks to resume in January",
     "kind": "Labor",
-    "state": "next"
+    "state": "done"
   },
   {
     "date": "2026-12-23",
@@ -109,7 +109,7 @@
     "event": "Deadline for MLB's reply to House Democrats",
     "note": "Twelve members asked Manfred about the lockout and a decade of team financial data",
     "kind": "Labor",
-    "state": "upcoming"
+    "state": "next"
   },
   {
     "date": "2027-02-09",
