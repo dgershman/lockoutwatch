@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-16",
+    "outlet": "New York Post (Yahoo Sports)",
+    "headline": "Boone feels the early effects of the lockout",
+    "summary": "Yankees manager Aaron Boone says he can no longer contact rostered players such as Aaron Judge and expects to notice it most around the holidays. For now he is working with his coaching staff over video calls while the cap dispute continues.",
+    "url": "https://sports.yahoo.com/mlb/articles/aaron-boone-already-feeling-early-024914440.html"
+  },
+  {
     "date": "2026-12-15",
     "outlet": "Kansas City Star (Yahoo Sports)",
     "headline": "Preview: second session set with neither side budging",
@@ -47,12 +54,5 @@
     "headline": "Column: MLB's fan-focused lockout pitch misses the point",
     "summary": "Jeremy Nielsen argues the league's 'Level the Playing Field' messaging and Manfred's open letter aim at fans rather than the union, which is the party that must agree to any deal. He notes no substantive talks have happened since the lockout began and that MLB plans to answer the House Democrats' letter by Dec. 23.",
     "url": "https://sports.yahoo.com/mlb/articles/mlb-misguided-lockout-strategy-not-180000322.html"
-  },
-  {
-    "date": "2026-12-11",
-    "outlet": "New York Post (Yahoo Sports)",
-    "headline": "Column: money, not schedule tweaks, will decide the lockout",
-    "summary": "Dylan Hernandez argues the 154-game offer was a sideshow to the cap fight and expects next week's session to bring more proposals without movement on the core issue. He notes the union's stipend fund runs through 2028 and that losing 60-plus games would push national TV deals out a year.",
-    "url": "https://sports.yahoo.com/mlb/articles/real-negotiations-between-mlb-players-130000955.html"
   }
 ]
