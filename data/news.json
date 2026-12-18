@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-17",
+    "outlet": "USA Today (Yahoo Sports)",
+    "headline": "No holiday breakthrough as core issues go untouched",
+    "summary": "Bob Nightengale details the hour-long final session of 2026, including dueling proposals on minor league options and the union's rejection of a free-agent signing window. The next meeting is expected in January with no date set.",
+    "url": "https://sports.yahoo.com/mlb/articles/no-christmas-miracle-mlb-lockout-183014382.html"
+  },
+  {
+    "date": "2026-12-17",
     "outlet": "AP (The Baltimore Banner)",
     "headline": "Last session of 2026 leaves the cap untouched",
     "summary": "The AP says the second meeting since the Dec. 2 lockout focused on betting and transactions policies, with no talks expected until January. It warns the stoppage could run into February or beyond, putting the Feb. 9 start of spring workouts at risk.",
@@ -47,12 +54,5 @@
     "headline": "Analysis: little progress likely before mid-February",
     "summary": "Jake Mintz expects Thursday's New York session to stick to less contentious topics and sees no real movement on core economics until mid-February. He notes talks started sooner than in 2021-22, and flags the All-Star Game and a 60-game threshold in TV deals as later pressure points.",
     "url": "https://sports.yahoo.com/mlb/article/mlb-lockout-dont-expect-any-progress-in-cba-negotiations-anytime-soon-202134227.html"
-  },
-  {
-    "date": "2026-12-15",
-    "outlet": "The Big Lead (Yahoo Sports)",
-    "headline": "Olney: owners appear ready to lose games over a cap",
-    "summary": "Citing ESPN's Buster Olney, the piece says ownership seems prepared to sacrifice regular-season games to win a salary cap, and questions how long union solidarity holds given players' differing finances.",
-    "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-buster-olney-grim-205956919.html"
   }
 ]

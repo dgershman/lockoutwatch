@@ -1,6 +1,14 @@
 [
   {
     "date": "2026-12-17",
+    "side": "MLBPA",
+    "title": "Union counters on options, rejects signing window",
+    "detail": "USA Today reported that MLB has offered to reduce in-season minor league options from five to four, while the union countered with three per season and no more than one a week, except for injuries or doubleheaders. The union also formally turned down the league's proposed blackout periods for free-agent signings.",
+    "source": "USA Today (Yahoo Sports)",
+    "url": "https://sports.yahoo.com/mlb/articles/no-christmas-miracle-mlb-lockout-183014382.html"
+  },
+  {
+    "date": "2026-12-17",
     "side": "MLB",
     "title": "MLB declines to ease betting endorsement rules",
     "detail": "During the roughly one-hour session, the league turned down a union proposal to clarify and relax limits on player sponsorship deals with legal sportsbooks and prediction markets, according to the Associated Press. The sides also made no headway on the union's call for joint lobbying to ban player prop bets.",
