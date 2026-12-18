@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-18",
+    "outlet": "Deseret News",
+    "headline": "Lockout talks close out 2026 without a cap deal",
+    "summary": "A roundup of the Dec. 17 session, which stuck to betting and roster rules, plus the political pressure building in Congress. Talks are expected to pick up in January.",
+    "url": "https://www.deseret.com/sports/2026/12/18/mlb-lockout-talks-end-year-with-no-salary-cap-deal/"
+  },
+  {
     "date": "2026-12-17",
     "outlet": "USA Today (Yahoo Sports)",
     "headline": "No holiday breakthrough as core issues go untouched",
@@ -42,17 +49,10 @@
     "url": "https://sports.yahoo.com/mlb/articles/aaron-boone-already-feeling-early-024914440.html"
   },
   {
-    "date": "2026-12-15",
-    "outlet": "Kansas City Star (Yahoo Sports)",
-    "headline": "Preview: second session set with neither side budging",
-    "summary": "The Star says sources report little progress before Thursday's meeting, the last planned before the holidays. It recaps the $258.2 million cap and $180.2 million floor proposal, notes some headway on grievances and discipline, and says clubs can still sign minor leaguers during the lockout.",
-    "url": "https://sports.yahoo.com/mlb/articles/mlb-owners-set-meet-baseball-205829292.html"
-  },
-  {
-    "date": "2026-12-15",
-    "outlet": "Yahoo Sports",
-    "headline": "Analysis: little progress likely before mid-February",
-    "summary": "Jake Mintz expects Thursday's New York session to stick to less contentious topics and sees no real movement on core economics until mid-February. He notes talks started sooner than in 2021-22, and flags the All-Star Game and a 60-game threshold in TV deals as later pressure points.",
-    "url": "https://sports.yahoo.com/mlb/article/mlb-lockout-dont-expect-any-progress-in-cba-negotiations-anytime-soon-202134227.html"
+    "date": "2026-12-16",
+    "outlet": "Associated Press (Boston 25 News)",
+    "headline": "Fans back a salary cap, poll finds, but most would not blame players alone",
+    "summary": "An AP-Ipsos poll of 1,012 adults, including 327 baseball fans, found majority fan support for a payroll limit and a split on who would be at fault if games are canceled.",
+    "url": "https://www.boston25news.com/sports/most-baseball-fans/QVZW3LATTQ7GHF7O62756RZKGE/"
   }
 ]
