@@ -1,16 +1,16 @@
 [
   {
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "phase": "Lockout",
     "phase_detail": "Owners locked out players at 12:01 a.m. ET Dec. 2 after the CBA expired",
-    "headline": "Sixteen days into the lockout, the sides ended their last session of 2026 without touching the salary cap, pushing the core economic fight into January.",
+    "headline": "Seventeen days into the lockout, talks are paused for the holidays with no January date set and the salary cap still undiscussed.",
     "watch_level": 4,
     "watch_label": "Lockout underway",
     "days_until_expiry": 0,
-    "lockout_day": 16,
+    "lockout_day": 17,
     "cba_expires": "2026-12-01",
     "latest_date": "2026-12-17",
-    "latest": "The second post-lockout session in New York ended without a deal and covered only non-economic topics such as sports betting and transactions, per CBS Sports and Yahoo Sports. The sides are breaking for the holidays and expect to resume in January, when cap and floor talks are expected to start.",
+    "latest": "The Dec. 17 session in New York lasted about an hour and covered only sports betting and transactions; AP reported MLB turned down a union request to loosen rules on player endorsements with sportsbooks and prediction markets. No date is set for talks to resume in January.",
     "next_milestone": "Deadline for MLB's reply to House Democrats' letter",
     "next_milestone_date": "2026-12-23"
   }
