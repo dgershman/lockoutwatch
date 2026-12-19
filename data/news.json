@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-18",
+    "outlet": "ESPN (TSN)",
+    "headline": "Union chief calls owners' view of Latino players offensive",
+    "summary": "Meyer pushed back on a belief among owners that Latino players could break ranks over the cap, as a key union liaison to Latin American players departed and he prepared a trip to the Dominican Republic.",
+    "url": "https://www.tsn.ca/mlb/article/mlbpas-meyer-rips-owners-offensive-view-latino-players-may-break-union-ranks-n1-50822637/"
+  },
+  {
+    "date": "2026-12-18",
     "outlet": "Deseret News",
     "headline": "Lockout talks close out 2026 without a cap deal",
     "summary": "A roundup of the Dec. 17 session, which stuck to betting and roster rules, plus the political pressure building in Congress. Talks are expected to pick up in January.",
@@ -47,12 +54,5 @@
     "headline": "Boone feels the early effects of the lockout",
     "summary": "Yankees manager Aaron Boone says he can no longer contact rostered players such as Aaron Judge and expects to notice it most around the holidays. For now he is working with his coaching staff over video calls while the cap dispute continues.",
     "url": "https://sports.yahoo.com/mlb/articles/aaron-boone-already-feeling-early-024914440.html"
-  },
-  {
-    "date": "2026-12-16",
-    "outlet": "Associated Press (Boston 25 News)",
-    "headline": "Fans back a salary cap, poll finds, but most would not blame players alone",
-    "summary": "An AP-Ipsos poll of 1,012 adults, including 327 baseball fans, found majority fan support for a payroll limit and a split on who would be at fault if games are canceled.",
-    "url": "https://www.boston25news.com/sports/most-baseball-fans/QVZW3LATTQ7GHF7O62756RZKGE/"
   }
 ]
