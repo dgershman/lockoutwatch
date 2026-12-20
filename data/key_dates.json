@@ -107,9 +107,9 @@
     "date": "2026-12-20",
     "end": "",
     "event": "MLBPA chief Bruce Meyer visits the Dominican Republic",
-    "note": "News conference in Santo Domingo and two Dominican Winter League games, per ESPN",
+    "note": "Meyer held a Santo Domingo news conference rejecting a cap and an international draft, per Diario Libre",
     "kind": "Labor",
-    "state": "next"
+    "state": "done"
   },
   {
     "date": "2026-12-23",
@@ -117,7 +117,7 @@
     "event": "Deadline for MLB's reply to House Democrats",
     "note": "Twelve members asked Manfred about the lockout and a decade of team financial data",
     "kind": "Labor",
-    "state": "upcoming"
+    "state": "next"
   },
   {
     "date": "2027-02-09",
