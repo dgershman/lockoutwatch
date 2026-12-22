@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-21",
+    "outlet": "Sports Illustrated",
+    "headline": "Prediction market odds of a full 2027 season keep falling",
+    "summary": "Kalshi traders now put the chance of a complete 2,430-game season at about 25%, down from 34% when the lockout began, with the most likely outcome a shortened schedule. The piece notes the final 2026 bargaining session ended with no movement.",
+    "url": "https://www.si.com/prediction-markets/latest-mlb-lockout-update-on-kalshi-paints-grim-picture-for-2027-season-01ma53a2st93"
+  },
+  {
+    "date": "2026-12-21",
     "outlet": "Yahoo Sports (Roundtable Sports)",
     "headline": "Blue Jays' prized Dominican signing frozen by lockout",
     "summary": "Toronto's reported $3.2 million agreement with outfielder Junior Fortunato cannot be finalized while MLB keeps the international signing period on hold, and its reopening date is unknown.",
@@ -47,12 +54,5 @@
     "headline": "Lockout talks close out 2026 without a cap deal",
     "summary": "A roundup of the Dec. 17 session, which stuck to betting and roster rules, plus the political pressure building in Congress. Talks are expected to pick up in January.",
     "url": "https://www.deseret.com/sports/2026/12/18/mlb-lockout-talks-end-year-with-no-salary-cap-deal/"
-  },
-  {
-    "date": "2026-12-18",
-    "outlet": "Front Office Sports",
-    "headline": "Holiday pause shrinks the window to save a full season",
-    "summary": "Eric Fisher notes the sides have met twice since the lockout and will not resume until January, leaving roughly a month before pitchers and catchers report in early February. Arizona officials have warned of tourism losses if spring training is cut.",
-    "url": "https://frontofficesports.com/article/mlb-lockout-holiday-break-narrows-window-to-save-full-season/"
   }
 ]
