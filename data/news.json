@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-21",
+    "outlet": "NBC Sports",
+    "headline": "Lockout tracker: holiday pause with roster rules still in play",
+    "summary": "The last session before the new year skipped the cap and covered transaction limits, betting safeguards and playoff reseeding. The union answered MLB's Monday roster-setting idea with a one-move-per-week plan, and MLB says its reply to House Democrats will arrive by Dec. 23.",
+    "url": "https://www.nbcsports.com/mlb/news/mlb-lockout-tracker-latest-news-on-cba-negotiations"
+  },
+  {
+    "date": "2026-12-21",
     "outlet": "Sports Illustrated",
     "headline": "Prediction market odds of a full 2027 season keep falling",
     "summary": "Kalshi traders now put the chance of a complete 2,430-game season at about 25%, down from 34% when the lockout began, with the most likely outcome a shortened schedule. The piece notes the final 2026 bargaining session ended with no movement.",
@@ -47,12 +54,5 @@
     "headline": "Union chief calls owners' view of Latino players offensive",
     "summary": "Meyer pushed back on a belief among owners that Latino players could break ranks over the cap, as a key union liaison to Latin American players departed and he prepared a trip to the Dominican Republic.",
     "url": "https://www.tsn.ca/mlb/article/mlbpas-meyer-rips-owners-offensive-view-latino-players-may-break-union-ranks-n1-50822637/"
-  },
-  {
-    "date": "2026-12-18",
-    "outlet": "Deseret News",
-    "headline": "Lockout talks close out 2026 without a cap deal",
-    "summary": "A roundup of the Dec. 17 session, which stuck to betting and roster rules, plus the political pressure building in Congress. Talks are expected to pick up in January.",
-    "url": "https://www.deseret.com/sports/2026/12/18/mlb-lockout-talks-end-year-with-no-salary-cap-deal/"
   }
 ]
