@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-22",
+    "outlet": "Yahoo Sports (The Big Lead)",
+    "headline": "Two foreign leagues open roster spots to locked-out MLB players",
+    "summary": "Mexico's LMB and Venezuela's Liga Mayor announced rules letting clubs add MLB players during the lockout, with Justin Turner vouching for the Mexican league to peers who have asked him about it.",
+    "url": "https://sports.yahoo.com/mlb/articles/two-rival-leagues-open-roster-235936699.html"
+  },
+  {
     "date": "2026-12-21",
     "outlet": "NBC Sports",
     "headline": "Lockout tracker: holiday pause with roster rules still in play",
@@ -47,12 +54,5 @@
     "headline": "Lockout timeline adds union staff departure",
     "summary": "CBS Sports' running timeline notes Leonor Colón's exit after 16 years and the lack of Latin American players in union leadership, alongside the Dec. 17 session on betting and transaction rules. Talks on the cap and floor are expected after New Year's.",
     "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/"
-  },
-  {
-    "date": "2026-12-18",
-    "outlet": "ESPN (TSN)",
-    "headline": "Union chief calls owners' view of Latino players offensive",
-    "summary": "Meyer pushed back on a belief among owners that Latino players could break ranks over the cap, as a key union liaison to Latin American players departed and he prepared a trip to the Dominican Republic.",
-    "url": "https://www.tsn.ca/mlb/article/mlbpas-meyer-rips-owners-offensive-view-latino-players-may-break-union-ranks-n1-50822637/"
   }
 ]
