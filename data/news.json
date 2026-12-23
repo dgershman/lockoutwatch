@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-23",
+    "outlet": "CBS News (AP)",
+    "headline": "MLB defends cap push in letter to Congress; union pushes back",
+    "summary": "Manfred's 25-page reply asserts seven seasons of industry losses and a falling player revenue share, but omits the profit and loss data lawmakers sought. The union said MLB ignored the request for financial information, and talks are expected to resume in January.",
+    "url": "https://www.cbsnews.com/news/mlb-lockout-owners-congress-letter-salary-caps/"
+  },
+  {
+    "date": "2026-12-23",
     "outlet": "Yahoo Sports",
     "headline": "Manfred tells Congress the league is losing money",
     "summary": "The Big Lead, via Yahoo, reviews Manfred's 25-page letter to House members: a claim of seven straight industry-wide losses, a redefinition of competitive balance around equal rules rather than results, and four small-to-large-market trades as examples. It also notes a reported ratification bonus of up to $285,000 per player tied to a deal by Feb. 1.",
@@ -47,12 +54,5 @@
     "headline": "Meyer vows no cap in Santo Domingo visit",
     "summary": "Speaking in the Dominican capital, the union chief said players create franchise value and that a cap would have blocked dozens of contracts for Latin players. He also opposed raising the international signing age and wants the paused signing period to start.",
     "url": "https://www.diariolibre.com/deportes/beisbol/2026/12/20/bruce-meyer-garantiza-que-no-habra-tope-salarial-en-la-mlb/3754733"
-  },
-  {
-    "date": "2026-12-20",
-    "outlet": "Diario Libre",
-    "headline": "MLB calls international signing system unsustainable",
-    "summary": "Responding to the union, the commissioner's office argued that enforcement alone has failed to fix abuses in Latin American signings and that a draft with a later signing age would add transparency. The league said no player class would be skipped.",
-    "url": "https://www.diariolibre.com/deportes/beisbol/2026/12/20/la-mlb-ve-insostenible-actual-sistema-internacional-de-firmas/3754763"
   }
 ]

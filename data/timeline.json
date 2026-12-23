@@ -1,6 +1,14 @@
 [
   {
     "date": "2026-12-23",
+    "side": "MLBPA",
+    "title": "Union rejects MLB's letter to Congress",
+    "detail": "The players' association said Manfred's reply to House Democrats misstated the facts and sidestepped the lawmakers' request for financial records. It repeated that its own math puts the players' revenue share above 55%, versus the 47.4% MLB cited for 2022-26.",
+    "source": "AP via WMUR",
+    "url": "https://www.wmur.com/article/mlb-says-lost-money-7-straight-seasons-letter-congress/74784990"
+  },
+  {
+    "date": "2026-12-23",
     "side": "MLB",
     "title": "Manfred answers House Democrats",
     "detail": "In a 25-page reply to the 12 lawmakers, the commissioner said the industry has run at a loss for seven straight seasons and framed the cap and floor as a fairness measure. He did not supply the team-by-team revenue and profit data the members asked for.",
