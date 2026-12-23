@@ -115,9 +115,9 @@
     "date": "2026-12-23",
     "end": "",
     "event": "Deadline for MLB's reply to House Democrats",
-    "note": "Twelve members asked Manfred about the lockout and a decade of team financial data",
+    "note": "Manfred replied with a 25-page letter claiming seven losing seasons but no club-level data",
     "kind": "Labor",
-    "state": "next"
+    "state": "done"
   },
   {
     "date": "2027-02-09",
@@ -125,7 +125,7 @@
     "event": "Spring training workouts begin",
     "note": "First date a lockout would cost on-field work",
     "kind": "Season",
-    "state": "upcoming"
+    "state": "next"
   },
   {
     "date": "2027-02-19",
