@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-24",
+    "outlet": "NBC Sports",
+    "headline": "Breaking down what Manfred's letter to Congress claims",
+    "summary": "NBC Sports walks through Manfred's 25-page reply, from the seven-losing-seasons claim and the player revenue share dropping from 57.6% to 47.4% to MLB's 50% split of a still loosely defined Baseball Revenue. It argues some of the league's goals, like shorter contracts and earlier free agency, would not require a hard cap.",
+    "url": "https://www.nbcsports.com/mlb/news/mlbs-letter-to-congress-what-it-says-and-what-it-means-for-mlbs-lockout"
+  },
+  {
+    "date": "2026-12-24",
     "outlet": "Fortune",
     "headline": "Weighing MLB's money-loss claim against team values and revenue",
     "summary": "Fortune sets MLB's claim of a seventh straight losing year against record revenue of $12.9 billion and Forbes estimates showing the 30 clubs roughly breaking even in 2025 while values climbed. Rep. Dave Min said Manfred's letter did not answer lawmakers' main questions, and talks are not expected to resume until January.",
@@ -47,12 +54,5 @@
     "headline": "Blue Jays' prized Dominican signing frozen by lockout",
     "summary": "Toronto's reported $3.2 million agreement with outfielder Junior Fortunato cannot be finalized while MLB keeps the international signing period on hold, and its reopening date is unknown.",
     "url": "https://sports.yahoo.com/mlb/articles/toronto-blue-jays-team-unable-130004634.html"
-  },
-  {
-    "date": "2026-12-21",
-    "outlet": "Hoy (Santo Domingo)",
-    "headline": "Meyer says MLB has suspended international signings",
-    "summary": "The union chief said the league halted the signing period set for Jan. 15, 2027, despite a union proposal to keep it running, leaving hundreds of Dominican prospects and trainers waiting.",
-    "url": "https://hoy.com.do/deportes/meyer-dice-mlb-suspende-firmas-internacionales_1112456.html"
   }
 ]
