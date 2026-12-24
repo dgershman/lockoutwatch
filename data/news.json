@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-24",
+    "outlet": "Fortune",
+    "headline": "Weighing MLB's money-loss claim against team values and revenue",
+    "summary": "Fortune sets MLB's claim of a seventh straight losing year against record revenue of $12.9 billion and Forbes estimates showing the 30 clubs roughly breaking even in 2025 while values climbed. Rep. Dave Min said Manfred's letter did not answer lawmakers' main questions, and talks are not expected to resume until January.",
+    "url": "https://fortune.com/2026/12/24/mlb-revenue-losses-team-values-salary-cap-lockout/"
+  },
+  {
     "date": "2026-12-23",
     "outlet": "CBS News (AP)",
     "headline": "MLB defends cap push in letter to Congress; union pushes back",
@@ -47,12 +54,5 @@
     "headline": "Meyer says MLB has suspended international signings",
     "summary": "The union chief said the league halted the signing period set for Jan. 15, 2027, despite a union proposal to keep it running, leaving hundreds of Dominican prospects and trainers waiting.",
     "url": "https://hoy.com.do/deportes/meyer-dice-mlb-suspende-firmas-internacionales_1112456.html"
-  },
-  {
-    "date": "2026-12-20",
-    "outlet": "Diario Libre",
-    "headline": "Meyer vows no cap in Santo Domingo visit",
-    "summary": "Speaking in the Dominican capital, the union chief said players create franchise value and that a cap would have blocked dozens of contracts for Latin players. He also opposed raising the international signing age and wants the paused signing period to start.",
-    "url": "https://www.diariolibre.com/deportes/beisbol/2026/12/20/bruce-meyer-garantiza-que-no-habra-tope-salarial-en-la-mlb/3754733"
   }
 ]
