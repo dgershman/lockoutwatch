@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-25",
+    "outlet": "Yahoo Sports",
+    "headline": "Holiday roundup: lockout enters its fourth week with no talks scheduled",
+    "summary": "A Christmas Day news roundup recaps the lockout, now about three weeks old, and the fight over Manfred's 25-page letter to Congress. Rep. Dave Min said the letter did not answer lawmakers' central questions, and no new bargaining has been reported.",
+    "url": "https://sports.yahoo.com/mlb/articles/mlb-news-lockout-hall-fame-130000019.html"
+  },
+  {
     "date": "2026-12-24",
     "outlet": "NBC Sports",
     "headline": "Breaking down what Manfred's letter to Congress claims",
@@ -47,12 +54,5 @@
     "headline": "Prediction market odds of a full 2027 season keep falling",
     "summary": "Kalshi traders now put the chance of a complete 2,430-game season at about 25%, down from 34% when the lockout began, with the most likely outcome a shortened schedule. The piece notes the final 2026 bargaining session ended with no movement.",
     "url": "https://www.si.com/prediction-markets/latest-mlb-lockout-update-on-kalshi-paints-grim-picture-for-2027-season-01ma53a2st93"
-  },
-  {
-    "date": "2026-12-21",
-    "outlet": "Yahoo Sports (Roundtable Sports)",
-    "headline": "Blue Jays' prized Dominican signing frozen by lockout",
-    "summary": "Toronto's reported $3.2 million agreement with outfielder Junior Fortunato cannot be finalized while MLB keeps the international signing period on hold, and its reopening date is unknown.",
-    "url": "https://sports.yahoo.com/mlb/articles/toronto-blue-jays-team-unable-130004634.html"
   }
 ]
