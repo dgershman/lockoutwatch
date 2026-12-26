@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-25",
+    "outlet": "USA Today (via Yahoo Sports)",
+    "headline": "Lockout rules shape a second Christmas for baseball families",
+    "summary": "Former reliever Zack Britton, a union negotiator in 2021-22, recalls how that lockout strained his family's holidays. MLB has now put its contact rules in writing: relatives may talk with players about anything except bargaining, and Britton says both sides want games played.",
+    "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-once-complicated-zack-100552395.html"
+  },
+  {
+    "date": "2026-12-25",
     "outlet": "Yahoo Sports",
     "headline": "Holiday roundup: lockout enters its fourth week with no talks scheduled",
     "summary": "A Christmas Day news roundup recaps the lockout, now about three weeks old, and the fight over Manfred's 25-page letter to Congress. Rep. Dave Min said the letter did not answer lawmakers' central questions, and no new bargaining has been reported.",
@@ -47,12 +54,5 @@
     "headline": "Lockout tracker: holiday pause with roster rules still in play",
     "summary": "The last session before the new year skipped the cap and covered transaction limits, betting safeguards and playoff reseeding. The union answered MLB's Monday roster-setting idea with a one-move-per-week plan, and MLB says its reply to House Democrats will arrive by Dec. 23.",
     "url": "https://www.nbcsports.com/mlb/news/mlb-lockout-tracker-latest-news-on-cba-negotiations"
-  },
-  {
-    "date": "2026-12-21",
-    "outlet": "Sports Illustrated",
-    "headline": "Prediction market odds of a full 2027 season keep falling",
-    "summary": "Kalshi traders now put the chance of a complete 2,430-game season at about 25%, down from 34% when the lockout began, with the most likely outcome a shortened schedule. The piece notes the final 2026 bargaining session ended with no movement.",
-    "url": "https://www.si.com/prediction-markets/latest-mlb-lockout-update-on-kalshi-paints-grim-picture-for-2027-season-01ma53a2st93"
   }
 ]
