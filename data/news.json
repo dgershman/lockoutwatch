@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-26",
+    "outlet": "Baltimore Sun",
+    "headline": "Op-ed: Baltimore needs a plan for workers if the lockout drags on",
+    "summary": "A guest commentary argues that concession staff, parking attendants and small vendors around Camden Yards would be hit hardest by lost games, citing state figures that Orioles home games supported about 4,500 jobs in 2023. The writer urges the city, team and stadium authority to prepare a contingency plan.",
+    "url": "https://www.baltimoresun.com/2026/12/26/mlb-lockout-baltimore-orioles/"
+  },
+  {
     "date": "2026-12-25",
     "outlet": "USA Today (via Yahoo Sports)",
     "headline": "Lockout rules shape a second Christmas for baseball families",
@@ -47,12 +54,5 @@
     "headline": "Two foreign leagues open roster spots to locked-out MLB players",
     "summary": "Mexico's LMB and Venezuela's Liga Mayor announced rules letting clubs add MLB players during the lockout, with Justin Turner vouching for the Mexican league to peers who have asked him about it.",
     "url": "https://sports.yahoo.com/mlb/articles/two-rival-leagues-open-roster-235936699.html"
-  },
-  {
-    "date": "2026-12-21",
-    "outlet": "NBC Sports",
-    "headline": "Lockout tracker: holiday pause with roster rules still in play",
-    "summary": "The last session before the new year skipped the cap and covered transaction limits, betting safeguards and playoff reseeding. The union answered MLB's Monday roster-setting idea with a one-move-per-week plan, and MLB says its reply to House Democrats will arrive by Dec. 23.",
-    "url": "https://www.nbcsports.com/mlb/news/mlb-lockout-tracker-latest-news-on-cba-negotiations"
   }
 ]
