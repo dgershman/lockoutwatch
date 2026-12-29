@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-28",
+    "outlet": "Yardbarker",
+    "headline": "Why the lockout outlook could darken into summer",
+    "summary": "Recaps a Bloomberg reporter's forecast that no games may be played in the first half of 2027 and that owners have discussed preparing for a lost season. No 2027 games have been canceled and no January bargaining date is set.",
+    "url": "https://yardbarker.com/mlb/articles/no_mlb_until_summer_why_the_lockout_forecast_could_get_darker/s1_13132_44770647"
+  },
+  {
+    "date": "2026-12-28",
     "outlet": "EssentiallySports",
     "headline": "Venezuelan academies weigh halting showcases over frozen signings",
     "summary": "With MLB's Jan. 15 international signing period suspended by the lockout, a Venezuelan agents group is reportedly urging academies to stop holding showcases and private tryouts for big-league clubs. The piece also notes MLB turned down a union request to permit January signings during the lockout.",
@@ -47,12 +54,5 @@
     "headline": "Weighing MLB's money-loss claim against team values and revenue",
     "summary": "Fortune sets MLB's claim of a seventh straight losing year against record revenue of $12.9 billion and Forbes estimates showing the 30 clubs roughly breaking even in 2025 while values climbed. Rep. Dave Min said Manfred's letter did not answer lawmakers' main questions, and talks are not expected to resume until January.",
     "url": "https://fortune.com/2026/12/24/mlb-revenue-losses-team-values-salary-cap-lockout/"
-  },
-  {
-    "date": "2026-12-23",
-    "outlet": "CBS News (AP)",
-    "headline": "MLB defends cap push in letter to Congress; union pushes back",
-    "summary": "Manfred's 25-page reply asserts seven seasons of industry losses and a falling player revenue share, but omits the profit and loss data lawmakers sought. The union said MLB ignored the request for financial information, and talks are expected to resume in January.",
-    "url": "https://www.cbsnews.com/news/mlb-lockout-owners-congress-letter-salary-caps/"
   }
 ]
