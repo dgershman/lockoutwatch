@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-29",
+    "outlet": "The Boston Report",
+    "headline": "Lockout day 28: the calendar ahead and lessons from past stoppages",
+    "summary": "A countdown piece notes the Dec. 17 session was the last of 2026 and skipped the salary cap, with no January date set. It marks Feb. 9 workouts 42 days out, Opening Day 85 days out, and March 10 as the point this lockout would match the 99-day stoppage of 2021-22.",
+    "url": "https://thebostonreport.com/2026/12/29/mlb-lockout-day-28-key-dates"
+  },
+  {
     "date": "2026-12-28",
     "outlet": "Yardbarker",
     "headline": "Why the lockout outlook could darken into summer",
@@ -47,12 +54,5 @@
     "headline": "Breaking down what Manfred's letter to Congress claims",
     "summary": "NBC Sports walks through Manfred's 25-page reply, from the seven-losing-seasons claim and the player revenue share dropping from 57.6% to 47.4% to MLB's 50% split of a still loosely defined Baseball Revenue. It argues some of the league's goals, like shorter contracts and earlier free agency, would not require a hard cap.",
     "url": "https://www.nbcsports.com/mlb/news/mlbs-letter-to-congress-what-it-says-and-what-it-means-for-mlbs-lockout"
-  },
-  {
-    "date": "2026-12-24",
-    "outlet": "Fortune",
-    "headline": "Weighing MLB's money-loss claim against team values and revenue",
-    "summary": "Fortune sets MLB's claim of a seventh straight losing year against record revenue of $12.9 billion and Forbes estimates showing the 30 clubs roughly breaking even in 2025 while values climbed. Rep. Dave Min said Manfred's letter did not answer lawmakers' main questions, and talks are not expected to resume until January.",
-    "url": "https://fortune.com/2026/12/24/mlb-revenue-losses-team-values-salary-cap-lockout/"
   }
 ]
