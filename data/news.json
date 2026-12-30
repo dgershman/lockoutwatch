@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-29",
+    "outlet": "Yahoo Sports (The Big Lead)",
+    "headline": "Passan: one pro-cap player could undercut the union",
+    "summary": "ESPN's Jeff Passan said on a podcast that a single player voicing support for a salary cap could weaken the union's position, pointing to Lenny Dykstra's 1995 remarks as a precedent. The piece notes negotiations remain at a standstill with no sessions set.",
+    "url": "https://sports.yahoo.com/mlb/articles/mlb-players-face-warning-could-174701619.html"
+  },
+  {
+    "date": "2026-12-29",
     "outlet": "The Boston Report",
     "headline": "Lockout day 28: the calendar ahead and lessons from past stoppages",
     "summary": "A countdown piece notes the Dec. 17 session was the last of 2026 and skipped the salary cap, with no January date set. It marks Feb. 9 workouts 42 days out, Opening Day 85 days out, and March 10 as the point this lockout would match the 99-day stoppage of 2021-22.",
@@ -47,12 +54,5 @@
     "headline": "Holiday roundup: lockout enters its fourth week with no talks scheduled",
     "summary": "A Christmas Day news roundup recaps the lockout, now about three weeks old, and the fight over Manfred's 25-page letter to Congress. Rep. Dave Min said the letter did not answer lawmakers' central questions, and no new bargaining has been reported.",
     "url": "https://sports.yahoo.com/mlb/articles/mlb-news-lockout-hall-fame-130000019.html"
-  },
-  {
-    "date": "2026-12-24",
-    "outlet": "NBC Sports",
-    "headline": "Breaking down what Manfred's letter to Congress claims",
-    "summary": "NBC Sports walks through Manfred's 25-page reply, from the seven-losing-seasons claim and the player revenue share dropping from 57.6% to 47.4% to MLB's 50% split of a still loosely defined Baseball Revenue. It argues some of the league's goals, like shorter contracts and earlier free agency, would not require a hard cap.",
-    "url": "https://www.nbcsports.com/mlb/news/mlbs-letter-to-congress-what-it-says-and-what-it-means-for-mlbs-lockout"
   }
 ]
