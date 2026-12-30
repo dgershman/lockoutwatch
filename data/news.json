@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-29",
+    "outlet": "Front Office Sports",
+    "headline": "Teixeira wants Congress out of the lockout but offers a private summit",
+    "summary": "Incoming Texas Rep. Mark Teixeira opposed congressional involvement in the talks and doubted Sen. Durbin's antitrust repeal bill would advance. He proposed a private Washington meeting of Manfred and Meyer after an outside firm verifies the league's cap math.",
+    "url": "https://frontofficesports.com/article/mark-teixeira-congress-mlb-lockout"
+  },
+  {
+    "date": "2026-12-29",
     "outlet": "Yahoo Sports (The Big Lead)",
     "headline": "Passan: one pro-cap player could undercut the union",
     "summary": "ESPN's Jeff Passan said on a podcast that a single player voicing support for a salary cap could weaken the union's position, pointing to Lenny Dykstra's 1995 remarks as a precedent. The piece notes negotiations remain at a standstill with no sessions set.",
@@ -47,12 +54,5 @@
     "headline": "Lockout rules shape a second Christmas for baseball families",
     "summary": "Former reliever Zack Britton, a union negotiator in 2021-22, recalls how that lockout strained his family's holidays. MLB has now put its contact rules in writing: relatives may talk with players about anything except bargaining, and Britton says both sides want games played.",
     "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-once-complicated-zack-100552395.html"
-  },
-  {
-    "date": "2026-12-25",
-    "outlet": "Yahoo Sports",
-    "headline": "Holiday roundup: lockout enters its fourth week with no talks scheduled",
-    "summary": "A Christmas Day news roundup recaps the lockout, now about three weeks old, and the fight over Manfred's 25-page letter to Congress. Rep. Dave Min said the letter did not answer lawmakers' central questions, and no new bargaining has been reported.",
-    "url": "https://sports.yahoo.com/mlb/articles/mlb-news-lockout-hall-fame-130000019.html"
   }
 ]
