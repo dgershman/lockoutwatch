@@ -120,12 +120,20 @@
     "state": "done"
   },
   {
+    "date": "2027-02-01",
+    "end": "",
+    "event": "Deadline for MLB's offered ratification bonus",
+    "note": "League offered $285,000 per full-service player if a deal is reached by this date",
+    "kind": "Labor",
+    "state": "next"
+  },
+  {
     "date": "2027-02-09",
     "end": "",
     "event": "Spring training workouts begin",
     "note": "First date a lockout would cost on-field work",
     "kind": "Season",
-    "state": "next"
+    "state": "upcoming"
   },
   {
     "date": "2027-02-19",
