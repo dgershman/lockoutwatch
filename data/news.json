@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-30",
+    "outlet": "Bolavip US",
+    "headline": "Opening Day delay seen as a growing possibility",
+    "summary": "With players barred from team facilities, mid-February report dates and Feb. 19 exhibition games are at risk. The piece says a deal likely needs to land by late February to protect the March 24 opener, and lists summer showcase events that a long stoppage could reach.",
+    "url": "https://bolavip.com/en/mlb/mlb-and-players-face-crucial-deadline-in-lockout-negotiations-leaving-ny-yankees-and-others-in-limbo"
+  },
+  {
+    "date": "2026-12-30",
+    "outlet": "Yahoo Sports (SB Nation)",
+    "headline": "An Orioles view of a lockout with no end in sight",
+    "summary": "A roundup notes owners are reportedly holding firm on a cap while players hold their ground, and cites The Athletic's 2027 business predictions, which foresee games starting around early June and a season of 100-plus games.",
+    "url": "https://sports.yahoo.com/mlb/articles/orioles-news-lockout-no-end-120000430.html"
+  },
+  {
+    "date": "2026-12-30",
     "outlet": "Front Office Sports (via Yahoo Sports)",
     "headline": "A court deadline and a $300M bonus offer hang over the lockout",
     "summary": "Players have until early February to answer MLB's lawsuit seeking to declare the lockout legal, while a league bonus of $285,000 per player hinges on a deal by Feb. 1. Talks remain on holiday break.",
@@ -40,19 +54,5 @@
     "headline": "Why the lockout outlook could darken into summer",
     "summary": "Recaps a Bloomberg reporter's forecast that no games may be played in the first half of 2027 and that owners have discussed preparing for a lost season. No 2027 games have been canceled and no January bargaining date is set.",
     "url": "https://yardbarker.com/mlb/articles/no_mlb_until_summer_why_the_lockout_forecast_could_get_darker/s1_13132_44770647"
-  },
-  {
-    "date": "2026-12-28",
-    "outlet": "EssentiallySports",
-    "headline": "Venezuelan academies weigh halting showcases over frozen signings",
-    "summary": "With MLB's Jan. 15 international signing period suspended by the lockout, a Venezuelan agents group is reportedly urging academies to stop holding showcases and private tryouts for big-league clubs. The piece also notes MLB turned down a union request to permit January signings during the lockout.",
-    "url": "https://essentiallysports.com/mlb-baseball-news-venezuelan-academies-prepare-for-shutdown-as-mlbs-international-signing-plans-face-uncertainty"
-  },
-  {
-    "date": "2026-12-27",
-    "outlet": "Yahoo Sports (FanSided)",
-    "headline": "Twelve open questions frozen by the lockout",
-    "summary": "A recap of the stoppage notes no bargaining sessions are on the calendar until January, that the two December meetings each ran about an hour without touching core economics, and that the outlook for a full 2027 season remains unclear.",
-    "url": "https://sports.yahoo.com/mlb/articles/12-burning-questions-mlb-lockout-220002079.html"
   }
 ]
