@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-31",
+    "outlet": "Yardbarker",
+    "headline": "New Year's resolutions for both sides of the lockout",
+    "summary": "A year-end column recaps where talks stand, with no session on the cap since the lockout began and no January date set. It urges owners to open their books and players to push their $1.5M minimum publicly, noting the union has floated a tax on low-spending clubs instead of a floor.",
+    "url": "https://www.yardbarker.com/mlb/articles/3_new_years_resolutions_mlb_owners_and_players_need_in_2027/s1_13132_44783253"
+  },
+  {
+    "date": "2026-12-31",
     "outlet": "Dodger Blue",
     "headline": "What MLB's ratification bonus would really pay players",
     "summary": "The piece explains that the $285,000 payment for players with a full year of 2026 service would come from competitive balance tax money that normally funds future 401(k) contributions, so it mostly moves up money players would get anyway. No new bargaining date has been set.",
@@ -47,12 +54,5 @@
     "headline": "Teixeira wants Congress out of the lockout but offers a private summit",
     "summary": "Incoming Texas Rep. Mark Teixeira opposed congressional involvement in the talks and doubted Sen. Durbin's antitrust repeal bill would advance. He proposed a private Washington meeting of Manfred and Meyer after an outside firm verifies the league's cap math.",
     "url": "https://frontofficesports.com/article/mark-teixeira-congress-mlb-lockout"
-  },
-  {
-    "date": "2026-12-29",
-    "outlet": "Yahoo Sports (The Big Lead)",
-    "headline": "Passan: one pro-cap player could undercut the union",
-    "summary": "ESPN's Jeff Passan said on a podcast that a single player voicing support for a salary cap could weaken the union's position, pointing to Lenny Dykstra's 1995 remarks as a precedent. The piece notes negotiations remain at a standstill with no sessions set.",
-    "url": "https://sports.yahoo.com/mlb/articles/mlb-players-face-warning-could-174701619.html"
   }
 ]
